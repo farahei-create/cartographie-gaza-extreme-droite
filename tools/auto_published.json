@@ -239,6 +239,36 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-11-28"
+    },
+    {
+      "person_id": "jordan-bardella",
+      "quote": "contrebandier du macronisme",
+      "date": "2026-11-28",
+      "medium": "Europe 1, page du 28 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : David Lisnard bouscule la course à l'Élysée.",
+      "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-11-28"
+    },
+    {
+      "person_id": "jean-philippe-tanguy",
+      "quote": "99% du programme de Marine Le Pen",
+      "date": "2026-11-28",
+      "medium": "Europe 1, page du 28 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le maire de Cannes est aussi accusé par Jean-Philippe Tanguy de reprendre «99% du programme de Marine Le Pen».",
+      "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-11-28"
+    },
+    {
+      "person_id": "sebastien-chenu",
+      "quote": "Si David Lisnard veut vraiment rompre avec le macronisme, il pourrait même embarquer avec nous",
+      "date": "2026-11-27",
+      "medium": "Europe 1, page du 27 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sébastien Chenu, lui, joue une autre carte.",
+      "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-11-28"
     }
   ],
   "edges": [],
@@ -251,6 +281,11 @@
     {
       "date": "2026-11-28",
       "statements": 13,
+      "people": 0
+    },
+    {
+      "date": "2026-11-28",
+      "statements": 3,
       "people": 0
     },
     {

@@ -2068,5 +2068,10 @@
   "archive_url": null,
   "status": "failed",
   "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique": {
+  "archive_url": "https://web.archive.org/web/20261128142341/https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+  "archived": "2026-11-28",
+  "status": "saved"
  }
 }

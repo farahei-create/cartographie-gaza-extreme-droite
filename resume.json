@@ -147,10 +147,37 @@
           "medium": "BFMTV, page du 28 novembre 2026",
           "url": "https://www.bfmtv.com/politique/direct-presidentielle-2027-a-bruxelles-emmanuel-macron-tacle-la-drole-d-arrogance-de-marine-le-pen-et-reagit-aux-propos-de-teddy-riner_LN-202611270192.html",
           "slot": "matin"
+        },
+        {
+          "person_id": "jordan-bardella",
+          "name": "Jordan Bardella",
+          "quote": "contrebandier du macronisme",
+          "date": "2026-11-28",
+          "medium": "Europe 1, page du 28 novembre 2026",
+          "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jean-philippe-tanguy",
+          "name": "Jean-Philippe Tanguy",
+          "quote": "99% du programme de Marine Le Pen",
+          "date": "2026-11-28",
+          "medium": "Europe 1, page du 28 novembre 2026",
+          "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "sebastien-chenu",
+          "name": "Sébastien Chenu",
+          "quote": "Si David Lisnard veut vraiment rompre avec le macronisme, il pourrait même embarquer avec nous",
+          "date": "2026-11-27",
+          "medium": "Europe 1, page du 27 novembre 2026",
+          "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
         }
       ],
-      "count": 16,
-      "updated": "2026-11-28T07:11:58+01:00"
+      "count": 19,
+      "updated": "2026-11-28T15:24:03+01:00"
     }
   ]
 }

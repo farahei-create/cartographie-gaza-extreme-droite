@@ -6,7 +6,7 @@
       "persons": 94,
       "orgs": 56,
       "edges": 214,
-      "statements": 457,
+      "statements": 460,
       "photos": 45,
       "logos": 21,
       "videos": 28,
@@ -1100,6 +1100,16 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261127152415/https://www.sudradio.fr/societe/le-pen-reitere-sa-confiance-a-bardella-apres-de-nouveaux-elements-sur-des-ecrits-antisemites",
           "archived": "2026-11-27"
+        },
+        {
+          "quote": "contrebandier du macronisme",
+          "date": "2026-11-28",
+          "medium": "Europe 1, page du 28 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : David Lisnard bouscule la course à l'Élysée.",
+          "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261128142341/https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-11-28"
         }
       ],
       "sections": [
@@ -8456,6 +8466,16 @@
           "url": "https://www.lejdd.fr/Societe/chant-negationniste-valerie-trierweiler-relaie-une-fake-news-visant-un-proche-de-jordan-bardella-189819",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Si David Lisnard veut vraiment rompre avec le macronisme, il pourrait même embarquer avec nous",
+          "date": "2026-11-27",
+          "medium": "Europe 1, page du 27 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sébastien Chenu, lui, joue une autre carte.",
+          "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261128142341/https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-11-28"
         }
       ],
       "sections": [
@@ -8834,6 +8854,16 @@
           "theme": "France – normalisation de l'extrême droite",
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261128033847/https://www.europe1.fr/politique/presidentielle-2027-attaque-de-toutes-parts-par-ses-rivaux-le-plus-dur-commence-pour-david-lisnard-1245613?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-11-28"
+        },
+        {
+          "quote": "99% du programme de Marine Le Pen",
+          "date": "2026-11-28",
+          "medium": "Europe 1, page du 28 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le maire de Cannes est aussi accusé par Jean-Philippe Tanguy de reprendre «99% du programme de Marine Le Pen».",
+          "url": "https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261128142341/https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
           "archived": "2026-11-28"
         }
       ],
