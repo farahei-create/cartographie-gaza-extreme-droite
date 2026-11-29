@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated": "2026-11-28",
-    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-11-28 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
+    "generated": "2026-11-29",
+    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-11-29 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
       "persons": 94,
       "orgs": 56,
       "edges": 214,
-      "statements": 460,
+      "statements": 466,
       "photos": 45,
       "logos": 21,
-      "videos": 28,
+      "videos": 29,
       "france_nodes": 126
     },
     "category_order": [
@@ -665,6 +665,26 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261125194113/https://www.cnews.fr/france/2026-11-25/soupcons-de-fuites-vers-le-rn-hugues-moutouh-ete-officiellement-demis-de-ses",
           "archived": "2026-11-25"
+        },
+        {
+          "quote": "des milices d'extrême gauche armées",
+          "date": "2026-11-29",
+          "medium": "BFMTV, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "theme": "France – montée des violences",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261129142635/https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "archived": "2026-11-29"
+        },
+        {
+          "quote": "Évidemment qu'on va y arriver",
+          "date": "2026-11-28",
+          "medium": "Europe 1, page du 28 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La candidate du RN a demandé à ses militants d'être heureux dans cette campagne et de donner le maximum pour contribuer à la victoire.",
+          "url": "https://www.europe1.fr/politique/nous-avons-la-possibilite-de-gagner-marine-le-pen-affiche-son-optimisme-devant-les-jeunes-du-rn-1246792?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261129143226/https://www.europe1.fr/politique/nous-avons-la-possibilite-de-gagner-marine-le-pen-affiche-son-optimisme-devant-les-jeunes-du-rn-1246792?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-11-29"
         }
       ],
       "sections": [
@@ -2573,6 +2593,26 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261117072149/https://www.i24news.tv/fr/actu/france/artc-antisemitisme-melenchon-denonce-un-sondage-bidon-arfi-l-accuse-de-complotisme",
           "archived": "2026-11-17"
+        },
+        {
+          "quote": "Dans le cas de Jordan Bardella, il y a eu les propos, la dissimulation, le déni et l'absence de sanction.",
+          "date": "2026-11-29",
+          "medium": "BFMTV, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Deux mois après les premières révélations de Mediapart sur des écrits antisémites de jeunesse attribués à Jordan Bardella, le site d'investigation et Le Monde ont publié jeudi de nouveaux éléments indiquant que le président du Rassemblement national est bien l'auteur de ces propos remontant à 2013, ce qu'il n'a cessé de nier.",
+          "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261129142635/https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "archived": "2026-11-29"
+        },
+        {
+          "quote": "Dire qu'il y a un vote juif pour le RN, c'est justement un élément de langage de ce parti, qui cherche à gagner en respectabilité en prétendant avoir résolu le tabou moral lié à son antisémitisme historique",
+          "date": "2026-11-29",
+          "medium": "BFMTV, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261129142635/https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "archived": "2026-11-29"
         }
       ],
       "sections": [
@@ -3468,7 +3508,18 @@
       "type": "org",
       "role": "Association",
       "description": "",
-      "statements": [],
+      "statements": [
+        {
+          "quote": "Nous sommes bouleversés et révoltés par le meurtre de deux de nos collègues.",
+          "date": "2026-11-29",
+          "medium": "franceinfo, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : L'ONG Médecins sans frontières a fait part de son indignation après qu'une frappe israélienne sur une clinique de la ville de Gaza a fait deux morts parmi ses employés.",
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/medecins-sans-frontieres-deux-employes-tues-a-gaza-dans-une-frappe-israelienne_8305503.html#xtor=RSS-3-%5Bmonde%5D",
+          "theme": "Gaza – déclarations",
+          "section": "gaza",
+          "archive_url": "https://web.archive.org/web/20261129143316/https://www.franceinfo.fr/monde/palestine/gaza/medecins-sans-frontieres-deux-employes-tues-a-gaza-dans-une-frappe-israelienne_8305503.html#xtor=RSS-3-%5Bmonde%5D",
+          "archived": "2026-11-29"
+        }
+      ],
       "sections": [
         "gaza"
       ],
@@ -8476,6 +8527,20 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261128142341/https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
           "archived": "2026-11-28"
+        },
+        {
+          "quote": "Non, il n'y a pas d'antisémites au Rassemblement national, ou alors ce sont les derniers des débiles",
+          "date": "2026-11-29",
+          "medium": "BFMTV, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : alors que son parti est à nouveau confronté à des accusations d'antisémitisme.",
+          "url": "https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html",
+            "platform": "bfmtv.com",
+            "title": "Sébastien Chenu assure qu'\"il n'y a pas d'antisémites au Rassemblement national\"",
+            "source": "BFMTV"
+          }
         }
       ],
       "sections": [

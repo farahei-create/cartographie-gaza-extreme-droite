@@ -4,6 +4,21 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-11-29 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 6 phrases. Pas de photo : monogramme.
+
+- Médecins sans frontières, 29 novembre 2026 : « Nous sommes bouleversés et révoltés par le meurtre de deux de nos collègues. » — https://www.franceinfo.fr/monde/palestine/gaza/medecins-sans-frontieres-deux-employes-tues-a-gaza-dans-une-frappe-israelienne_8305503.html#xtor=RSS-3-%5Bmonde%5D
+- Yonathan Arfi, 29 novembre 2026 : « Dans le cas de Jordan Bardella, il y a eu les propos, la dissimulation, le déni et l'absence de sanction. » — https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html
+- Yonathan Arfi, 29 novembre 2026 : « Dire qu'il y a un vote juif pour le RN, c'est justement un élément de langage de ce parti, qui cherche à gagner en respectabilité en prétendant avoir résolu le tabou moral lié à son antisémitisme historique » — https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html
+- Marine Le Pen, 29 novembre 2026 : « des milices d'extrême gauche armées » — https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html
+- Marine Le Pen, 28 novembre 2026 : « Évidemment qu'on va y arriver » — https://www.europe1.fr/politique/nous-avons-la-possibilite-de-gagner-marine-le-pen-affiche-son-optimisme-devant-les-jeunes-du-rn-1246792?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Sébastien Chenu, 29 novembre 2026 : « Non, il n'y a pas d'antisémites au Rassemblement national, ou alors ce sont les derniers des débiles » — https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html
+
+Écarté, en file d'attente (33) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v69`.
+
 ## 2026-11-28 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.

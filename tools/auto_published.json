@@ -269,6 +269,72 @@
       "theme": "Proximité extrême droite",
       "section": "france",
       "added": "2026-11-28"
+    },
+    {
+      "person_id": "avocats-sans-frontieres",
+      "quote": "Nous sommes bouleversés et révoltés par le meurtre de deux de nos collègues.",
+      "date": "2026-11-29",
+      "medium": "franceinfo, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : L'ONG Médecins sans frontières a fait part de son indignation après qu'une frappe israélienne sur une clinique de la ville de Gaza a fait deux morts parmi ses employés.",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/medecins-sans-frontieres-deux-employes-tues-a-gaza-dans-une-frappe-israelienne_8305503.html#xtor=RSS-3-%5Bmonde%5D",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-11-29"
+    },
+    {
+      "person_id": "yonathan-arfi",
+      "quote": "Dans le cas de Jordan Bardella, il y a eu les propos, la dissimulation, le déni et l'absence de sanction.",
+      "date": "2026-11-29",
+      "medium": "BFMTV, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Deux mois après les premières révélations de Mediapart sur des écrits antisémites de jeunesse attribués à Jordan Bardella, le site d'investigation et Le Monde ont publié jeudi de nouveaux éléments indiquant que le président du Rassemblement national est bien l'auteur de ces propos remontant à 2013, ce qu'il n'a cessé de nier.",
+      "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-11-29"
+    },
+    {
+      "person_id": "yonathan-arfi",
+      "quote": "Dire qu'il y a un vote juif pour le RN, c'est justement un élément de langage de ce parti, qui cherche à gagner en respectabilité en prétendant avoir résolu le tabou moral lié à son antisémitisme historique",
+      "date": "2026-11-29",
+      "medium": "BFMTV, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-11-29"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "des milices d'extrême gauche armées",
+      "date": "2026-11-29",
+      "medium": "BFMTV, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-11-29"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Évidemment qu'on va y arriver",
+      "date": "2026-11-28",
+      "medium": "Europe 1, page du 28 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La candidate du RN a demandé à ses militants d'être heureux dans cette campagne et de donner le maximum pour contribuer à la victoire.",
+      "url": "https://www.europe1.fr/politique/nous-avons-la-possibilite-de-gagner-marine-le-pen-affiche-son-optimisme-devant-les-jeunes-du-rn-1246792?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-11-29"
+    },
+    {
+      "person_id": "sebastien-chenu",
+      "quote": "Non, il n'y a pas d'antisémites au Rassemblement national, ou alors ce sont les derniers des débiles",
+      "date": "2026-11-29",
+      "medium": "BFMTV, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : alors que son parti est à nouveau confronté à des accusations d'antisémitisme.",
+      "url": "https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html",
+        "platform": "bfmtv.com",
+        "title": "Sébastien Chenu assure qu'\"il n'y a pas d'antisémites au Rassemblement national\"",
+        "source": "BFMTV"
+      },
+      "added": "2026-11-29"
     }
   ],
   "edges": [],
@@ -291,6 +357,11 @@
     {
       "date": "2026-11-28",
       "statements": 3,
+      "people": 0
+    },
+    {
+      "date": "2026-11-29",
+      "statements": 6,
       "people": 0
     }
   ]

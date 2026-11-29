@@ -2,6 +2,67 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "person_id": "avocats-sans-frontieres",
+          "name": "Avocats sans frontières",
+          "quote": "Nous sommes bouleversés et révoltés par le meurtre de deux de nos collègues.",
+          "date": "2026-11-29",
+          "medium": "franceinfo, page du 29 novembre 2026",
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/medecins-sans-frontieres-deux-employes-tues-a-gaza-dans-une-frappe-israelienne_8305503.html#xtor=RSS-3-%5Bmonde%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "yonathan-arfi",
+          "name": "Yonathan Arfi",
+          "quote": "Dans le cas de Jordan Bardella, il y a eu les propos, la dissimulation, le déni et l'absence de sanction.",
+          "date": "2026-11-29",
+          "medium": "BFMTV, page du 29 novembre 2026",
+          "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "yonathan-arfi",
+          "name": "Yonathan Arfi",
+          "quote": "Dire qu'il y a un vote juif pour le RN, c'est justement un élément de langage de ce parti, qui cherche à gagner en respectabilité en prétendant avoir résolu le tabou moral lié à son antisémitisme historique",
+          "date": "2026-11-29",
+          "medium": "BFMTV, page du 29 novembre 2026",
+          "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "des milices d'extrême gauche armées",
+          "date": "2026-11-29",
+          "medium": "BFMTV, page du 29 novembre 2026",
+          "url": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Évidemment qu'on va y arriver",
+          "date": "2026-11-28",
+          "medium": "Europe 1, page du 28 novembre 2026",
+          "url": "https://www.europe1.fr/politique/nous-avons-la-possibilite-de-gagner-marine-le-pen-affiche-son-optimisme-devant-les-jeunes-du-rn-1246792?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "sebastien-chenu",
+          "name": "Sébastien Chenu",
+          "quote": "Non, il n'y a pas d'antisémites au Rassemblement national, ou alors ce sont les derniers des débiles",
+          "date": "2026-11-29",
+          "medium": "BFMTV, page du 29 novembre 2026",
+          "url": "https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html",
+          "slot": "soir"
+        }
+      ],
+      "count": 6,
+      "updated": "2026-11-29T15:36:00+01:00"
+    },
+    {
       "date": "2026-11-28",
       "items": [
         {
