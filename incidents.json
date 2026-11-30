@@ -2,6 +2,24 @@
   "_notice": "Journal des problèmes du relevé automatique. Lu par la page admin. Pas lié depuis le site.",
   "items": [
     {
+      "id": "4d14c4a07476",
+      "at": "2026-11-30T02:09:52Z",
+      "kind": "personne_sans_fiche",
+      "title": "Phrase mise en attente : Thierry Breton n'a pas de fiche",
+      "detail": "« Certainement pas » — https://www.radiofrance.fr/franceinter/podcasts/franc-jeu/franc-jeu-du-dimanche-29-novembre-2026-9352976. La phrase est dans la File d'attente. Crée la fiche dans Ajouter si la personne est publique, puis publie la phrase.",
+      "count": 1,
+      "resolved": false
+    },
+    {
+      "id": "f856eb8567bf",
+      "at": "2026-11-30T02:09:52Z",
+      "kind": "personne_sans_fiche",
+      "title": "Phrase mise en attente : François-Xavier Bellamy n'a pas de fiche",
+      "detail": "« L'extrême gauche, minoritaire, a ses relais partout et notamment dans beaucoup de médias. J'ai été stupéfait d'entendre sur franceinfo que le débat était 'Faut-il interdire le Canon Français ?' » — https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113?at_medium=RSS%20feeds&at_campaign=Flux%20Generique. La phrase est dans la File d'attente. Crée la fiche dans Ajouter si la personne est publique, puis publie la phrase.",
+      "count": 1,
+      "resolved": false
+    },
+    {
       "id": "b63d3e735355",
       "at": "2026-11-28T06:08:31Z",
       "kind": "personne_sans_fiche",
