@@ -176,16 +176,21 @@ created = review_item(
     raw(person_name="Jeanne Exemple", quote="Il faut réduire les entrées dès cette année, sans autre condition.", public_role="députée"),
     page(new_text), INDEX, NOW, [], set(), {},
 )
-# 28/11 : plus de fiche créée automatiquement ; la phrase part en file d'attente.
+# 30/11 : fiche créée automatiquement par défaut ; ONRECORD_AUTO_PEOPLE=0 la coupe.
+check(created["kind"] == "publish" and created["person"]["id"] == "jeanne-exemple", "création automatique par défaut : " + str(created.get("reason") or created.get("kind")))
+check(created["kind"] != "publish" or "image" not in created["person"], "pas de photo inventée")
 from tools.daily.engine import PERSON_MISSING
-check(created["kind"] == "pending" and created["reason"] == PERSON_MISSING and created["person"] == "Jeanne Exemple", "personne sans fiche : file d'attente : " + str(created.get("reason") or created.get("kind")))
-os.environ["ONRECORD_AUTO_PEOPLE"] = "1"
+os.environ["ONRECORD_AUTO_PEOPLE"] = "0"
 created = review_item(
     raw(person_name="Jeanne Exemple", quote="Il faut réduire les entrées dès cette année, sans autre condition.", public_role="députée"),
     page(new_text), INDEX, NOW, [], set(), {},
 )
 os.environ.pop("ONRECORD_AUTO_PEOPLE", None)
-check(created["kind"] == "publish" and created["person"]["id"] == "jeanne-exemple", "création possible seulement si activée : " + str(created.get("reason") or created.get("kind")))
+check(created["kind"] == "pending" and created["reason"] == PERSON_MISSING, "coupée par ONRECORD_AUTO_PEOPLE=0 : " + str(created.get("reason") or created.get("kind")))
+created = review_item(
+    raw(person_name="Jeanne Exemple", quote="Il faut réduire les entrées dès cette année, sans autre condition.", public_role="députée"),
+    page(new_text), INDEX, NOW, [], set(), {},
+)
 check(created["kind"] != "publish" or "image" not in created["person"], "pas de photo inventée")
 
 wiki_batch = ')]}\'\n[["wrb.fr","Fbv4je","[\\"garturlres\\",\\"https://www.lemonde.fr/politique/article/exemple.html\\",1]"]]'
@@ -471,3 +476,16 @@ check(live["done"], "main du 24/11 déjà à jour : " + (live.get("reason") or "
 
 print("%d ok, %d fail" % (ok, fail))
 sys.exit(1 if fail else 0)
+
+# 30/11 : fiche nouvelle dont la phrase est différée (« added ») : pas de plantage, parcours en fin de build.
+import auto_content
+_N, _E = [], []
+_p = {"id": "jeanne-exemple", "name": "Jeanne Exemple", "type": "person", "role": "députée",
+      "description": "Jeanne Exemple. La page présente cette personne comme : députée.",
+      "category": "Responsables politiques", "subcategory": "Parlementaires & élus", "sections": ["france"]}
+_s = {"person_id": "jeanne-exemple", "quote": "Il faut réduire les entrées dès cette année, sans autre condition.",
+      "date": "2026-11-17", "medium": "Source, page du 17 novembre 2026.", "url": "https://www.lemonde.fr/a",
+      "theme": "France – normalisation de l'extrême droite", "section": "france", "added": "2026-11-17"}
+auto_content.apply(_N, _E, data={"people": [_p], "statements": [_s], "edges": [], "photos": []})
+auto_content.apply_deferred(_N, _E)
+check(len(_N) == 1 and _N[0]["statements"] and _N[0].get("parcours"), "fiche nouvelle + phrase différée")

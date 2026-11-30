@@ -19,6 +19,7 @@ def _path():
 
 
 DEFERRED = []
+LATER_PARCOURS = []  # fiches nouvelles dont toutes les phrases attendent la fin du build
 
 
 def _skip(kind, item, why):
@@ -89,11 +90,22 @@ def _filter(data, known, final):
 
 def apply_deferred(N, E, PIMG=None):
     """À appeler à la fin de build.py, après tous les modules vNN."""
-    if not DEFERRED:
-        return
     pending = list(DEFERRED)
     del DEFERRED[:]
-    apply(N, E, PIMG, data={"people": [], "statements": pending, "edges": [], "photos": []}, final=True)
+    if pending:
+        apply(N, E, PIMG, data={"people": [], "statements": pending, "edges": [], "photos": []}, final=True)
+    later = list(LATER_PARCOURS)
+    del LATER_PARCOURS[:]
+    for pid in later:
+        node = next((n for n in N if n["id"] == pid), None)
+        if node is None:
+            continue
+        if not node.get("statements"):
+            # Aucune phrase retenue : pas de fiche vide en ligne.
+            N.remove(node)
+            _skip("fiche", {"id": pid}, "fiche sans phrase retenue")
+            continue
+        _parcours(node)
 
 
 def apply(N, E, PIMG=None, data=None, final=False):
@@ -167,13 +179,22 @@ def apply(N, E, PIMG=None, data=None, final=False):
     for person in data.get("people") or []:
         node = by[person["id"].strip()]
         if node.get("type") == "person" and not node.get("parcours"):
-            statements = sorted(node.get("statements") or [], key=lambda row: row.get("date") or "")
-            first = statements[0]
-            source = (first.get("medium") or "source").split(".")[0][:80]
-            node["parcours"] = [{
-                "date": first["date"],
-                "title": (node.get("role") or node["name"])[:90],
-                "text": node.get("description") or node.get("role") or node["name"],
-                "url": first["url"],
-                "source": source or "source",
-            }]
+            if not node.get("statements"):
+                LATER_PARCOURS.append(node["id"])  # phrases ajoutées en fin de build
+                continue
+            _parcours(node)
+
+
+def _parcours(node):
+    if node.get("type") != "person" or node.get("parcours") or not node.get("statements"):
+        return
+    statements = sorted(node.get("statements") or [], key=lambda row: row.get("date") or "")
+    first = statements[0]
+    source = (first.get("medium") or "source").split(".")[0][:80]
+    node["parcours"] = [{
+        "date": first["date"],
+        "title": (node.get("role") or node["name"])[:90],
+        "text": node.get("description") or node.get("role") or node["name"],
+        "url": first["url"],
+        "source": source or "source",
+    }]

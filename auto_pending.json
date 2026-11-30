@@ -100,7 +100,7 @@
     {
       "id": "e7de40e940520984",
       "seen": "2026-11-30",
-      "reason": "personne sans fiche dans l'archive : à créer à la main dans l'admin",
+      "reason": "citation trop courte (« Certainement pas ») : pas une phrase compréhensible seule ; fiche possible si une phrase complète est relevée",
       "detail": "",
       "person": "Thierry Breton",
       "date": "2026-11-29",
@@ -240,18 +240,6 @@
       "url": "https://www.cnews.fr/france/2026-11-29/banquet-du-canon-francais-biarritz-serge-blanco-condamne-des-violences",
       "title": "Banquet du Canon français à Biarritz : Serge Blanco condamne des «violences inadmissibles» et «loin des valeurs du Pays basque»",
       "outlet": "CNews"
-    },
-    {
-      "id": "a98716b5acacec7f",
-      "seen": "2026-11-30",
-      "reason": "personne sans fiche dans l'archive : à créer à la main dans l'admin",
-      "detail": "",
-      "person": "François-Xavier Bellamy",
-      "date": "2026-11-29",
-      "quote": "L'extrême gauche, minoritaire, a ses relais partout et notamment dans beaucoup de médias. J'ai été stupéfait d'entendre sur franceinfo que le débat était 'Faut-il interdire le Canon Français ?'",
-      "url": "https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-      "title": "«Faut-il interdire le Canon Français ?» : un débat de franceinfo suscite la stupéfaction de François-Xavier Bellamy",
-      "outlet": "Europe 1"
     },
     {
       "id": "079fe262be1173fc",
@@ -688,7 +676,7 @@
     {
       "id": "0022fdc6fc9f0a2b",
       "seen": "2026-11-28",
-      "reason": "personne sans fiche dans l'archive : à créer à la main dans l'admin",
+      "reason": "hors des deux sujets : union de la droite et du centre, sans lien avec l'extrême droite ni Gaza",
       "detail": "",
       "person": "Jérémie Patrier-Leitus",
       "date": "2026-11-27",
@@ -772,7 +760,7 @@
     {
       "id": "7c00a0c86776e571",
       "seen": "2026-11-28",
-      "reason": "personne sans fiche dans l'archive : à créer à la main dans l'admin",
+      "reason": "contexte sensible : la source (JDD) présente la vidéo relayée comme une fausse information visant un tiers ; une seule source, à valider à la main",
       "detail": "",
       "person": "Valérie Trierweiler",
       "date": "2026-11-27",

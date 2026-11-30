@@ -2,6 +2,22 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "person_id": "francois-xavier-bellamy",
+          "name": "François-Xavier Bellamy",
+          "quote": "L'extrême gauche, minoritaire, a ses relais partout et notamment dans beaucoup de médias. J'ai été stupéfait d'entendre sur franceinfo que le débat était 'Faut-il interdire le Canon Français ?'",
+          "date": "2026-11-29",
+          "medium": "Europe 1, page du 29 novembre 2026",
+          "url": "https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113",
+          "slot": ""
+        }
+      ],
+      "count": 1,
+      "updated": "2026-11-30T03:36:35+01:00"
+    },
+    {
       "date": "2026-11-29",
       "items": [
         {

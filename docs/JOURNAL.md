@@ -4,6 +4,16 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-11-30 — fiches automatiques réactivées
+
+Création automatique des fiches remise par défaut (`ONRECORD_AUTO_PEOPLE=0` la coupe). File d'attente reprise à la main : 1 phrase et 1 fiche publiées. Pas de photo : monogramme.
+
+- François-Xavier Bellamy, 29 novembre 2026 : « L'extrême gauche, minoritaire, a ses relais partout et notamment dans beaucoup de médias. J'ai été stupéfait d'entendre sur franceinfo que le débat était 'Faut-il interdire le Canon Français ?' » — https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113
+
+Écarté, en file d'attente (79) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v70`.
+
 ## 2026-11-30 — relevé automatique
 
 Tu ne publies aucune phrase. 32 éléments attendent une relecture sur la page admin.

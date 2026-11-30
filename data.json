@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated": "2026-11-29",
-    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-11-29 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
+    "generated": "2026-11-30",
+    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-11-30 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
-      "persons": 94,
+      "persons": 95,
       "orgs": 56,
       "edges": 214,
-      "statements": 466,
+      "statements": 467,
       "photos": 45,
       "logos": 21,
       "videos": 29,
-      "france_nodes": 126
+      "france_nodes": 127
     },
     "category_order": [
       "Responsables politiques",
@@ -9232,6 +9232,41 @@
           "text": "Mette Frederiksen. La page présente cette personne comme : première ministre.",
           "url": "https://www.lefigaro.fr/international/danemark-concurrencee-a-droite-sur-l-immigration-la-premiere-ministre-mette-frederiksen-evoque-un-grand-remplacement-20261120",
           "source": "Le Figaro, page du 20 novembre 2026"
+        }
+      ]
+    },
+    {
+      "id": "francois-xavier-bellamy",
+      "name": "François-Xavier Bellamy",
+      "type": "person",
+      "role": "eurodéputé Les Républicains",
+      "description": "François-Xavier Bellamy. La page présente cette personne comme : eurodéputé Les Républicains.",
+      "statements": [
+        {
+          "quote": "L'extrême gauche, minoritaire, a ses relais partout et notamment dans beaucoup de médias. J'ai été stupéfait d'entendre sur franceinfo que le débat était 'Faut-il interdire le Canon Français ?'",
+          "date": "2026-11-29",
+          "medium": "Europe 1, page du 29 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Invité de l'émission «Eliot Deval et vous» ce dimanche, François-Xavier Bellamy a réagi aux violences de l'extrême gauche contre un banquet du Canon Français à Biarritz samedi.",
+          "url": "https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113",
+          "theme": "Médias – structure",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261129214611/https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113",
+          "archived": "2026-11-29"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "parcours": [
+        {
+          "date": "2026-11-29",
+          "title": "eurodéputé Les Républicains",
+          "text": "François-Xavier Bellamy. La page présente cette personne comme : eurodéputé Les Républicains.",
+          "url": "https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113",
+          "source": "Europe 1, page du 29 novembre 2026",
+          "archive_url": "https://web.archive.org/web/20261129214611/https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113",
+          "archived": "2026-11-29"
         }
       ]
     },

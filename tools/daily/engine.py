@@ -406,9 +406,10 @@ def review_item(raw, page, index, now, accepted_quotes, new_ids, new_people):
             return _pending(page, "mot interdit dans la fiche", person_name, "", iso, detail=(forbidden_hits(role) or forbidden_hits(description) or [""])[0])
         if causal_missing(description, page_text):
             return _pending(page, "lien de causalité absent de la page", person_name, quote, iso)
-        # 28/11 : plus aucune fiche créée automatiquement. La phrase va dans la file
-        # d'attente (page admin) ; la fiche se crée à la main, avec une source vérifiée.
-        if not os.environ.get("ONRECORD_AUTO_PEOPLE"):
+        # 30/11 : création automatique de fiche réactivée par défaut (personnalité publique
+        # établie par la page, mêmes contrôles). ONRECORD_AUTO_PEOPLE=0 la coupe : la phrase
+        # part alors dans la file d'attente (page admin).
+        if os.environ.get("ONRECORD_AUTO_PEOPLE", "1").strip() in ("0", "false", "non", "off"):
             return _pending(page, PERSON_MISSING, person_name, quote, iso)
         person = {
             "id": pid,
