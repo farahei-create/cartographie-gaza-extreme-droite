@@ -12,10 +12,46 @@
           "medium": "Europe 1, page du 29 novembre 2026",
           "url": "https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113",
           "slot": ""
+        },
+        {
+          "person_id": "othman-nasrou",
+          "name": "Othman Nasrou",
+          "quote": "Je ne suis absolument pas favorable à ce qu'il puisse y avoir une alliance entre la droite et l'extrême droite dans notre pays",
+          "date": "2026-11-30",
+          "medium": "BFMTV, page du 30 novembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jordan-bardella",
+          "name": "Jordan Bardella",
+          "quote": "Ce soutien massif est la conséquence d'un engagement incontestable de notre mouvement dans la défense de nos territoires ultramarins et des Français qui y habitent, et cela à l'Assemblée nationale comme au Parlement européen.",
+          "date": "2026-11-30",
+          "medium": "franceinfo, page du 30 novembre 2026",
+          "url": "https://www.franceinfo.fr/politique/front-national/jordan-bardella-attendu-aux-antilles-pour-defendre-le-programme-presidentiel-du-rn_8306631.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marion-marechal",
+          "name": "Marion Maréchal",
+          "quote": "Sánchez, l'homme des 500 000 régularisations annoncées et des entrées massives de migrants à Ceuta, est balayé, et c'est amplement mérité. Emmanuel Macron se retrouve désormais toujours plus isolé face aux gouvernements européens favorables à une plus grande fermeté migratoire",
+          "date": "2026-11-30",
+          "medium": "Le JDD, page du 30 novembre 2026",
+          "url": "https://www.lejdd.fr/International/une-perspective-historique-marion-marechal-salue-la-victoire-des-droites-en-espagne-et-plaide-pour-un-arc-latin-190032",
+          "slot": "soir"
+        },
+        {
+          "person_id": "santiago-abascal",
+          "name": "Santiago Abascal",
+          "quote": "L'Europe a besoin d'une profonde réorganisation. La France élira son président en 2027 et Marine Le Pen, que j'ai l'honneur de compter parmi mes alliées et mes amies, est favorite ; l'Italie votera probablement à nouveau pour Giorgia Meloni. La France, l'Italie et l'Espagne ont l'occasion historique de renforcer l'axe méditerranéen et de ramener l'Europe sur la voie du bon sens",
+          "date": "2026-11-30",
+          "medium": "Le JDD, page du 30 novembre 2026",
+          "url": "https://www.lejdd.fr/International/une-perspective-historique-marion-marechal-salue-la-victoire-des-droites-en-espagne-et-plaide-pour-un-arc-latin-190032",
+          "slot": "soir"
         }
       ],
-      "count": 1,
-      "updated": "2026-11-30T03:36:35+01:00"
+      "count": 5,
+      "updated": "2026-11-30T18:10:58+01:00"
     },
     {
       "date": "2026-11-29",

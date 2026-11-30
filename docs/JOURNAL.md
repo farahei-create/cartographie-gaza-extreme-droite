@@ -4,6 +4,19 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-11-30 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 2 fiches. Pas de photo : monogramme.
+
+- Othman Nasrou, 30 novembre 2026 : « Je ne suis absolument pas favorable à ce qu'il puisse y avoir une alliance entre la droite et l'extrême droite dans notre pays » — https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html
+- Jordan Bardella, 30 novembre 2026 : « Ce soutien massif est la conséquence d'un engagement incontestable de notre mouvement dans la défense de nos territoires ultramarins et des Français qui y habitent, et cela à l'Assemblée nationale comme au Parlement européen. » — https://www.franceinfo.fr/politique/front-national/jordan-bardella-attendu-aux-antilles-pour-defendre-le-programme-presidentiel-du-rn_8306631.html#xtor=RSS-3-%5Bpolitique%5D
+- Marion Maréchal, 30 novembre 2026 : « Sánchez, l'homme des 500 000 régularisations annoncées et des entrées massives de migrants à Ceuta, est balayé, et c'est amplement mérité. Emmanuel Macron se retrouve désormais toujours plus isolé face aux gouvernements européens favorables à une plus grande fermeté migratoire » — https://www.lejdd.fr/International/une-perspective-historique-marion-marechal-salue-la-victoire-des-droites-en-espagne-et-plaide-pour-un-arc-latin-190032
+- Santiago Abascal, 30 novembre 2026 : « L'Europe a besoin d'une profonde réorganisation. La France élira son président en 2027 et Marine Le Pen, que j'ai l'honneur de compter parmi mes alliées et mes amies, est favorite ; l'Italie votera probablement à nouveau pour Giorgia Meloni. La France, l'Italie et l'Espagne ont l'occasion historique de renforcer l'axe méditerranéen et de ramener l'Europe sur la voie du bon sens » — https://www.lejdd.fr/International/une-perspective-historique-marion-marechal-salue-la-victoire-des-droites-en-espagne-et-plaide-pour-un-arc-latin-190032
+
+Écarté, en file d'attente (23) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v72`.
+
 ## 2026-11-30 — veille X et presse (48 h)
 
 Tu passes en revue les comptes X de 110 personnalités (fiches du site et autres), du 28/11 08:00 au 30/11 08:30, heure de Paris : 542 posts lus, textes longs en entier. Tu publies 36 phrases, sans nouvelle fiche. Contexte vérifié dans la presse : banquet du Canon français à Biarritz (franceinfo, AFP), interpellations en marge de la convention des jeunes du RN (franceinfo), élections en Espagne. Une étape de parcours pour Pierre-Édouard Stérin (banquet de Biarritz, franceinfo). Le module `v71_content.py` est branché après `apply_deferred` pour ne pas décaler les pages `c/` déjà en ligne.

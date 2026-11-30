@@ -3,14 +3,14 @@
     "generated": "2026-11-30",
     "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-11-30 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
-      "persons": 95,
+      "persons": 97,
       "orgs": 56,
       "edges": 214,
-      "statements": 503,
+      "statements": 507,
       "photos": 45,
       "logos": 21,
-      "videos": 29,
-      "france_nodes": 127
+      "videos": 30,
+      "france_nodes": 129
     },
     "category_order": [
       "Responsables politiques",
@@ -1164,6 +1164,14 @@
           "archived": "2026-11-28"
         },
         {
+          "quote": "Ce soutien massif est la conséquence d'un engagement incontestable de notre mouvement dans la défense de nos territoires ultramarins et des Français qui y habitent, et cela à l'Assemblée nationale comme au Parlement européen.",
+          "date": "2026-11-30",
+          "medium": "franceinfo, page du 30 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Jordan Bardella explique les très bons scores du RN aux Antilles par la mobilisation de son parti sur des problématiques locales",
+          "url": "https://www.franceinfo.fr/politique/front-national/jordan-bardella-attendu-aux-antilles-pour-defendre-le-programme-presidentiel-du-rn_8306631.html#xtor=RSS-3-%5Bpolitique%5D",
+          "theme": "Proximité extrême droite",
+          "section": "france"
+        },
+        {
           "quote": "Je félicite nos alliés de @vox_es et leur dirigeant @Santi_ABASCAL pour leur brillant résultat.",
           "date": "2026-11-29",
           "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@J_Bardella), 29 novembre 2026, 22:34, heure de Paris. Il écrit aussi que Pedro Sánchez avait fait de son pays « l'une des portes d'entrée de l'immigration vers le continent européen » ; c'est son jugement.",
@@ -1382,6 +1390,14 @@
           "date": "2026-11-23",
           "medium": "Message sur X (@MarionMarechal), 23 novembre 2026, 20:57, heure de Paris. Fratelli d'Italia est le parti de la présidente du Conseil italienne Giorgia Meloni. « islamisation » est son mot.",
           "url": "https://x.com/MarionMarechal/status/2124955638421959117",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Sánchez, l'homme des 500 000 régularisations annoncées et des entrées massives de migrants à Ceuta, est balayé, et c'est amplement mérité. Emmanuel Macron se retrouve désormais toujours plus isolé face aux gouvernements européens favorables à une plus grande fermeté migratoire",
+          "date": "2026-11-30",
+          "medium": "Le JDD, page du 30 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La proche du Rassemblement national ne manque pas de rappeler le bilan du Premier ministre socialiste Pedro Sánchez.",
+          "url": "https://www.lejdd.fr/International/une-perspective-historique-marion-marechal-salue-la-victoire-des-droites-en-espagne-et-plaide-pour-un-arc-latin-190032",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
         },
@@ -9540,6 +9556,80 @@
           "source": "Europe 1, page du 29 novembre 2026",
           "archive_url": "https://web.archive.org/web/20261129214611/https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113",
           "archived": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "othman-nasrou",
+      "name": "Othman Nasrou",
+      "type": "person",
+      "role": "porte-parole de Bruno Retailleau",
+      "description": "Othman Nasrou. La page présente cette personne comme : porte-parole de Bruno Retailleau.",
+      "statements": [
+        {
+          "quote": "Je ne suis absolument pas favorable à ce qu'il puisse y avoir une alliance entre la droite et l'extrême droite dans notre pays",
+          "date": "2026-11-30",
+          "medium": "BFMTV, page du 30 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Othman Nasrou, secrétaire général des Républicains et porte-parole de Bruno Retailleau, était l'invité de BFMTV.",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html",
+            "platform": "bfmtv.com",
+            "title": "Othman Nasrou, porte-parole de Bruno Retailleau: \"Je ne suis absolument pas favorable à ce qu'il puisse y avoir une alliance entre la droite",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261130170813/https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html",
+            "archived": "2026-11-30"
+          },
+          "archive_url": "https://web.archive.org/web/20261130170813/https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html",
+          "archived": "2026-11-30"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "parcours": [
+        {
+          "date": "2026-11-30",
+          "title": "porte-parole de Bruno Retailleau",
+          "text": "Othman Nasrou. La page présente cette personne comme : porte-parole de Bruno Retailleau.",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html",
+          "source": "BFMTV, page du 30 novembre 2026",
+          "archive_url": "https://web.archive.org/web/20261130170813/https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html",
+          "archived": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "santiago-abascal",
+      "name": "Santiago Abascal",
+      "type": "person",
+      "role": "leader de Vox",
+      "description": "Santiago Abascal. La page présente cette personne comme : leader de Vox.",
+      "statements": [
+        {
+          "quote": "L'Europe a besoin d'une profonde réorganisation. La France élira son président en 2027 et Marine Le Pen, que j'ai l'honneur de compter parmi mes alliées et mes amies, est favorite ; l'Italie votera probablement à nouveau pour Giorgia Meloni. La France, l'Italie et l'Espagne ont l'occasion historique de renforcer l'axe méditerranéen et de ramener l'Europe sur la voie du bon sens",
+          "date": "2026-11-30",
+          "medium": "Le JDD, page du 30 novembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.lejdd.fr/International/une-perspective-historique-marion-marechal-salue-la-victoire-des-droites-en-espagne-et-plaide-pour-un-arc-latin-190032",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "parcours": [
+        {
+          "date": "2026-11-30",
+          "title": "leader de Vox",
+          "text": "Santiago Abascal. La page présente cette personne comme : leader de Vox.",
+          "url": "https://www.lejdd.fr/International/une-perspective-historique-marion-marechal-salue-la-victoire-des-droites-en-espagne-et-plaide-pour-un-arc-latin-190032",
+          "source": "Le JDD, page du 30 novembre 2026"
         }
       ]
     },
