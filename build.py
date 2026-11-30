@@ -1068,6 +1068,12 @@ v63_content.apply(N, E, _b, _step, _node, L, _st)
 # Phrases automatiques dont la fiche vient d'un module vNN ci-dessus (ex. Manon Aubry, v61) :
 # appliquées ici, à la fin. Garder cet appel APRÈS le dernier module vNN.
 auto_content.apply_deferred(N, E, PIMG)
+# Mise à jour du 30/11 (veille X et presse, cache v71). Placé APRÈS apply_deferred exprès :
+# ce module ne crée aucune fiche ; avant, il décalait les numéros des pages c/ des phrases
+# automatiques différées déjà en ligne (Manon Aubry, F.-X. Bellamy, etc.).
+# Un module qui crée une fiche se branche avant apply_deferred, comme v61 à v63.
+import v71_content
+v71_content.apply(N, E, _b, _step, _node, L, _st)
 
 def _nature(e):
     if e.get("nature") in ("ascension","opposition","autre","coulisses"):

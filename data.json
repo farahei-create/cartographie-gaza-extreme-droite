@@ -6,7 +6,7 @@
       "persons": 95,
       "orgs": 56,
       "edges": 214,
-      "statements": 467,
+      "statements": 503,
       "photos": 45,
       "logos": 21,
       "videos": 29,
@@ -685,6 +685,38 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261129143226/https://www.europe1.fr/politique/nous-avons-la-possibilite-de-gagner-marine-le-pen-affiche-son-optimisme-devant-les-jeunes-du-rn-1246792?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
           "archived": "2026-11-29"
+        },
+        {
+          "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",
+          "date": "2026-11-29",
+          "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@MLP_officiel), 29 novembre 2026, 23:21, heure de Paris. Elle ajoute : « Ce scrutin confirme qu’une vague patriote traverse l’Europe » et « Au sein du groupe des Patriotes pour l’Europe, le Rassemblement national et Vox travaillent ensemble ».",
+          "url": "https://x.com/MLP_officiel/status/2127166099586494960",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Les graves violences d’extrême gauche, tout le temps, partout, en toutes occasions : les Français n’en peuvent plus et les pouvoirs publics doivent maintenant siffler la fin de la récréation.",
+          "date": "2026-11-28",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@MLP_officiel), 28 novembre 2026, 15:08, heure de Paris.",
+          "url": "https://x.com/MLP_officiel/status/2126679700340973643",
+          "theme": "France – montée des violences",
+          "section": "france"
+        },
+        {
+          "quote": "Non @BFMTV, ce qui s’est passé hier, ce ne sont pas « des tensions en marge d’un meeting du RN ».",
+          "date": "2026-11-29",
+          "medium": "Contexte : le 28 novembre 2026, la soirée de lancement du mouvement de jeunesse du RN à Paris a été perturbée ; douze personnes ont été interpellées (franceinfo, 29 novembre 2026). Message sur X (@MLP_officiel), 29 novembre 2026, 18:00, heure de Paris. Elle poursuit : « Il s’agit d’agressions par des nervis d’extrême-gauche, dits antifas, contre des jeunes militants du Rassemblement national venus hier lancer notre mouvement de jeunesse pour la présidentielle. »",
+          "url": "https://x.com/MLP_officiel/status/2127085334152249409",
+          "theme": "France – montée des violences",
+          "section": "france"
+        },
+        {
+          "quote": "Le système est saturé, ce n’est pas une fatalité, c’est le résultat de décennies de laxisme migratoire et d’une politique d’asile, devenue une filière d’immigration incontrôlable.",
+          "date": "2026-11-29",
+          "medium": "Message sur X (@MLP_officiel), 29 novembre 2026, 17:45, heure de Paris. Elle cite un rapport de la DREES (« DRESS » dans son message) selon lequel « 84 % des personnes accueillies dans les centres d’hébergement pour personnes en difficulté sociale sont de nationalité étrangère » ; le chiffre et sa lecture sont les siens, le rapport n'est pas lié.",
+          "url": "https://x.com/MLP_officiel/status/2127081629986296242",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -1130,6 +1162,22 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261128142341/https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
           "archived": "2026-11-28"
+        },
+        {
+          "quote": "Je félicite nos alliés de @vox_es et leur dirigeant @Santi_ABASCAL pour leur brillant résultat.",
+          "date": "2026-11-29",
+          "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@J_Bardella), 29 novembre 2026, 22:34, heure de Paris. Il écrit aussi que Pedro Sánchez avait fait de son pays « l'une des portes d'entrée de l'immigration vers le continent européen » ; c'est son jugement.",
+          "url": "https://x.com/J_Bardella/status/2127154274001981921",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Dissolution des milices rouges, placement des antifa sur la liste des organisations terroristes, répression maximum contre tous ceux qui attentent à la vie d'un représentant de l'Etat : nous stopperons cette extrême gauche qui menace la paix civile.",
+          "date": "2026-11-28",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@J_Bardella), 28 novembre 2026, 14:26, heure de Paris.",
+          "url": "https://x.com/J_Bardella/status/2126669060737839570",
+          "theme": "France – montée des violences",
+          "section": "france"
         }
       ],
       "sections": [
@@ -1335,6 +1383,30 @@
           "medium": "Message sur X (@MarionMarechal), 23 novembre 2026, 20:57, heure de Paris. Fratelli d'Italia est le parti de la présidente du Conseil italienne Giorgia Meloni. « islamisation » est son mot.",
           "url": "https://x.com/MarionMarechal/status/2124955638421959117",
           "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Nos amis de Vox seront indispensables à la formation d’un gouvernement et veilleront à ce que les promesses de rupture soient tenues.",
+          "date": "2026-11-29",
+          "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@MarionMarechal), 29 novembre 2026, 22:39, heure de Paris. Elle y félicite Alberto Núñez Feijóo et « mon ami » Santiago Abascal.",
+          "url": "https://x.com/MarionMarechal/status/2127155398687830484",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Les mois à venir nous offrent une perspective politique absolument historique : la constitution d’un véritable arc latin et méditerranéen, réunissant l’Italie de Giorgia Meloni, l’Espagne et, nous l’espérons tous, la France de Marine Le Pen en 2027.",
+          "date": "2026-11-29",
+          "medium": "Même message sur X (@MarionMarechal), 29 novembre 2026, 22:39, heure de Paris. Les chiffres et jugements sur Pedro Sánchez qui l'accompagnent sont les siens.",
+          "url": "https://x.com/MarionMarechal/status/2127155398687830484",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Ce n’est ni plus ni moins qu’une forme de terrorisme.",
+          "date": "2026-11-28",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@MarionMarechal), 28 novembre 2026, 18:58, heure de Paris, avec une vidéo. Elle parle de l'attaque des participants au banquet et écrit que « tous ceux qui alimentent la vindicte contre de simples convives doivent rendre des comptes ».",
+          "url": "https://x.com/MarionMarechal/status/2126737561326428267",
+          "theme": "France – montée des violences",
           "section": "france"
         }
       ],
@@ -1623,6 +1695,22 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261127150744/https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-place-sous-le-statut-de-temoin-assiste-dans-l-affaire-des-prets-accordes-au-parti-reconquete_8303232.html",
           "archived": "2026-11-27"
+        },
+        {
+          "quote": "Si l’on nous avait dit, il y a vingt ans, que manger français vous vaudrait d’être catalogué à l’extrême droite et de devenir une cible, personne ne l’aurait cru.",
+          "date": "2026-11-28",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@ZemmourEric), 28 novembre 2026, 13:17, heure de Paris. Il conclut : « Nous dissoudrons ces organisations d’extrême gauche. »",
+          "url": "https://x.com/ZemmourEric/status/2126651814221095157",
+          "theme": "France – montée des violences",
+          "section": "france"
+        },
+        {
+          "quote": "Ce mot est devenu une insulte, un permis d’attaquer utilisé par une gauche sectaire et intolérante.",
+          "date": "2026-11-29",
+          "medium": "Message sur X (@ZemmourEric), 29 novembre 2026, 19:01, heure de Paris. « Ce mot » désigne l'expression « extrême droite » : il écrit que « les antifas harcèlent mes meetings et mes séances de dédicaces, comme tous ceux qu’ils estiment d’extrême droite ».",
+          "url": "https://x.com/ZemmourEric/status/2127100724102451285",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -1787,6 +1875,22 @@
           "medium": "Message sur X (@eciotti), 22 novembre 2026, 19:12, heure de Paris, avec deux photos. Le chiffre est le sien. Il ajoute, comme maire de Nice : « Nous protégeons nos synagogues, nous effaçons chaque inscription antisémite, et nous faisons vivre la mémoire des Justes. »",
           "url": "https://x.com/eciotti/status/2124566777950818682",
           "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Lorsqu’on casse le ridicule cordon sanitaire en faisant l’union des droites, la gauche perd et nos nations retrouvent le chemin de la sécurité, de la souveraineté  et de la prospérité !",
+          "date": "2026-11-30",
+          "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@eciotti), 30 novembre 2026, 07:35, heure de Paris. Il commence par : « La victoire de l’union des droites en Espagne est un magnifique signal pour la France et l’Europe ! » Éric Ciotti préside l'UDR, alliée du RN.",
+          "url": "https://x.com/eciotti/status/2127290307746177146",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "J’apporte tout mon soutiens aux jeunes UDR et RN attaqués par des milices d’ultra gauche hier soir pour la soirée des jeunes avec Marine.",
+          "date": "2026-11-29",
+          "medium": "Contexte : le 28 novembre 2026, la soirée de lancement du mouvement de jeunesse du RN à Paris a été perturbée ; douze personnes ont été interpellées (franceinfo, 29 novembre 2026). Message sur X (@eciotti), 29 novembre 2026, 16:57, heure de Paris. Il ajoute : « Les mêmes milices aux méthodes terroristes qui ont attaqué le canon français ! »",
+          "url": "https://x.com/eciotti/status/2127069375400149199",
+          "theme": "France – montée des violences",
           "section": "france"
         }
       ],
@@ -2318,6 +2422,14 @@
           "medium": "Message sur X (@GWGoldnadel), 16 novembre 2026, 19:19, heure de Paris. Il cite un message du Parisien sur l'enquête selon laquelle l'antisémitisme est en hausse pour 8 Français sur 10.",
           "url": "https://x.com/GWGoldnadel/status/2122394263153762732",
           "theme": "Médias – structure",
+          "section": "france"
+        },
+        {
+          "quote": "Pour moi , ce sont simplement des racistes d’extrême - gauche anti français.",
+          "date": "2026-11-28",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@GWGoldnadel), 28 novembre 2026, 19:11, heure de Paris. Il parle des « opposants violents au Canon français », que France Inter appelait « antifascistes », et ajoute : « Imaginez si de bons blancs s’en prenaient à une soirée couscous ? »",
+          "url": "https://x.com/GWGoldnadel/status/2126740897501221039",
+          "theme": "France – normalisation de l'extrême droite",
           "section": "france"
         }
       ],
@@ -3829,6 +3941,30 @@
           "url": "https://x.com/BrunoRetailleau/status/2122378866601730339",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "La droite européenne de l'ordre, du travail et de la nation avance.",
+          "date": "2026-11-29",
+          "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@BrunoRetailleau), 29 novembre 2026, 22:30, heure de Paris. Il félicite le Parti populaire et Alberto Núñez Feijóo, sans citer Vox, et parle d'« immigration incontrôlée » sous le gouvernement de Pedro Sánchez.",
+          "url": "https://x.com/BrunoRetailleau/status/2127153369055744505",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Les fascistes rouges qui terrorisent les participants des banquets du canon français doivent être identifiés, poursuivis et punis sévèrement.",
+          "date": "2026-11-28",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@BrunoRetailleau), 28 novembre 2026, 17:54, heure de Paris.",
+          "url": "https://x.com/BrunoRetailleau/status/2126721498593235305",
+          "theme": "France – montée des violences",
+          "section": "france"
+        },
+        {
+          "quote": "Reprendre le contrôle de l'immigration, c'est aussi demander à ceux qui sollicitent un titre de séjour ou la nationalité française de contribuer davantage au coût de ces procédures.",
+          "date": "2026-11-28",
+          "medium": "Message sur X (@BrunoRetailleau), 28 novembre 2026, 17:03, heure de Paris. Il annonce l'adoption par le Sénat, dans le budget 2027, de son amendement doublant les taxes sur les titres de séjour et portant à 1 000 € le droit de timbre des demandes de naturalisation ; le chiffre de 350 millions d'euros de recettes est le sien.",
+          "url": "https://x.com/BrunoRetailleau/status/2126708627436142795",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -3990,6 +4126,14 @@
           "section": "gaza",
           "archive_url": "https://web.archive.org/web/20251219054155/https://www.franceinfo.fr/monde/proche-orient/guerre/la-paix-est-possible-emmanuel-macron-annonce-que-la-france-va-reconnaitre-l-etat-de-palestine-en-septembre_7396969.html",
           "archived": "2025-12-19"
+        },
+        {
+          "quote": "Félicitations à Alberto Núñez Feijóo pour sa victoire. La France est prête à travailler ensemble pour une Europe plus forte et plus souveraine, fidèle à ses valeurs.",
+          "date": "2026-11-29",
+          "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@EmmanuelMacron), 29 novembre 2026, 23:19, heure de Paris. Il remercie aussi Pedro Sánchez ; Vox n'est pas cité.",
+          "url": "https://x.com/EmmanuelMacron/status/2127165576350990479",
+          "theme": "Nuance / contexte",
+          "section": "france"
         }
       ],
       "sections": [
@@ -4155,6 +4299,15 @@
           "source": "franceinfo (AFP) ; LCP",
           "archive_url": "https://web.archive.org/web/20261114193620/https://www.franceinfo.fr/societe/justice/pierre-edouard-sterin-milliardaire-proche-de-l-extreme-droite-sera-juge-en-janvier-pour-son-refus-de-venir-devant-les-deputes_8280011.html",
           "archived": "2026-11-14"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Banquet du Canon français à Biarritz",
+          "text": "Heurts autour d'un banquet du Canon français, entreprise dont il est actionnaire selon franceinfo ; sept policiers et cinq convives blessés, enquête du parquet de Bayonne.",
+          "url": "https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html",
+          "source": "franceinfo",
+          "archive_url": "https://web.archive.org/web/20261129195555/https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html",
+          "archived": "2026-11-29"
         }
       ],
       "sphere": "argent"
@@ -5128,6 +5281,14 @@
           "url": "https://x.com/JLMelenchon/status/2122246135523787044",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "En Espagne, la droite ramène l'extrême droite au pouvoir. Tristesse totale.",
+          "date": "2026-11-30",
+          "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@JLMelenchon), 30 novembre 2026, 07:36, heure de Paris.",
+          "url": "https://x.com/JLMelenchon/status/2127290741882077368",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -5358,6 +5519,14 @@
           "date": "2026-11-23",
           "medium": "Message sur X (@Fabien_Roussel), 23 novembre 2026, 08:21, heure de Paris. Selon 20 Minutes (23 novembre 2026), une enquête préliminaire est ouverte à Fontainebleau et confiée à l'IGPN après des révélations sur des propos racistes et un salut nazi à l'École nationale supérieure de police de Cannes-Écluse.",
           "url": "https://x.com/Fabien_Roussel/status/2124765353595072842",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Des propos racistes et des saluts nazis ont été constatés au « Canon Français » ; ils sont organisés par le milliardaire d’extrême droite Stérin.",
+          "date": "2026-11-29",
+          "medium": "Selon franceinfo et l'AFP (France 24, 28 novembre 2026), une enquête a été ouverte en mai par le parquet de Caen après des signalements de saluts nazis et de propos xénophobes lors d'un banquet du 18 avril ; un cofondateur parle d'un « bras gauche levé » pendant la Marseillaise et dit « ne pas tolérer les nazis » ; les fondateurs réfutent toute étiquette politique. Franceinfo écrit que Pierre-Édouard Stérin compte parmi les actionnaires de l'entreprise organisatrice. Message sur X (@Fabien_Roussel), 29 novembre 2026, 18:29, heure de Paris.",
+          "url": "https://x.com/Fabien_Roussel/status/2127092506785649115",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
         }
@@ -5682,6 +5851,22 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261117040744/https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci",
           "archived": "2026-11-17"
+        },
+        {
+          "quote": "Éric Zemmour, c'est pas la droite, c'est l'extrême droite. Il est hors de question qu'il y participe.",
+          "date": "2026-11-28",
+          "medium": "Message sur X (@GabrielAttal), 28 novembre 2026, 22:08, heure de Paris, extrait de son passage sur LCI. Il parle de la primaire qu'il propose « pour permettre d'éviter un deuxième tour entre l'extrême gauche et l'extrême droite ».",
+          "url": "https://x.com/GabrielAttal/status/2126785337741750749",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Marine Le Pen propose un changement de régime.",
+          "date": "2026-11-28",
+          "medium": "Message sur X (@GabrielAttal), 28 novembre 2026, 22:10, heure de Paris. Il ajoute : « Quand elle s'attaque aux associations. Quand elle s'attaque à la liberté de la presse. Elle veut nous rapprocher de la Hongrie sous Viktor Orbán. » C'est son jugement.",
+          "url": "https://x.com/GabrielAttal/status/2126785895819051193",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -5894,6 +6079,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261123072342/https://www.rtl.fr/actu/politique/on-ne-craint-pas-la-concurrence-sur-rtl-sarah-knafo-dit-croire-plus-que-jamais-a-une-primaire-a-droite-et-assure-qu-il-n-est-absolument-pas-question-qu-eric-zemmour-se-retire-7900699235",
           "archived": "2026-11-23"
+        },
+        {
+          "quote": "Un journaliste qui met un signe égal entre les deux a choisi son camp, celui de l'extrême gauche, et doit être rappelé à l'ordre.",
+          "date": "2026-11-29",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@knafo_sarah), 29 novembre 2026, 14:00, heure de Paris. Elle reproche à franceinfo de parler du « très controversé » Canon français et à d'autres médias d'évoquer des échauffourées.",
+          "url": "https://x.com/knafo_sarah/status/2127024943808303479",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -5987,6 +6180,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261117080627/https://tvmag.lefigaro.fr/programme-tv/actu-tele/mais-pour-qui-il-se-prend-la-colere-de-pascal-praud-cnews-contre-benjamin-duhamel-france-inter-20261116",
           "archived": "2026-11-17"
+        },
+        {
+          "quote": "Ce ne sont pas des échauffourées entre participants et manifestants. Ce sont des attaques de militants d’extrême gauche contre de braves gens qui venaient dîner et passer une soirée à chanter des tubes de la variété française.",
+          "date": "2026-11-29",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@PascalPraud), 29 novembre 2026, 11:57, heure de Paris. Il commence par : « Sonia a trouvé les mots justes. »",
+          "url": "https://x.com/PascalPraud/status/2126994023264977221",
+          "theme": "France – montée des violences",
+          "section": "france"
         }
       ],
       "sections": [
@@ -7564,6 +7765,14 @@
           "url": "https://x.com/jnbarrot/status/2120953009983127868",
           "theme": "Gaza – déclarations",
           "section": "gaza"
+        },
+        {
+          "quote": "Avec 7 pays, la France exhorte l'Autorité palestinienne à organiser au plus vite les élections législatives qui devaient se tenir aujourd'hui et qui ont été repoussées sans raison valable.",
+          "date": "2026-11-28",
+          "medium": "Message sur X (@jnbarrot), ministre de l'Europe et des Affaires étrangères, 28 novembre 2026, 18:18, heure de Paris. Il ajoute qu'« il est urgent de redonner la parole au peuple palestinien ».",
+          "url": "https://x.com/jnbarrot/status/2126727416198365535",
+          "theme": "Gaza – déclarations",
+          "section": "gaza"
         }
       ],
       "sections": [
@@ -7886,6 +8095,30 @@
           "url": "https://x.com/MathildePanot/status/2122340463986258359",
           "theme": "France – montée des violences",
           "section": "france"
+        },
+        {
+          "quote": "Saluts nazis, agressions, insultes homophobes et racistes : voilà ce qu'est le Canon Français. Nous demandons l'interdiction des rassemblements du Canon Français.",
+          "date": "2026-11-29",
+          "medium": "Selon franceinfo et l'AFP (France 24, 28 novembre 2026), une enquête a été ouverte en mai par le parquet de Caen après des signalements de saluts nazis et de propos xénophobes lors d'un banquet du 18 avril ; un cofondateur parle d'un « bras gauche levé » pendant la Marseillaise et dit « ne pas tolérer les nazis » ; les fondateurs réfutent toute étiquette politique. Message sur X (@MathildePanot), 29 novembre 2026, 18:33, heure de Paris.",
+          "url": "https://x.com/MathildePanot/status/2127093645215936831",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Vos collègues journalistes de Belgique n'invitent pas l'extrême droite. Résultat : leur idéologie raciste ne prospère pas dans les médias.",
+          "date": "2026-11-29",
+          "medium": "Message sur X (@MathildePanot), 29 novembre 2026, 18:51, heure de Paris, avec une vidéo. Elle ajoute : « Avec Jean-Luc Mélenchon, nous battrons l'extrême droite dans les urnes en 2027. »",
+          "url": "https://x.com/MathildePanot/status/2127098210875240834",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "J'appelle à la libération immédiate de Hussam Abu Safiya, pédiatre et directeur de l'hôpital Nord de Gaza, qui fait partie des 95 personnels de santé emprisonnés illégalement dans des geôles israéliennes.",
+          "date": "2026-11-29",
+          "medium": "Message sur X (@MathildePanot), 29 novembre 2026, 19:28, heure de Paris, Journée internationale de solidarité avec le peuple palestinien. Le chiffre de 95 personnels de santé et la qualification de la détention sont les siens.",
+          "url": "https://x.com/MathildePanot/status/2127107334048723352",
+          "theme": "Gaza – déclarations",
+          "section": "gaza"
         }
       ],
       "sections": [
@@ -7916,6 +8149,14 @@
           "date": "2026-11-15",
           "medium": "Message sur X (@jylgallou), 15 novembre 2026, 23:59, heure de Paris. Le post est coupé à 280 caractères. Texte du post lu via l'API X, heure de Paris. Le post s'arrête à la limite des 280 caractères lorsqu'il est incomplet.",
           "url": "https://x.com/jylgallou/status/2122102144966742481",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "La stratégie de #dediabolisation est une catastrophe : elle offre la tranquillité hors période électorale et renforce la diabolisation en période électorale",
+          "date": "2026-11-28",
+          "medium": "Message sur X (@jylgallou), 28 novembre 2026, 22:14, heure de Paris. Il commence par : « Le drame de la droite et du #Rn c’est de ne jamais cesser d’accepter les angles de diabolisation de la gauche. »",
+          "url": "https://x.com/jylgallou/status/2126786808805523657",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
         }
@@ -8541,6 +8782,14 @@
             "title": "Sébastien Chenu assure qu'\"il n'y a pas d'antisémites au Rassemblement national\"",
             "source": "BFMTV"
           }
+        },
+        {
+          "quote": "L’extrême gauche a décidé de faire peser, dans cette campagne présidentielle, un climat de violence.",
+          "date": "2026-11-29",
+          "medium": "Contexte : le 28 novembre 2026, la soirée de lancement du mouvement de jeunesse du RN à Paris a été perturbée ; douze personnes ont été interpellées (franceinfo, 29 novembre 2026). Message sur X (@sebchenu), 29 novembre 2026, 15:30, heure de Paris, extrait de son passage sur BFMTV (#BFMPolitique).",
+          "url": "https://x.com/sebchenu/status/2127047432261317066",
+          "theme": "France – montée des violences",
+          "section": "france"
         }
       ],
       "sections": [
@@ -8930,6 +9179,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261128142341/https://www.europe1.fr/politique/presidentielle-2027-trop-macroniste-pour-les-uns-trop-proche-du-rn-pour-les-autres-david-lisnard-le-candidat-qui-inquiete-1246660?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
           "archived": "2026-11-28"
+        },
+        {
+          "quote": "Comme avec les violences subies par les personnes du Canon Français, la rédaction « numérique » de BFMTV gangrenée par les gauchistes banalise les agressions de la gauche, dissimule qu’ils appartiennent en partie à LFI.",
+          "date": "2026-11-29",
+          "medium": "Contexte : le 28 novembre 2026, la soirée de lancement du mouvement de jeunesse du RN à Paris a été perturbée ; douze personnes ont été interpellées (franceinfo, 29 novembre 2026). Message sur X (@JphTanguy), 29 novembre 2026, 11:59, heure de Paris. C'est son jugement sur la rédaction de BFMTV ; la réponse de la chaîne n'est pas citée ici.",
+          "url": "https://x.com/JphTanguy/status/2126994456389775560",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -9108,6 +9365,14 @@
           "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-je-veux-l-eliminer-de-la-competition-declare-david-lisnard-candidat-a-l-election-presidentielle-pour-justifier-d-ouvrir-a-eric-zemmour-une-primaire-de-la-droite-et-du-centre_VN-202611220360.html",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Est-ce qu’on se rend compte du degré de tyrannie qu’essaient d’imposer en France ces néo-fascistes qui osent s’appeler « antifascistes » ?",
+          "date": "2026-11-28",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@davidlisnard), 28 novembre 2026, 16:39, heure de Paris.",
+          "url": "https://x.com/davidlisnard/status/2126702502045176106",
+          "theme": "France – montée des violences",
+          "section": "france"
         }
       ],
       "sections": [
@@ -9251,6 +9516,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261129214611/https://www.europe1.fr/societe/faut-il-interdire-le-canon-francais-un-debat-de-franceinfo-suscite-la-stupefaction-de-francois-xavier-bellamy-1247113",
           "archived": "2026-11-29"
+        },
+        {
+          "quote": "Il est sidérant que le pouvoir laisse ces individus violents agir impunément et dicter leur loi.",
+          "date": "2026-11-28",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@fxbellamy), 28 novembre 2026, 14:16, heure de Paris. Il conclut : « Total soutien aux organisateurs du Canon français. »",
+          "url": "https://x.com/fxbellamy/status/2126666491839869139",
+          "theme": "France – montée des violences",
+          "section": "france"
         }
       ],
       "sections": [
@@ -9436,6 +9709,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261127191706/https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-on-voit-ici-le-vrai-visage-du-rassemblement-national-selon-l-eurodeputee-lfi-manon-aubry_8302719.html",
           "archived": "2026-11-27"
+        },
+        {
+          "quote": "Partout en Europe, la déchéance des droites dites \"républicaines\" qui ouvrent la voie à l'extrême droite est sidérante.",
+          "date": "2026-11-29",
+          "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@ManonAubryFr), 29 novembre 2026, 22:47, heure de Paris. Elle ajoute : « En France aussi, nous devons organiser la résistance face à l'extrême-droite. »",
+          "url": "https://x.com/ManonAubryFr/status/2127157602760994831",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -9487,6 +9768,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261128033606/https://www.bfmtv.com/politique/direct-presidentielle-2027-a-bruxelles-emmanuel-macron-tacle-la-drole-d-arrogance-de-marine-le-pen-et-reagit-aux-propos-de-teddy-riner_LN-202611270192.html",
           "archived": "2026-11-28"
+        },
+        {
+          "quote": "La théorie raciste du « grand remplacement » désigne un ennemi de l'intérieur et légitime le recours à la violence.",
+          "date": "2026-11-28",
+          "medium": "Message sur X (@RoyalSegolene), 28 novembre 2026, 16:41, heure de Paris. Elle poursuit : « C’est en ce sens que l’extrême droite arme et prétend « nettoyer » en toute bonne conscience « patriote ». » C'est son jugement.",
+          "url": "https://x.com/RoyalSegolene/status/2126703123830079850",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -9562,6 +9851,14 @@
           "medium": "Même message sur X, 15 novembre 2026. Il termine par « Vive CNews et vive la liberté d’expression ! ».",
           "url": "https://x.com/Aminelkhatmi/status/2122031054991262063",
           "theme": "Médias – structure",
+          "section": "france"
+        },
+        {
+          "quote": "Je voterai pour n’importe qui se trouvera face à ces malades !",
+          "date": "2026-11-29",
+          "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@Aminelkhatmi), 29 novembre 2026, 22:16, heure de Paris. La phrase précédente du message : « Les collabos des islamistes, qui charrient derrière eux la lie de ce pays, reprochent à de braves gens de se réunir pour danser et chanter. » Personne n'est nommé.",
+          "url": "https://x.com/Aminelkhatmi/status/2127149767612346484",
+          "theme": "France – normalisation de l'extrême droite",
           "section": "france"
         }
       ],
