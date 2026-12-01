@@ -4,6 +4,17 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-01 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
+
+- Marine Le Pen, 30 novembre 2026 : « ce scrutin (confirmait) qu'une vague patriote traverse l'Europe » — https://www.bfmtv.com/international/europe/espagne/donald-trump-se-rejouit-marine-le-pen-salue-un-resultat-historique-les-reactions-apres-la-victoire-de-la-droite-et-de-l-extreme-droite-en-espagne_AV-202611300154.html
+- Raphaël Glucksmann, 30 novembre 2026 : « Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité ! » — https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html
+
+Écarté, en file d'attente (25) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v73`.
+
 ## 2026-11-30 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 2 fiches. Pas de photo : monogramme.

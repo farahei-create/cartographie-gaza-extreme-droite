@@ -427,6 +427,32 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-11-30"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "ce scrutin (confirmait) qu'une vague patriote traverse l'Europe",
+      "date": "2026-11-30",
+      "medium": "BFMTV, page du 30 novembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/international/europe/espagne/donald-trump-se-rejouit-marine-le-pen-salue-un-resultat-historique-les-reactions-apres-la-victoire-de-la-droite-et-de-l-extreme-droite-en-espagne_AV-202611300154.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-01"
+    },
+    {
+      "person_id": "raphael-glucksmann",
+      "quote": "Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !",
+      "date": "2026-11-30",
+      "medium": "BFMTV, page du 30 novembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Après les violences au banquet du canon français, Raphaël Glucksmann, candidat PS à la présidentielle a déclaré sur X",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html",
+        "platform": "bfmtv.com",
+        "title": "Banquet du canon français: \"Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !\", déclare sur X, Rap",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-01"
     }
   ],
   "edges": [],
@@ -465,6 +491,11 @@
       "date": "2026-11-30",
       "statements": 4,
       "people": 2
+    },
+    {
+      "date": "2026-12-01",
+      "statements": 2,
+      "people": 0
     }
   ]
 }

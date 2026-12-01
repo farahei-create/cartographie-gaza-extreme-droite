@@ -2,6 +2,31 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "ce scrutin (confirmait) qu'une vague patriote traverse l'Europe",
+          "date": "2026-11-30",
+          "medium": "BFMTV, page du 30 novembre 2026",
+          "url": "https://www.bfmtv.com/international/europe/espagne/donald-trump-se-rejouit-marine-le-pen-salue-un-resultat-historique-les-reactions-apres-la-victoire-de-la-droite-et-de-l-extreme-droite-en-espagne_AV-202611300154.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "raphael-glucksmann",
+          "name": "Raphaël Glucksmann",
+          "quote": "Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !",
+          "date": "2026-11-30",
+          "medium": "BFMTV, page du 30 novembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html",
+          "slot": "matin"
+        }
+      ],
+      "count": 2,
+      "updated": "2026-12-01T07:12:02+01:00"
+    },
+    {
       "date": "2026-11-30",
       "items": [
         {
