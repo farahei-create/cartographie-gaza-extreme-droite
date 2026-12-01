@@ -453,6 +453,64 @@
         "source": "BFMTV"
       },
       "added": "2026-12-01"
+    },
+    {
+      "person_id": "david-lisnard",
+      "quote": "Condamné par la justice de l'État parce qu'il a refusé de marier quelqu'un que l'État avait interdit d'être là (...) C'est absurde, c'est injuste, c'est grave",
+      "date": "2026-12-01",
+      "medium": "BFMTV, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Plusieurs candidats à la présidentielle lui ont apporté leur soutien, à l'image de David Lisnard.",
+      "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+        "platform": "bfmtv.com",
+        "title": "\"Injuste\", \"Inversion des valeurs\", \"défaillance de l'État\": la droite et l'extrême droite s'indignent de la condamnation de Robert Ménard",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-01"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "la défaillance de l'État, incapable de lutter contre l'immigration illégale et de renvoyer les OQTF",
+      "date": "2026-12-01",
+      "medium": "BFMTV, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+        "platform": "bfmtv.com",
+        "title": "\"Injuste\", \"Inversion des valeurs\", \"défaillance de l'État\": la droite et l'extrême droite s'indignent de la condamnation de Robert Ménard",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-01"
+    },
+    {
+      "person_id": "jordan-bardella",
+      "quote": "une inversion des valeurs que les Français ne comprennent pas et ne supportent plus",
+      "date": "2026-12-01",
+      "medium": "BFMTV, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+        "platform": "bfmtv.com",
+        "title": "\"Injuste\", \"Inversion des valeurs\", \"défaillance de l'État\": la droite et l'extrême droite s'indignent de la condamnation de Robert Ménard",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-01"
+    },
+    {
+      "person_id": "sebastien-chenu",
+      "quote": "Si je considère les résultats obtenus par Giorgia Meloni dans un contexte très différent, il est toujours intéressant de pouvoir échanger des points de vue",
+      "date": "2026-12-01",
+      "medium": "Le Figaro, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sébastien Chenu a précisé que Marine Le Pen s'intéressait particulièrement au bilan de Giorgia Meloni à la tête du gouvernement, malgré les contextes politiques différents en France et en Italie.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/il-est-toujours-interessant-de-pouvoir-echanger-des-points-de-vue-marine-le-pen-va-rencontrer-giorgia-meloni-dimanche-a-rome-20261201",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-12-01"
     }
   ],
   "edges": [],
@@ -495,6 +553,11 @@
     {
       "date": "2026-12-01",
       "statements": 2,
+      "people": 0
+    },
+    {
+      "date": "2026-12-01",
+      "statements": 4,
       "people": 0
     }
   ]

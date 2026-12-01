@@ -6,6 +6,19 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-01 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.
+
+- David Lisnard, 1 décembre 2026 : « Condamné par la justice de l'État parce qu'il a refusé de marier quelqu'un que l'État avait interdit d'être là (...) C'est absurde, c'est injuste, c'est grave » — https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html
+- Marine Le Pen, 1 décembre 2026 : « la défaillance de l'État, incapable de lutter contre l'immigration illégale et de renvoyer les OQTF » — https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html
+- Jordan Bardella, 1 décembre 2026 : « une inversion des valeurs que les Français ne comprennent pas et ne supportent plus » — https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html
+- Sébastien Chenu, 1 décembre 2026 : « Si je considère les résultats obtenus par Giorgia Meloni dans un contexte très différent, il est toujours intéressant de pouvoir échanger des points de vue » — https://www.lefigaro.fr/elections/presidentielles/il-est-toujours-interessant-de-pouvoir-echanger-des-points-de-vue-marine-le-pen-va-rencontrer-giorgia-meloni-dimanche-a-rome-20261201
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v74`.
+
+## 2026-12-01 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
 
 - Marine Le Pen, 30 novembre 2026 : « ce scrutin (confirmait) qu'une vague patriote traverse l'Europe » — https://www.bfmtv.com/international/europe/espagne/donald-trump-se-rejouit-marine-le-pen-salue-un-resultat-historique-les-reactions-apres-la-victoire-de-la-droite-et-de-l-extreme-droite-en-espagne_AV-202611300154.html

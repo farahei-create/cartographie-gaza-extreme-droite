@@ -6,10 +6,10 @@
       "persons": 97,
       "orgs": 56,
       "edges": 214,
-      "statements": 509,
+      "statements": 513,
       "photos": 45,
       "logos": 21,
-      "videos": 31,
+      "videos": 34,
       "france_nodes": 129
     },
     "category_order": [
@@ -697,6 +697,24 @@
           "archived": "2026-12-01"
         },
         {
+          "quote": "la défaillance de l'État, incapable de lutter contre l'immigration illégale et de renvoyer les OQTF",
+          "date": "2026-12-01",
+          "medium": "BFMTV, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+            "platform": "bfmtv.com",
+            "title": "\"Injuste\", \"Inversion des valeurs\", \"défaillance de l'État\": la droite et l'extrême droite s'indignent de la condamnation de Robert Ménard",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261201181422/https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+            "archived": "2026-12-01"
+          },
+          "archive_url": "https://web.archive.org/web/20261201181422/https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+          "archived": "2026-12-01"
+        },
+        {
           "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",
           "date": "2026-11-29",
           "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@MLP_officiel), 29 novembre 2026, 23:21, heure de Paris. Elle ajoute : « Ce scrutin confirme qu’une vague patriote traverse l’Europe » et « Au sein du groupe des Patriotes pour l’Europe, le Rassemblement national et Vox travaillent ensemble ».",
@@ -1180,6 +1198,24 @@
           "url": "https://www.franceinfo.fr/politique/front-national/jordan-bardella-attendu-aux-antilles-pour-defendre-le-programme-presidentiel-du-rn_8306631.html#xtor=RSS-3-%5Bpolitique%5D",
           "theme": "Proximité extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "une inversion des valeurs que les Français ne comprennent pas et ne supportent plus",
+          "date": "2026-12-01",
+          "medium": "BFMTV, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+            "platform": "bfmtv.com",
+            "title": "\"Injuste\", \"Inversion des valeurs\", \"défaillance de l'État\": la droite et l'extrême droite s'indignent de la condamnation de Robert Ménard",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261201181422/https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+            "archived": "2026-12-01"
+          },
+          "archive_url": "https://web.archive.org/web/20261201181422/https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+          "archived": "2026-12-01"
         },
         {
           "quote": "Je félicite nos alliés de @vox_es et leur dirigeant @Santi_ABASCAL pour leur brillant résultat.",
@@ -8828,6 +8864,14 @@
           }
         },
         {
+          "quote": "Si je considère les résultats obtenus par Giorgia Meloni dans un contexte très différent, il est toujours intéressant de pouvoir échanger des points de vue",
+          "date": "2026-12-01",
+          "medium": "Le Figaro, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sébastien Chenu a précisé que Marine Le Pen s'intéressait particulièrement au bilan de Giorgia Meloni à la tête du gouvernement, malgré les contextes politiques différents en France et en Italie.",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/il-est-toujours-interessant-de-pouvoir-echanger-des-points-de-vue-marine-le-pen-va-rencontrer-giorgia-meloni-dimanche-a-rome-20261201",
+          "theme": "Proximité extrême droite",
+          "section": "france"
+        },
+        {
           "quote": "L’extrême gauche a décidé de faire peser, dans cette campagne présidentielle, un climat de violence.",
           "date": "2026-11-29",
           "medium": "Contexte : le 28 novembre 2026, la soirée de lancement du mouvement de jeunesse du RN à Paris a été perturbée ; douze personnes ont été interpellées (franceinfo, 29 novembre 2026). Message sur X (@sebchenu), 29 novembre 2026, 15:30, heure de Paris, extrait de son passage sur BFMTV (#BFMPolitique).",
@@ -9409,6 +9453,24 @@
           "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-je-veux-l-eliminer-de-la-competition-declare-david-lisnard-candidat-a-l-election-presidentielle-pour-justifier-d-ouvrir-a-eric-zemmour-une-primaire-de-la-droite-et-du-centre_VN-202611220360.html",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Condamné par la justice de l'État parce qu'il a refusé de marier quelqu'un que l'État avait interdit d'être là (...) C'est absurde, c'est injuste, c'est grave",
+          "date": "2026-12-01",
+          "medium": "BFMTV, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Plusieurs candidats à la présidentielle lui ont apporté leur soutien, à l'image de David Lisnard.",
+          "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+            "platform": "bfmtv.com",
+            "title": "\"Injuste\", \"Inversion des valeurs\", \"défaillance de l'État\": la droite et l'extrême droite s'indignent de la condamnation de Robert Ménard",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261201181422/https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+            "archived": "2026-12-01"
+          },
+          "archive_url": "https://web.archive.org/web/20261201181422/https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+          "archived": "2026-12-01"
         },
         {
           "quote": "Est-ce qu’on se rend compte du degré de tyrannie qu’essaient d’imposer en France ces néo-fascistes qui osent s’appeler « antifascistes » ?",
