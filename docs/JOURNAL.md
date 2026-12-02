@@ -6,6 +6,18 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-02 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
+
+- Marine Tondelier, 2 décembre 2026 : « L'union, il y a ceux qui en parlent et il y a ceux qui la font » — https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]
+- Marine Le Pen, 2 décembre 2026 : « La Cour de cassation ne peut pas confirmer mon inéligibilité. Si elle valide l'arrêt de la cour d'appel, elle confirme au contraire que celle-ci est purgée. Certains cherchent à instiller le doute et à faire croire que, si je gagnais, je perdrais » — https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D
+- Marine Le Pen, 2 décembre 2026 : « C'est une tentative de déstabilisation, c'est évident et c'est grossier » — https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D
+
+Écarté, en file d'attente (30) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v76`.
+
+## 2026-12-02 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases et 1 fiche. Pas de photo : monogramme.
 
 - Valérie Pécresse, 1 décembre 2026 : « Un clandestin sommé de quitter la France, un maire sommé de le marier, et c'est le maire qui est condamné. On marche littéralement sur la tête ! » — https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html

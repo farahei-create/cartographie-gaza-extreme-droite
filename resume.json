@@ -21,10 +21,37 @@
           "medium": "Public Sénat, page du 1 décembre 2026",
           "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg",
           "slot": "matin"
+        },
+        {
+          "person_id": "marine-tondelier",
+          "name": "Marine Tondelier",
+          "quote": "L'union, il y a ceux qui en parlent et il y a ceux qui la font",
+          "date": "2026-12-02",
+          "medium": "franceinfo, page du 2 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "La Cour de cassation ne peut pas confirmer mon inéligibilité. Si elle valide l'arrêt de la cour d'appel, elle confirme au contraire que celle-ci est purgée. Certains cherchent à instiller le doute et à faire croire que, si je gagnais, je perdrais",
+          "date": "2026-12-02",
+          "medium": "franceinfo, page du 2 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "C'est une tentative de déstabilisation, c'est évident et c'est grossier",
+          "date": "2026-12-02",
+          "medium": "franceinfo, page du 2 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
         }
       ],
-      "count": 2,
-      "updated": "2026-12-02T01:03:35+01:00"
+      "count": 5,
+      "updated": "2026-12-02T19:15:28+01:00"
     },
     {
       "date": "2026-12-01",
