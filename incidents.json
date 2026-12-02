@@ -2,6 +2,15 @@
   "_notice": "Journal des problèmes du relevé automatique. Lu par la page admin. Pas lié depuis le site.",
   "items": [
     {
+      "id": "1999552aa1db",
+      "at": "2026-12-02T18:23:28Z",
+      "kind": "workflow",
+      "title": "Le relevé automatique a échoué",
+      "detail": "Une étape du workflow s'est arrêtée avant la publication. Rien n'a été publié pendant ce passage. Détail technique : https://github.com/farahei-create/cartographie-gaza-extreme-droite/actions/runs/46936068073",
+      "count": 1,
+      "resolved": false
+    },
+    {
       "id": "4d14c4a07476",
       "at": "2026-11-30T02:09:52Z",
       "kind": "personne_sans_fiche",
