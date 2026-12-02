@@ -4,6 +4,17 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-02 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Valérie Pécresse, 1 décembre 2026 : « Un clandestin sommé de quitter la France, un maire sommé de le marier, et c'est le maire qui est condamné. On marche littéralement sur la tête ! » — https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html
+- Stéphane Demilly, 1 décembre 2026 : « La vraie question s'adresse au gouvernement. Est-ce qu'il veut ou il ne veut pas mettre en place ce texte ? Emmanuel Macron a apporté son soutien à ce texte comme le garde des Sceaux ou encore le président de l'Association des maires de France, David Lisnard. Alors qu'est-ce qu'on attend ? » — https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg
+
+Écarté, en file d'attente (34) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v75`.
+
 ## 2026-12-01 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.

@@ -47,6 +47,18 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "stephane-demilly",
+      "name": "Stéphane Demilly",
+      "type": "person",
+      "role": "sénateur",
+      "description": "Stéphane Demilly. La page présente cette personne comme : sénateur.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
     }
   ],
   "statements": [
@@ -511,6 +523,32 @@
       "theme": "Proximité extrême droite",
       "section": "france",
       "added": "2026-12-01"
+    },
+    {
+      "person_id": "valerie-pecresse",
+      "quote": "Un clandestin sommé de quitter la France, un maire sommé de le marier, et c'est le maire qui est condamné. On marche littéralement sur la tête !",
+      "date": "2026-12-01",
+      "medium": "BFMTV, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
+        "platform": "bfmtv.com",
+        "title": "\"Injuste\", \"Inversion des valeurs\", \"défaillance de l'État\": la droite et l'extrême droite s'indignent de la condamnation de Robert Ménard",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "person_id": "stephane-demilly",
+      "quote": "La vraie question s'adresse au gouvernement. Est-ce qu'il veut ou il ne veut pas mettre en place ce texte ? Emmanuel Macron a apporté son soutien à ce texte comme le garde des Sceaux ou encore le président de l'Association des maires de France, David Lisnard. Alors qu'est-ce qu'on attend ?",
+      "date": "2026-12-01",
+      "medium": "Public Sénat, page du 1 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-02"
     }
   ],
   "edges": [],
@@ -559,6 +597,11 @@
       "date": "2026-12-01",
       "statements": 4,
       "people": 0
+    },
+    {
+      "date": "2026-12-02",
+      "statements": 2,
+      "people": 1
     }
   ]
 }
