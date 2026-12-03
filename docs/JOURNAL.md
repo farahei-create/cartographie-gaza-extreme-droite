@@ -6,6 +6,23 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-03 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 8 phrases et 2 fiches. Pas de photo : monogramme.
+
+- Marine Le Pen, 3 décembre 2026 : « Oui, je dénoncerai la reconnaissance tout en expliquant que je serai la première fervente à défendre l'existence de deux Etats, et donc la reconnaissance de la Palestine, lorsque cet Etat ne sera plus un Etat terroriste à la main du Hamas » — https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]
+- Mathilde Panot, 3 décembre 2026 : « Oui j'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents et à discuter politique dans tous les moments de famille qui vont venir » — https://www.cnews.fr/france/2026-12-03/je-ne-dis-pas-de-ne-plus-aller-voir-ses-grands-parents-je-racontais-une-anecdote
+- Robert Ménard, 2 décembre 2026 : « sidéré de ce verdict » — https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf
+- Stéphane Wilmotte, 2 décembre 2026 : « Si j'avais marié la personne et s'il y avait eu un problème après, vous les journalistes, vous auriez dit que le maire a permis à cette personne de rester » — https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf
+- Thomas Portes, 3 décembre 2026 : « Le "préfet" nervi Alexandre Brugère, porte-flingue du RN, veut ce soir empêcher Raphaël Arnault de s'exprimer. Cette conférence aura quand même lieu » — https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368
+- Thomas Portes, 3 décembre 2026 : « En 2027, nous ferons le ménage dans le corps préfectoral pour en finir avec ces petits soldats à la solde de l'extrême droite. » — https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368
+- Laurent Nuñez, 3 décembre 2026 : « Je condamne cette attaque indigne de Thomas Portes envers le préfet Alexandre Brugère, qui a interdit par arrêté la conférence de Raphaël Arnault dans une librairie de Nanterre. » — https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368
+- Marine Le Pen, 3 décembre 2026 : « Drôle d'arrogance pour Emmanuel Macron de penser, après avoir ruiné la France et désuni le peuple français, qu'il serait probablement réélu s'il pouvait se représenter » — https://www.huffingtonpost.fr/politique/article/marine-le-pen-reprend-cette-moquerie-de-macron-en-reponse-a-son-interview-au-time_368653.html
+
+Écarté, en file d'attente (31) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v78`.
+
+## 2026-12-03 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.
 
 - Pascal Praud, 2 décembre 2026 : « Le problème, c'est que les gens ne perçoivent pas Marine Le Pen forcément comme une extrême, à tort ou à raison » — https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique

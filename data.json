@@ -3,14 +3,14 @@
     "generated": "2026-12-03",
     "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-03 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
-      "persons": 98,
+      "persons": 100,
       "orgs": 56,
       "edges": 214,
-      "statements": 522,
+      "statements": 530,
       "photos": 45,
       "logos": 21,
       "videos": 35,
-      "france_nodes": 130
+      "france_nodes": 132
     },
     "category_order": [
       "Responsables politiques",
@@ -751,6 +751,26 @@
           "url": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Oui, je dénoncerai la reconnaissance tout en expliquant que je serai la première fervente à défendre l'existence de deux Etats, et donc la reconnaissance de la Palestine, lorsque cet Etat ne sera plus un Etat terroriste à la main du Hamas",
+          "date": "2026-12-03",
+          "medium": "franceinfo, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La candidate du Rassemblement national, Marine Le Pen, a annoncé, jeudi 3 décembre, que si elle devenait présidente en 2027, elle dénoncerait la reconnaissance d'un Etat de Palestine, officialisée par Emmanuel Macron l'an dernier, jugeant que celui-ci était pour l'heure \"un Etat du Hamas\".",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
+          "theme": "Gaza – déclarations",
+          "section": "gaza",
+          "archive_url": "https://web.archive.org/web/20261203093908/https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html",
+          "archived": "2026-12-03"
+        },
+        {
+          "quote": "Drôle d'arrogance pour Emmanuel Macron de penser, après avoir ruiné la France et désuni le peuple français, qu'il serait probablement réélu s'il pouvait se représenter",
+          "date": "2026-12-03",
+          "medium": "Le HuffPost, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.huffingtonpost.fr/politique/article/marine-le-pen-reprend-cette-moquerie-de-macron-en-reponse-a-son-interview-au-time_368653.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203155706/https://www.huffingtonpost.fr/politique/article/marine-le-pen-reprend-cette-moquerie-de-macron-en-reponse-a-son-interview-au-time_368653.html",
+          "archived": "2026-12-03"
         },
         {
           "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",
@@ -2136,6 +2156,16 @@
           "url": "https://www.europe1.fr/politique/edouard-philippe-gabriel-attal-ils-veulent-vraiment-perdre-ironise-robert-menard-1240143",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "sidéré de ce verdict",
+          "date": "2026-12-02",
+          "medium": "Public Sénat, page du 2 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : À la sortie du tribunal, Robert Ménard qui s'est dit « sidéré de ce verdict », a dénoncé « un règlement de comptes politique » et a annoncé son intention de faire appel.",
+          "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203080756/https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf",
+          "archived": "2026-12-03"
         }
       ],
       "sections": [
@@ -8263,6 +8293,16 @@
           "section": "france"
         },
         {
+          "quote": "Oui j'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents et à discuter politique dans tous les moments de famille qui vont venir",
+          "date": "2026-12-03",
+          "medium": "CNews, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Mathilde Panot a clarifié ce jeudi 3 décembre sur Franceinfo les propos qu'elle a tenus ce mardi à Besançon, estimant que la polémique venait de l'extrême droite. Précision ou réponse dans la même page : Je ne dis pas de ne plus aller voir ses grands-parents, pas du tout. Je racontais une anecdote",
+          "url": "https://www.cnews.fr/france/2026-12-03/je-ne-dis-pas-de-ne-plus-aller-voir-ses-grands-parents-je-racontais-une-anecdote",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203181611/https://www.cnews.fr/france/2026-12-03/je-ne-dis-pas-de-ne-plus-aller-voir-ses-grands-parents-je-racontais-une-anecdote",
+          "archived": "2026-12-03"
+        },
+        {
           "quote": "Saluts nazis, agressions, insultes homophobes et racistes : voilà ce qu'est le Canon Français. Nous demandons l'interdiction des rassemblements du Canon Français.",
           "date": "2026-11-29",
           "medium": "Selon franceinfo et l'AFP (France 24, 28 novembre 2026), une enquête a été ouverte en mai par le parquet de Caen après des signalements de saluts nazis et de propos xénophobes lors d'un banquet du 18 avril ; un cofondateur parle d'un « bras gauche levé » pendant la Marseillaise et dit « ne pas tolérer les nazis » ; les fondateurs réfutent toute étiquette politique. Message sur X (@MathildePanot), 29 novembre 2026, 18:33, heure de Paris.",
@@ -9409,6 +9449,16 @@
           "url": "https://www.cnews.fr/france/2026-11-20/si-les-faits-sont-averes-ils-sont-tres-graves-laurent-nunez-reagit-laffaire-des",
           "theme": "Nuance / contexte",
           "section": "france"
+        },
+        {
+          "quote": "Je condamne cette attaque indigne de Thomas Portes envers le préfet Alexandre Brugère, qui a interdit par arrêté la conférence de Raphaël Arnault dans une librairie de Nanterre.",
+          "date": "2026-12-03",
+          "medium": "Le JDD, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Les propos du député Thomas Portes ont rapidement fait polémique, suscitant notamment l'indignation du ministre de l'Intérieur, Laurent Nuñez.",
+          "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203181701/https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "archived": "2026-12-03"
         }
       ],
       "sections": [
@@ -9841,6 +9891,86 @@
           "source": "Public Sénat, page du 1 décembre 2026",
           "archive_url": "https://web.archive.org/web/20261202000314/https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg",
           "archived": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "stephane-wilmotte",
+      "name": "Stéphane Wilmotte",
+      "type": "person",
+      "role": "maire UDI d'Hautmont",
+      "description": "Stéphane Wilmotte. La page présente cette personne comme : maire UDI d'Hautmont.",
+      "statements": [
+        {
+          "quote": "Si j'avais marié la personne et s'il y avait eu un problème après, vous les journalistes, vous auriez dit que le maire a permis à cette personne de rester",
+          "date": "2026-12-02",
+          "medium": "Public Sénat, page du 2 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sur BFMTV, Stéphane Wilmotte, maire UDI d'Hautmont, qui encourait une peine d'inéligibilité et le versement de dommages et intérêts, pour avoir, lui aussi, refusé en 2023 de marier un ancien président d'une mosquée fermée pour discours haineux et apologie du djihad armé, sous obligation de quitter le territoire, a fait la même analyse.",
+          "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203080756/https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf",
+          "archived": "2026-12-03"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "parcours": [
+        {
+          "date": "2026-12-02",
+          "title": "maire UDI d'Hautmont",
+          "text": "Stéphane Wilmotte. La page présente cette personne comme : maire UDI d'Hautmont.",
+          "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf",
+          "source": "Public Sénat, page du 2 décembre 2026",
+          "archive_url": "https://web.archive.org/web/20261203080756/https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf",
+          "archived": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "thomas-portes",
+      "name": "Thomas Portes",
+      "type": "person",
+      "role": "député",
+      "description": "Thomas Portes. La page présente cette personne comme : député.",
+      "statements": [
+        {
+          "quote": "Le \"préfet\" nervi Alexandre Brugère, porte-flingue du RN, veut ce soir empêcher Raphaël Arnault de s'exprimer. Cette conférence aura quand même lieu",
+          "date": "2026-12-03",
+          "medium": "Le JDD, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sur le réseau social X, l'élu tempête contre le préfet des Hauts-de-Seine, Alexandre Brugère.",
+          "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203181701/https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "archived": "2026-12-03"
+        },
+        {
+          "quote": "En 2027, nous ferons le ménage dans le corps préfectoral pour en finir avec ces petits soldats à la solde de l'extrême droite.",
+          "date": "2026-12-03",
+          "medium": "Le JDD, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sur le réseau social X, l'élu tempête contre le préfet des Hauts-de-Seine, Alexandre Brugère.",
+          "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203181701/https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "archived": "2026-12-03"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "parcours": [
+        {
+          "date": "2026-12-03",
+          "title": "député",
+          "text": "Thomas Portes. La page présente cette personne comme : député.",
+          "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "source": "Le JDD, page du 3 décembre 2026",
+          "archive_url": "https://web.archive.org/web/20261203181701/https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "archived": "2026-12-03"
         }
       ]
     },

@@ -59,6 +59,30 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "stephane-wilmotte",
+      "name": "Stéphane Wilmotte",
+      "type": "person",
+      "role": "maire UDI d'Hautmont",
+      "description": "Stéphane Wilmotte. La page présente cette personne comme : maire UDI d'Hautmont.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
+    },
+    {
+      "id": "thomas-portes",
+      "name": "Thomas Portes",
+      "type": "person",
+      "role": "député",
+      "description": "Thomas Portes. La page présente cette personne comme : député.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
     }
   ],
   "statements": [
@@ -619,6 +643,86 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-03"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Oui, je dénoncerai la reconnaissance tout en expliquant que je serai la première fervente à défendre l'existence de deux Etats, et donc la reconnaissance de la Palestine, lorsque cet Etat ne sera plus un Etat terroriste à la main du Hamas",
+      "date": "2026-12-03",
+      "medium": "franceinfo, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La candidate du Rassemblement national, Marine Le Pen, a annoncé, jeudi 3 décembre, que si elle devenait présidente en 2027, elle dénoncerait la reconnaissance d'un Etat de Palestine, officialisée par Emmanuel Macron l'an dernier, jugeant que celui-ci était pour l'heure \"un Etat du Hamas\".",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-03"
+    },
+    {
+      "person_id": "mathilde-panot",
+      "quote": "Oui j'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents et à discuter politique dans tous les moments de famille qui vont venir",
+      "date": "2026-12-03",
+      "medium": "CNews, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Mathilde Panot a clarifié ce jeudi 3 décembre sur Franceinfo les propos qu'elle a tenus ce mardi à Besançon, estimant que la polémique venait de l'extrême droite. Précision ou réponse dans la même page : Je ne dis pas de ne plus aller voir ses grands-parents, pas du tout. Je racontais une anecdote",
+      "url": "https://www.cnews.fr/france/2026-12-03/je-ne-dis-pas-de-ne-plus-aller-voir-ses-grands-parents-je-racontais-une-anecdote",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-03"
+    },
+    {
+      "person_id": "robert-menard",
+      "quote": "sidéré de ce verdict",
+      "date": "2026-12-02",
+      "medium": "Public Sénat, page du 2 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : À la sortie du tribunal, Robert Ménard qui s'est dit « sidéré de ce verdict », a dénoncé « un règlement de comptes politique » et a annoncé son intention de faire appel.",
+      "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-03"
+    },
+    {
+      "person_id": "stephane-wilmotte",
+      "quote": "Si j'avais marié la personne et s'il y avait eu un problème après, vous les journalistes, vous auriez dit que le maire a permis à cette personne de rester",
+      "date": "2026-12-02",
+      "medium": "Public Sénat, page du 2 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sur BFMTV, Stéphane Wilmotte, maire UDI d'Hautmont, qui encourait une peine d'inéligibilité et le versement de dommages et intérêts, pour avoir, lui aussi, refusé en 2023 de marier un ancien président d'une mosquée fermée pour discours haineux et apologie du djihad armé, sous obligation de quitter le territoire, a fait la même analyse.",
+      "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-vrai-ou-faux-le-mariage-empeche-t-il-lexecution-dune-oqtf",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-03"
+    },
+    {
+      "person_id": "thomas-portes",
+      "quote": "Le \"préfet\" nervi Alexandre Brugère, porte-flingue du RN, veut ce soir empêcher Raphaël Arnault de s'exprimer. Cette conférence aura quand même lieu",
+      "date": "2026-12-03",
+      "medium": "Le JDD, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sur le réseau social X, l'élu tempête contre le préfet des Hauts-de-Seine, Alexandre Brugère.",
+      "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-03"
+    },
+    {
+      "person_id": "thomas-portes",
+      "quote": "En 2027, nous ferons le ménage dans le corps préfectoral pour en finir avec ces petits soldats à la solde de l'extrême droite.",
+      "date": "2026-12-03",
+      "medium": "Le JDD, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sur le réseau social X, l'élu tempête contre le préfet des Hauts-de-Seine, Alexandre Brugère.",
+      "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-03"
+    },
+    {
+      "person_id": "laurent-nunez",
+      "quote": "Je condamne cette attaque indigne de Thomas Portes envers le préfet Alexandre Brugère, qui a interdit par arrêté la conférence de Raphaël Arnault dans une librairie de Nanterre.",
+      "date": "2026-12-03",
+      "medium": "Le JDD, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Les propos du député Thomas Portes ont rapidement fait polémique, suscitant notamment l'indignation du ministre de l'Intérieur, Laurent Nuñez.",
+      "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-03"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Drôle d'arrogance pour Emmanuel Macron de penser, après avoir ruiné la France et désuni le peuple français, qu'il serait probablement réélu s'il pouvait se représenter",
+      "date": "2026-12-03",
+      "medium": "Le HuffPost, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.huffingtonpost.fr/politique/article/marine-le-pen-reprend-cette-moquerie-de-macron-en-reponse-a-son-interview-au-time_368653.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-03"
     }
   ],
   "edges": [],
@@ -682,6 +786,11 @@
       "date": "2026-12-03",
       "statements": 4,
       "people": 0
+    },
+    {
+      "date": "2026-12-03",
+      "statements": 8,
+      "people": 2
     }
   ]
 }
