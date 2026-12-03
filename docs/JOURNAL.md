@@ -4,6 +4,19 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-03 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.
+
+- Pascal Praud, 2 décembre 2026 : « Le problème, c'est que les gens ne perçoivent pas Marine Le Pen forcément comme une extrême, à tort ou à raison » — https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Pascal Praud, 2 décembre 2026 : « J'ai pas le sentiment qu'il y ait des mesures extrêmes, radicales, dans son programme. » — https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Marine Le Pen, 2 décembre 2026 : « Il n'y a aucune chance que je ne sois pas candidate. » — https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-[lestitres]
+- Marine Le Pen, 2 décembre 2026 : « Je ne suis pas socialiste » — https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D
+
+Écarté, en file d'attente (31) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v77`.
+
 ## 2026-12-02 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.

@@ -2,6 +2,49 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "person_id": "pascal-praud",
+          "name": "Pascal Praud",
+          "quote": "Le problème, c'est que les gens ne perçoivent pas Marine Le Pen forcément comme une extrême, à tort ou à raison",
+          "date": "2026-12-02",
+          "medium": "Europe 1, page du 2 décembre 2026",
+          "url": "https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "matin"
+        },
+        {
+          "person_id": "pascal-praud",
+          "name": "Pascal Praud",
+          "quote": "J'ai pas le sentiment qu'il y ait des mesures extrêmes, radicales, dans son programme.",
+          "date": "2026-12-02",
+          "medium": "Europe 1, page du 2 décembre 2026",
+          "url": "https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Il n'y a aucune chance que je ne sois pas candidate.",
+          "date": "2026-12-02",
+          "medium": "franceinfo, page du 2 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-[lestitres]",
+          "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Je ne suis pas socialiste",
+          "date": "2026-12-02",
+          "medium": "franceinfo, page du 2 décembre 2026",
+          "url": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "matin"
+        }
+      ],
+      "count": 4,
+      "updated": "2026-12-03T06:17:34+01:00"
+    },
+    {
       "date": "2026-12-02",
       "items": [
         {

@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated": "2026-12-02",
-    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-02 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
+    "generated": "2026-12-03",
+    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-03 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
       "persons": 98,
       "orgs": 56,
       "edges": 214,
-      "statements": 518,
+      "statements": 522,
       "photos": 45,
       "logos": 21,
       "videos": 35,
@@ -733,6 +733,24 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261202181419/https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D",
           "archived": "2026-12-02"
+        },
+        {
+          "quote": "Il n'y a aucune chance que je ne sois pas candidate.",
+          "date": "2026-12-02",
+          "medium": "franceinfo, page du 2 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Après le pourvoi en cassation de Marine Le Pen, on vous explique comment va se dérouler l'examen de ce recours scruté en haut lieu",
+          "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-[lestitres]",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261202181419/https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
+          "archived": "2026-12-02"
+        },
+        {
+          "quote": "Je ne suis pas socialiste",
+          "date": "2026-12-02",
+          "medium": "franceinfo, page du 2 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Perrine Storme : D'abord, j'aimerais vous faire réagir à la une de Valeurs Actuelles, puisque Marine Le Pen donne une interview dans le journal.",
+          "url": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         },
         {
           "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",
@@ -6308,6 +6326,26 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261117080627/https://tvmag.lefigaro.fr/programme-tv/actu-tele/mais-pour-qui-il-se-prend-la-colere-de-pascal-praud-cnews-contre-benjamin-duhamel-france-inter-20261116",
           "archived": "2026-11-17"
+        },
+        {
+          "quote": "Le problème, c'est que les gens ne perçoivent pas Marine Le Pen forcément comme une extrême, à tort ou à raison",
+          "date": "2026-12-02",
+          "medium": "Europe 1, page du 2 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203051550/https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-03"
+        },
+        {
+          "quote": "J'ai pas le sentiment qu'il y ait des mesures extrêmes, radicales, dans son programme.",
+          "date": "2026-12-02",
+          "medium": "Europe 1, page du 2 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261203051550/https://www.europe1.fr/politique/les-gens-ne-percoivent-pas-forcement-marine-le-pen-comme-une-extreme-pascal-praud-sinterroge-sur-la-radicalite-pretee-au-rn-1249700?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-03"
         },
         {
           "quote": "Ce ne sont pas des échauffourées entre participants et manifestants. Ce sont des attaques de militants d’extrême gauche contre de braves gens qui venaient dîner et passer une soirée à chanter des tubes de la variété française.",
