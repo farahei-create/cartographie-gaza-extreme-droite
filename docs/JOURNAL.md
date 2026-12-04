@@ -4,6 +4,16 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-04 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
+
+- Marine Le Pen, 3 décembre 2026 : « Oui, je dénoncerai la reconnaissance, tout en expliquant que je serai la première fervente à défendre l'existence de deux États, et donc la reconnaissance de la Palestine, lorsque cet État ne sera plus un État terroriste à la main du Hamas » — https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371
+
+Écarté, en file d'attente (29) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v79`.
+
 ## 2026-12-03 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 8 phrases et 2 fiches. Pas de photo : monogramme.

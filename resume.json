@@ -2,6 +2,22 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Oui, je dénoncerai la reconnaissance, tout en expliquant que je serai la première fervente à défendre l'existence de deux États, et donc la reconnaissance de la Palestine, lorsque cet État ne sera plus un État terroriste à la main du Hamas",
+          "date": "2026-12-03",
+          "medium": "Le JDD, page du 3 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371",
+          "slot": "matin"
+        }
+      ],
+      "count": 1,
+      "updated": "2026-12-04T07:07:56+01:00"
+    },
+    {
       "date": "2026-12-03",
       "items": [
         {

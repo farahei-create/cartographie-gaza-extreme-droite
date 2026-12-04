@@ -723,6 +723,16 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-03"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Oui, je dénoncerai la reconnaissance, tout en expliquant que je serai la première fervente à défendre l'existence de deux États, et donc la reconnaissance de la Palestine, lorsque cet État ne sera plus un État terroriste à la main du Hamas",
+      "date": "2026-12-03",
+      "medium": "Le JDD, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Marine Le Pen veut revenir sur l'une des décisions diplomatiques les plus marquantes du quinquennat d'Emmanuel Macron.",
+      "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-04"
     }
   ],
   "edges": [],
@@ -791,6 +801,11 @@
       "date": "2026-12-03",
       "statements": 8,
       "people": 2
+    },
+    {
+      "date": "2026-12-04",
+      "statements": 1,
+      "people": 0
     }
   ]
 }
