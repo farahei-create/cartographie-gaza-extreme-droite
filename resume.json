@@ -12,10 +12,46 @@
           "medium": "Le JDD, page du 3 décembre 2026",
           "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371",
           "slot": "matin"
+        },
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "L'argent public n'existe pas : l'argent public, c'est votre argent ! La seule richesse dont dispose l'État, c'est celle que vous avez créée !",
+          "date": "2026-12-04",
+          "medium": "Sud Radio, page du 4 décembre 2026",
+          "url": "https://www.sudradio.fr/sud-radio/sarah-knafo-mais-ou-va-notre-argent-alors-que-les-francais-payent-plus-chaque-annee",
+          "slot": "soir"
+        },
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "On marche sur la tête ! En France, il vaut mieux défendre le Hamas que refuser de marier un clandestin !",
+          "date": "2026-12-04",
+          "medium": "Sud Radio, page du 4 décembre 2026",
+          "url": "https://www.sudradio.fr/sud-radio/sarah-knafo-mais-ou-va-notre-argent-alors-que-les-francais-payent-plus-chaque-annee",
+          "slot": "soir"
+        },
+        {
+          "person_id": "laure-lavalette",
+          "name": "Laure Lavalette",
+          "quote": "Quelle honte",
+          "date": "2026-12-04",
+          "medium": "Le JDD, page du 4 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/bardella-pris-a-partie-en-guadeloupe-jean-noel-barrot-condamne-les-violences-mais-met-en-cause-le-rn-190422",
+          "slot": "soir"
+        },
+        {
+          "person_id": "bichara-khader",
+          "name": "Bichara Khader",
+          "quote": "Je crains que si l'Occident ne fait rien pour arrêter la colonisation israélienne, dans vingt ans, nous aurons peut-être des lieux saints, mais sans les chrétiens",
+          "date": "2026-12-04",
+          "medium": "RCF, page du 4 décembre 2026",
+          "url": "https://www.rcf.fr/articles/actualite/attaques-contre-plusieurs-eglises-en-cisjordanie-dans-vingt-ans-nous-aurons",
+          "slot": "soir"
         }
       ],
-      "count": 1,
-      "updated": "2026-12-04T07:07:56+01:00"
+      "count": 5,
+      "updated": "2026-12-04T19:21:08+01:00"
     },
     {
       "date": "2026-12-03",

@@ -6,6 +6,19 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-04 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Sarah Knafo, 4 décembre 2026 : « L'argent public n'existe pas : l'argent public, c'est votre argent ! La seule richesse dont dispose l'État, c'est celle que vous avez créée ! » — https://www.sudradio.fr/sud-radio/sarah-knafo-mais-ou-va-notre-argent-alors-que-les-francais-payent-plus-chaque-annee
+- Sarah Knafo, 4 décembre 2026 : « On marche sur la tête ! En France, il vaut mieux défendre le Hamas que refuser de marier un clandestin ! » — https://www.sudradio.fr/sud-radio/sarah-knafo-mais-ou-va-notre-argent-alors-que-les-francais-payent-plus-chaque-annee
+- Laure Lavalette, 4 décembre 2026 : « Quelle honte » — https://www.lejdd.fr/politique/bardella-pris-a-partie-en-guadeloupe-jean-noel-barrot-condamne-les-violences-mais-met-en-cause-le-rn-190422
+- Bichara Khader, 4 décembre 2026 : « Je crains que si l'Occident ne fait rien pour arrêter la colonisation israélienne, dans vingt ans, nous aurons peut-être des lieux saints, mais sans les chrétiens » — https://www.rcf.fr/articles/actualite/attaques-contre-plusieurs-eglises-en-cisjordanie-dans-vingt-ans-nous-aurons
+
+Écarté, en file d'attente (34) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v80`.
+
+## 2026-12-04 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
 
 - Marine Le Pen, 3 décembre 2026 : « Oui, je dénoncerai la reconnaissance, tout en expliquant que je serai la première fervente à défendre l'existence de deux États, et donc la reconnaissance de la Palestine, lorsque cet État ne sera plus un État terroriste à la main du Hamas » — https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371

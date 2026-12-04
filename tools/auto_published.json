@@ -83,6 +83,18 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "bichara-khader",
+      "name": "Bichara Khader",
+      "type": "person",
+      "role": "professeur émérite à l'UCLouvain",
+      "description": "Bichara Khader. La page présente cette personne comme : professeur émérite à l'UCLouvain.",
+      "category": "Journalistes & éditorialistes",
+      "subcategory": "Journalistes & chroniqueurs",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -733,6 +745,46 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-04"
+    },
+    {
+      "person_id": "sarah-knafo",
+      "quote": "L'argent public n'existe pas : l'argent public, c'est votre argent ! La seule richesse dont dispose l'État, c'est celle que vous avez créée !",
+      "date": "2026-12-04",
+      "medium": "Sud Radio, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.sudradio.fr/sud-radio/sarah-knafo-mais-ou-va-notre-argent-alors-que-les-francais-payent-plus-chaque-annee",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-04"
+    },
+    {
+      "person_id": "sarah-knafo",
+      "quote": "On marche sur la tête ! En France, il vaut mieux défendre le Hamas que refuser de marier un clandestin !",
+      "date": "2026-12-04",
+      "medium": "Sud Radio, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.sudradio.fr/sud-radio/sarah-knafo-mais-ou-va-notre-argent-alors-que-les-francais-payent-plus-chaque-annee",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-04"
+    },
+    {
+      "person_id": "laure-lavalette",
+      "quote": "Quelle honte",
+      "date": "2026-12-04",
+      "medium": "Le JDD, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Les déclarations du ministre ont suscité l'indignation de plusieurs personnalités du Rassemblement national.",
+      "url": "https://www.lejdd.fr/politique/bardella-pris-a-partie-en-guadeloupe-jean-noel-barrot-condamne-les-violences-mais-met-en-cause-le-rn-190422",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-04"
+    },
+    {
+      "person_id": "bichara-khader",
+      "quote": "Je crains que si l'Occident ne fait rien pour arrêter la colonisation israélienne, dans vingt ans, nous aurons peut-être des lieux saints, mais sans les chrétiens",
+      "date": "2026-12-04",
+      "medium": "RCF, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Ce déclin démographique soulève des questions sur l'avenir de communautés qui entretiennent depuis des générations des lieux, des traditions et une histoire profondément ancrée dans cette terre…",
+      "url": "https://www.rcf.fr/articles/actualite/attaques-contre-plusieurs-eglises-en-cisjordanie-dans-vingt-ans-nous-aurons",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-04"
     }
   ],
   "edges": [],
@@ -806,6 +858,11 @@
       "date": "2026-12-04",
       "statements": 1,
       "people": 0
+    },
+    {
+      "date": "2026-12-04",
+      "statements": 4,
+      "people": 1
     }
   ]
 }
