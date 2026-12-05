@@ -39,10 +39,37 @@
           "medium": "Europe 1, page du 4 décembre 2026",
           "url": "https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
           "slot": "matin"
+        },
+        {
+          "person_id": "victor-chabert",
+          "name": "Victor Chabert",
+          "quote": "Dites @afpfr, vous pourriez faire votre boulot et arrêter de minimiser les violences d'extrême gauche ?",
+          "date": "2026-12-04",
+          "medium": "Le JDD, page du 4 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/jordan-bardella-pris-a-partie-en-guadeloupe-le-rn-denonce-le-traitement-mediatique-de-lafp-190419",
+          "slot": "soir"
+        },
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "Soutien à Jordan Bardella et au député Yoann Gillet, violemment pris à partie hier soir en Guadeloupe",
+          "date": "2026-12-04",
+          "medium": "Le JDD, page du 4 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/jordan-bardella-pris-a-partie-en-guadeloupe-le-rn-denonce-le-traitement-mediatique-de-lafp-190419",
+          "slot": "soir"
+        },
+        {
+          "person_id": "laurent-nunez",
+          "name": "Laurent Nuñez",
+          "quote": "Le préfet du 92 a pris en compte des critères objectifs, puisqu'il s'agit de prévenir des risques évidents de troubles graves à l'ordre public liés aux antagonismes forts entre l'ultra-gauche et l'ultra-droite.",
+          "date": "2026-12-03",
+          "medium": "Le JDD, page du 3 décembre 2026",
+          "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+          "slot": "soir"
         }
       ],
-      "count": 4,
-      "updated": "2026-12-05T07:17:50+01:00"
+      "count": 7,
+      "updated": "2026-12-05T15:35:07+01:00"
     },
     {
       "date": "2026-12-04",

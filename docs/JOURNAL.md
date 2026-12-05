@@ -6,6 +6,18 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-05 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Victor Chabert, 4 décembre 2026 : « Dites @afpfr, vous pourriez faire votre boulot et arrêter de minimiser les violences d'extrême gauche ? » — https://www.lejdd.fr/politique/jordan-bardella-pris-a-partie-en-guadeloupe-le-rn-denonce-le-traitement-mediatique-de-lafp-190419
+- Sarah Knafo, 4 décembre 2026 : « Soutien à Jordan Bardella et au député Yoann Gillet, violemment pris à partie hier soir en Guadeloupe » — https://www.lejdd.fr/politique/jordan-bardella-pris-a-partie-en-guadeloupe-le-rn-denonce-le-traitement-mediatique-de-lafp-190419
+- Laurent Nuñez, 3 décembre 2026 : « Le préfet du 92 a pris en compte des critères objectifs, puisqu'il s'agit de prévenir des risques évidents de troubles graves à l'ordre public liés aux antagonismes forts entre l'ultra-gauche et l'ultra-droite. » — https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368
+
+Écarté, en file d'attente (32) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v82`.
+
+## 2026-12-05 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 3 fiches. Pas de photo : monogramme.
 
 - Éric Michoux, 4 décembre 2026 : « Les mots sont des armes » — https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D

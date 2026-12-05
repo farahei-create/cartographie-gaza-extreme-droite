@@ -131,6 +131,18 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "victor-chabert",
+      "name": "Victor Chabert",
+      "type": "person",
+      "role": "directeur de la communication du RN",
+      "description": "Victor Chabert. La page présente cette personne comme : directeur de la communication du RN.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
     }
   ],
   "statements": [
@@ -861,6 +873,36 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-05"
+    },
+    {
+      "person_id": "victor-chabert",
+      "quote": "Dites @afpfr, vous pourriez faire votre boulot et arrêter de minimiser les violences d'extrême gauche ?",
+      "date": "2026-12-04",
+      "medium": "Le JDD, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le Rassemblement national conteste le terme de « chahut » employé par l'AFP pour relater les événements.",
+      "url": "https://www.lejdd.fr/politique/jordan-bardella-pris-a-partie-en-guadeloupe-le-rn-denonce-le-traitement-mediatique-de-lafp-190419",
+      "theme": "Médias – structure",
+      "section": "france",
+      "added": "2026-12-05"
+    },
+    {
+      "person_id": "sarah-knafo",
+      "quote": "Soutien à Jordan Bardella et au député Yoann Gillet, violemment pris à partie hier soir en Guadeloupe",
+      "date": "2026-12-04",
+      "medium": "Le JDD, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : L'élue de Reconquête dénonce également le traitement médiatique de ces incidents.",
+      "url": "https://www.lejdd.fr/politique/jordan-bardella-pris-a-partie-en-guadeloupe-le-rn-denonce-le-traitement-mediatique-de-lafp-190419",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-05"
+    },
+    {
+      "person_id": "laurent-nunez",
+      "quote": "Le préfet du 92 a pris en compte des critères objectifs, puisqu'il s'agit de prévenir des risques évidents de troubles graves à l'ordre public liés aux antagonismes forts entre l'ultra-gauche et l'ultra-droite.",
+      "date": "2026-12-03",
+      "medium": "Le JDD, page du 3 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Il détaille les raisons de l'arrêté d'interdiction pris par Alexandre Brugère.",
+      "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-05"
     }
   ],
   "edges": [],
@@ -944,6 +986,11 @@
       "date": "2026-12-05",
       "statements": 4,
       "people": 3
+    },
+    {
+      "date": "2026-12-05",
+      "statements": 3,
+      "people": 1
     }
   ]
 }
