@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated": "2026-12-04",
-    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-04 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
+    "generated": "2026-12-05",
+    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-05 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
-      "persons": 101,
+      "persons": 104,
       "orgs": 56,
       "edges": 214,
-      "statements": 535,
+      "statements": 539,
       "photos": 45,
       "logos": 21,
       "videos": 35,
-      "france_nodes": 132
+      "france_nodes": 135
     },
     "category_order": [
       "Responsables politiques",
@@ -9576,6 +9576,16 @@
           "url": "https://www.bfmtv.com/politique/video-loi-sur-la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre-adoptee-c-est-une-victoire-ideologique-pour-le-rassemblement-national-se-felicite-edwige-diaz-senatrice-rn_VN-202611210430.html",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "L'indécence aurait été de ne pas être présent",
+          "date": "2026-12-04",
+          "medium": "Europe 1, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Edwige Diaz, du RN, a répondu aux accusations du maire sur la présence de son parti aux Invalides.",
+          "url": "https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261205061303/https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-05"
         }
       ],
       "sections": [
@@ -10038,6 +10048,107 @@
           "text": "Bichara Khader. La page présente cette personne comme : professeur émérite à l'UCLouvain.",
           "url": "https://www.rcf.fr/articles/actualite/attaques-contre-plusieurs-eglises-en-cisjordanie-dans-vingt-ans-nous-aurons",
           "source": "RCF, page du 4 décembre 2026"
+        }
+      ]
+    },
+    {
+      "id": "eric-michoux",
+      "name": "Éric Michoux",
+      "type": "person",
+      "role": "député",
+      "description": "Éric Michoux. La page présente cette personne comme : député.",
+      "statements": [
+        {
+          "quote": "Les mots sont des armes",
+          "date": "2026-12-04",
+          "medium": "franceinfo, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D",
+          "theme": "France – montée des violences",
+          "section": "france"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "parcours": [
+        {
+          "date": "2026-12-04",
+          "title": "député",
+          "text": "Éric Michoux. La page présente cette personne comme : député.",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D",
+          "source": "franceinfo, page du 4 décembre 2026"
+        }
+      ]
+    },
+    {
+      "id": "florence-naprix",
+      "name": "Florence Naprix",
+      "type": "person",
+      "role": "porte-parole",
+      "description": "Florence Naprix. La page présente cette personne comme : porte-parole.",
+      "statements": [
+        {
+          "quote": "Jordan Bardella n'est pas le bienvenu ici",
+          "date": "2026-12-04",
+          "medium": "CNews, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La venue de Jordan Bardella en Guadeloupe a provoqué de vives tensions jeudi soir à Pointe-à-Pitre.",
+          "url": "https://www.cnews.fr/france/2026-12-04/guadeloupe-jordan-bardella-et-son-equipe-agresses-par-des-militants-dultragauche",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261205061027/https://www.cnews.fr/france/2026-12-04/guadeloupe-jordan-bardella-et-son-equipe-agresses-par-des-militants-dultragauche",
+          "archived": "2026-12-05"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "parcours": [
+        {
+          "date": "2026-12-04",
+          "title": "porte-parole",
+          "text": "Florence Naprix. La page présente cette personne comme : porte-parole.",
+          "url": "https://www.cnews.fr/france/2026-12-04/guadeloupe-jordan-bardella-et-son-equipe-agresses-par-des-militants-dultragauche",
+          "source": "CNews, page du 4 décembre 2026",
+          "archive_url": "https://web.archive.org/web/20261205061027/https://www.cnews.fr/france/2026-12-04/guadeloupe-jordan-bardella-et-son-equipe-agresses-par-des-militants-dultragauche",
+          "archived": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "mathieu-valet",
+      "name": "Mathieu Valet",
+      "type": "person",
+      "role": "eurodéputé",
+      "description": "Mathieu Valet. La page présente cette personne comme : eurodéputé.",
+      "statements": [
+        {
+          "quote": "propos diffamatoires et abjects",
+          "date": "2026-12-04",
+          "medium": "Europe 1, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261205061303/https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-05"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "parcours": [
+        {
+          "date": "2026-12-04",
+          "title": "eurodéputé",
+          "text": "Mathieu Valet. La page présente cette personne comme : eurodéputé.",
+          "url": "https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "source": "Europe 1, page du 4 décembre 2026",
+          "archive_url": "https://web.archive.org/web/20261205061303/https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-05"
         }
       ]
     },

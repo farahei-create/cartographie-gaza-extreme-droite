@@ -95,6 +95,42 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "eric-michoux",
+      "name": "Éric Michoux",
+      "type": "person",
+      "role": "député",
+      "description": "Éric Michoux. La page présente cette personne comme : député.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
+    },
+    {
+      "id": "florence-naprix",
+      "name": "Florence Naprix",
+      "type": "person",
+      "role": "porte-parole",
+      "description": "Florence Naprix. La page présente cette personne comme : porte-parole.",
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "sections": [
+        "france"
+      ]
+    },
+    {
+      "id": "mathieu-valet",
+      "name": "Mathieu Valet",
+      "type": "person",
+      "role": "eurodéputé",
+      "description": "Mathieu Valet. La page présente cette personne comme : eurodéputé.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
     }
   ],
   "statements": [
@@ -785,6 +821,46 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-04"
+    },
+    {
+      "person_id": "eric-michoux",
+      "quote": "Les mots sont des armes",
+      "date": "2026-12-04",
+      "medium": "franceinfo, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-05"
+    },
+    {
+      "person_id": "florence-naprix",
+      "quote": "Jordan Bardella n'est pas le bienvenu ici",
+      "date": "2026-12-04",
+      "medium": "CNews, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La venue de Jordan Bardella en Guadeloupe a provoqué de vives tensions jeudi soir à Pointe-à-Pitre.",
+      "url": "https://www.cnews.fr/france/2026-12-04/guadeloupe-jordan-bardella-et-son-equipe-agresses-par-des-militants-dultragauche",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-12-05"
+    },
+    {
+      "person_id": "mathieu-valet",
+      "quote": "propos diffamatoires et abjects",
+      "date": "2026-12-04",
+      "medium": "Europe 1, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-05"
+    },
+    {
+      "person_id": "edwige-diaz",
+      "quote": "L'indécence aurait été de ne pas être présent",
+      "date": "2026-12-04",
+      "medium": "Europe 1, page du 4 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Edwige Diaz, du RN, a répondu aux accusations du maire sur la présence de son parti aux Invalides.",
+      "url": "https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-05"
     }
   ],
   "edges": [],
@@ -863,6 +939,11 @@
       "date": "2026-12-04",
       "statements": 4,
       "people": 1
+    },
+    {
+      "date": "2026-12-05",
+      "statements": 4,
+      "people": 3
     }
   ]
 }

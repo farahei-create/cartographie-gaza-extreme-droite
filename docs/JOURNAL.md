@@ -4,6 +4,19 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-05 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 3 fiches. Pas de photo : monogramme.
+
+- Éric Michoux, 4 décembre 2026 : « Les mots sont des armes » — https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D
+- Florence Naprix, 4 décembre 2026 : « Jordan Bardella n'est pas le bienvenu ici » — https://www.cnews.fr/france/2026-12-04/guadeloupe-jordan-bardella-et-son-equipe-agresses-par-des-militants-dultragauche
+- Mathieu Valet, 4 décembre 2026 : « propos diffamatoires et abjects » — https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Edwige Diaz, 4 décembre 2026 : « L'indécence aurait été de ne pas être présent » — https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v81`.
+
 ## 2026-12-04 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 1 fiche. Pas de photo : monogramme.
