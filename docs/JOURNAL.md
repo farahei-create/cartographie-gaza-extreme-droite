@@ -6,6 +6,18 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-06 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 2 fiches. Pas de photo : monogramme.
+
+- Emmanuel Grégoire, 6 décembre 2026 : « pour la première fois, l'extrême droite nous menace de gagner dans les urnes » — https://www.bfmtv.com/politique/video-presidentielle-2027-pour-la-premiere-fois-l-extreme-droite-nous-menace-de-gagner-dans-les-urnes-declare-emmanuel-gregoire-en-amont-du-meeting-de-campagne-de-raphael-glucksmann_VN-202612060250.html
+- Éric Ciotti, 6 décembre 2026 : « Quand je vois la réussite de madame Meloni, qui recevra d'ailleurs dans quelques jours madame Le Pen, quand je vois cette efficacité d'une gestion à droite, je trouve que ces barrages, ce front républicain montrent une vision du passé » — https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203
+- Andréa Kotarac, 6 décembre 2026 : « Le bracelet électronique sera le symbole d'une obsession qui vise à freiner la dynamique de victoire de Marine Le Pen » — https://www.franceinfo.fr/monde/russie/jean-noel-barrot-durcit-le-ton-face-a-moscou_8316849.html#xtor=RSS-3-%5Bmonde%5D
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v84`.
+
+## 2026-12-06 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases. Pas de photo : monogramme.
 
 - Yannick Jadot, 5 décembre 2026 : « il y a un projet politique, un projet d'extrême droite » — https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html#xtor=RSS-3-%5Bpolitique%5D

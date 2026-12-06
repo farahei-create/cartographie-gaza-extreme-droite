@@ -48,10 +48,37 @@
           "medium": "franceinfo, page du 5 décembre 2026",
           "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-[lestitres]",
           "slot": "matin"
+        },
+        {
+          "person_id": "emmanuel-gregoire",
+          "name": "Emmanuel Grégoire",
+          "quote": "pour la première fois, l'extrême droite nous menace de gagner dans les urnes",
+          "date": "2026-12-06",
+          "medium": "BFMTV, page du 6 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-pour-la-premiere-fois-l-extreme-droite-nous-menace-de-gagner-dans-les-urnes-declare-emmanuel-gregoire-en-amont-du-meeting-de-campagne-de-raphael-glucksmann_VN-202612060250.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "eric-ciotti",
+          "name": "Éric Ciotti",
+          "quote": "Quand je vois la réussite de madame Meloni, qui recevra d'ailleurs dans quelques jours madame Le Pen, quand je vois cette efficacité d'une gestion à droite, je trouve que ces barrages, ce front républicain montrent une vision du passé",
+          "date": "2026-12-06",
+          "medium": "Le Figaro, page du 6 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
+          "slot": "soir"
+        },
+        {
+          "person_id": "andrea-kotarac",
+          "name": "Andréa Kotarac",
+          "quote": "Le bracelet électronique sera le symbole d'une obsession qui vise à freiner la dynamique de victoire de Marine Le Pen",
+          "date": "2026-12-06",
+          "medium": "franceinfo, page du 6 décembre 2026",
+          "url": "https://www.franceinfo.fr/monde/russie/jean-noel-barrot-durcit-le-ton-face-a-moscou_8316849.html#xtor=RSS-3-%5Bmonde%5D",
+          "slot": "soir"
         }
       ],
-      "count": 5,
-      "updated": "2026-12-06T07:17:41+01:00"
+      "count": 8,
+      "updated": "2026-12-06T15:38:56+01:00"
     },
     {
       "date": "2026-12-05",
