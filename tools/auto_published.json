@@ -903,6 +903,62 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-05"
+    },
+    {
+      "person_id": "yannick-jadot",
+      "quote": "il y a un projet politique, un projet d'extrême droite",
+      "date": "2026-12-05",
+      "medium": "franceinfo, page du 5 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html#xtor=RSS-3-%5Bpolitique%5D",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-06"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Il y a un soutien, une complicité, entre les violences commises et LFI",
+      "date": "2026-12-05",
+      "medium": "Europe 1, page du 5 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Marine Le Pen a accusé samedi La France insoumise de \"complicité\" avec les violences",
+      "url": "https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-06"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Si par la violence on empêche les autres de faire campagne, ça veut dire qu'on n'accepte pas le fonctionnement démocratique",
+      "date": "2026-12-05",
+      "medium": "Europe 1, page du 5 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-06"
+    },
+    {
+      "person_id": "florence-portelli",
+      "quote": "Il y a un climat de violence qui est absolument abominable et à condamner",
+      "date": "2026-12-05",
+      "medium": "BFMTV, page du 5 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : En déplacement au marché de Noël d'Amiens samedi, le candidat Reconquête à la présidentielle Éric Zemmour a dû écourter sa visite, ciblé par des slogans hostiles et des jets de projectiles",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-un-climat-de-violence-qui-est-absolument-abominable-et-a-condamner-declare-florence-portelli-vice-presidente-des-lr_VN-202612050389.html",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-un-climat-de-violence-qui-est-absolument-abominable-et-a-condamner-declare-florence-portelli-vice-presidente-des-lr_VN-202612050389.html",
+        "platform": "bfmtv.com",
+        "title": "Présidentielle: \"Il y a un climat de violence qui est absolument abominable et à condamner\", déclare Florence Portelli, vice-présidente des ",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-06"
+    },
+    {
+      "person_id": "dominique-de-villepin",
+      "quote": "Il veut démanteler l'Etat",
+      "date": "2026-12-05",
+      "medium": "franceinfo, page du 5 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : David Lisnard (Nouvelle Energie) est à la tête d'un \"mouvement ultralibéral\", qu'il qualifie de \"radical\" comme le RN de Marine Le Pen et LFI de Jean-Luc Mélenchon.",
+      "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-[lestitres]",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-12-06"
     }
   ],
   "edges": [],
@@ -991,6 +1047,11 @@
       "date": "2026-12-05",
       "statements": 3,
       "people": 1
+    },
+    {
+      "date": "2026-12-06",
+      "statements": 5,
+      "people": 0
     }
   ]
 }

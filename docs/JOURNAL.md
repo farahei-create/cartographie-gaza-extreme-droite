@@ -4,6 +4,20 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-06 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases. Pas de photo : monogramme.
+
+- Yannick Jadot, 5 décembre 2026 : « il y a un projet politique, un projet d'extrême droite » — https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html#xtor=RSS-3-%5Bpolitique%5D
+- Marine Le Pen, 5 décembre 2026 : « Il y a un soutien, une complicité, entre les violences commises et LFI » — https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Marine Le Pen, 5 décembre 2026 : « Si par la violence on empêche les autres de faire campagne, ça veut dire qu'on n'accepte pas le fonctionnement démocratique » — https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Florence Portelli, 5 décembre 2026 : « Il y a un climat de violence qui est absolument abominable et à condamner » — https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-un-climat-de-violence-qui-est-absolument-abominable-et-a-condamner-declare-florence-portelli-vice-presidente-des-lr_VN-202612050389.html
+- Dominique de Villepin, 5 décembre 2026 : « Il veut démanteler l'Etat » — https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-[lestitres]
+
+Écarté, en file d'attente (32) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v83`.
+
 ## 2026-12-05 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 1 fiche. Pas de photo : monogramme.

@@ -2,6 +2,58 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "person_id": "yannick-jadot",
+          "name": "Yannick Jadot",
+          "quote": "il y a un projet politique, un projet d'extrême droite",
+          "date": "2026-12-05",
+          "medium": "franceinfo, page du 5 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Il y a un soutien, une complicité, entre les violences commises et LFI",
+          "date": "2026-12-05",
+          "medium": "Europe 1, page du 5 décembre 2026",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Si par la violence on empêche les autres de faire campagne, ça veut dire qu'on n'accepte pas le fonctionnement démocratique",
+          "date": "2026-12-05",
+          "medium": "Europe 1, page du 5 décembre 2026",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "matin"
+        },
+        {
+          "person_id": "florence-portelli",
+          "name": "Florence Portelli",
+          "quote": "Il y a un climat de violence qui est absolument abominable et à condamner",
+          "date": "2026-12-05",
+          "medium": "BFMTV, page du 5 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-un-climat-de-violence-qui-est-absolument-abominable-et-a-condamner-declare-florence-portelli-vice-presidente-des-lr_VN-202612050389.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "dominique-de-villepin",
+          "name": "Dominique de Villepin",
+          "quote": "Il veut démanteler l'Etat",
+          "date": "2026-12-05",
+          "medium": "franceinfo, page du 5 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-[lestitres]",
+          "slot": "matin"
+        }
+      ],
+      "count": 5,
+      "updated": "2026-12-06T07:17:41+01:00"
+    },
+    {
       "date": "2026-12-05",
       "items": [
         {
