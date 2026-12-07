@@ -2,6 +2,67 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "La caissière qui se lève à l'aube, l'agriculteur qui n'arrive pas à se payer un Smic, n'ont pas à payer pour des gens qui viennent d'arriver",
+          "date": "2026-12-08",
+          "medium": "BFMTV, page du 8 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-vous-avez-fini-bon-dernier-a-la-primaire-sociale-democrate-passe-d-armes-entre-sarah-knafo-eurodeputee-reconquete-et-jerome-guedj-depute-socialiste_VN-202612070977.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "L'Union des droites arrivera à l'emporter",
+          "date": "2026-12-07",
+          "medium": "BFMTV, page du 7 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-votre-vision-de-la-societe-que-vous-qualifiez-d-humaniste-c-est-celle-du-chacun-pour-soi-affirme-jerome-guedj-soutien-de-raphael-glucksmann-a-sarah-knafo-eurodeputee-reconquete_VN-202612070969.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "olivier-faure",
+          "name": "Olivier Faure",
+          "quote": "Pour l'instant la pensée politique de David Lisnard se limite à une broyeuse, parce que la tronçonneuse a déjà été prise",
+          "date": "2026-12-06",
+          "medium": "LCP, page du 6 décembre 2026",
+          "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+          "slot": "matin"
+        },
+        {
+          "person_id": "olivier-faure",
+          "name": "Olivier Faure",
+          "quote": "Jamais l'extrême droite n'a été aussi proche du pouvoir",
+          "date": "2026-12-06",
+          "medium": "LCP, page du 6 décembre 2026",
+          "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+          "slot": "matin"
+        },
+        {
+          "person_id": "jordan-bardella",
+          "name": "Jordan Bardella",
+          "quote": "L'urgence n'est pas de financer la guerre, mais de mettre en place les conditions de la paix",
+          "date": "2026-12-07",
+          "medium": "franceinfo, page du 7 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
+          "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Les drama queens, c'est bon quoi !",
+          "date": "2026-12-07",
+          "medium": "franceinfo, page du 7 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
+          "slot": "matin"
+        }
+      ],
+      "count": 6,
+      "updated": "2026-12-08T00:30:35+01:00"
+    },
+    {
       "date": "2026-12-07",
       "items": [
         {

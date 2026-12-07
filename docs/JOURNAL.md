@@ -4,6 +4,21 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-08 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 6 phrases. Pas de photo : monogramme.
+
+- Sarah Knafo, 8 décembre 2026 : « La caissière qui se lève à l'aube, l'agriculteur qui n'arrive pas à se payer un Smic, n'ont pas à payer pour des gens qui viennent d'arriver » — https://www.bfmtv.com/politique/elections/presidentielle/video-vous-avez-fini-bon-dernier-a-la-primaire-sociale-democrate-passe-d-armes-entre-sarah-knafo-eurodeputee-reconquete-et-jerome-guedj-depute-socialiste_VN-202612070977.html
+- Sarah Knafo, 7 décembre 2026 : « L'Union des droites arrivera à l'emporter » — https://www.bfmtv.com/politique/elections/presidentielle/video-votre-vision-de-la-societe-que-vous-qualifiez-d-humaniste-c-est-celle-du-chacun-pour-soi-affirme-jerome-guedj-soutien-de-raphael-glucksmann-a-sarah-knafo-eurodeputee-reconquete_VN-202612070969.html
+- Olivier Faure, 6 décembre 2026 : « Pour l'instant la pensée politique de David Lisnard se limite à une broyeuse, parce que la tronçonneuse a déjà été prise » — https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un
+- Olivier Faure, 6 décembre 2026 : « Jamais l'extrême droite n'a été aussi proche du pouvoir » — https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un
+- Jordan Bardella, 7 décembre 2026 : « L'urgence n'est pas de financer la guerre, mais de mettre en place les conditions de la paix » — https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]
+- Marine Le Pen, 7 décembre 2026 : « Les drama queens, c'est bon quoi ! » — https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]
+
+Écarté, en file d'attente (32) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v87`.
+
 ## 2026-12-07 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 8 phrases. Pas de photo : monogramme.

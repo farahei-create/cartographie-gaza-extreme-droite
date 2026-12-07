@@ -6,10 +6,10 @@
       "persons": 108,
       "orgs": 56,
       "edges": 214,
-      "statements": 562,
+      "statements": 568,
       "photos": 45,
       "logos": 21,
-      "videos": 38,
+      "videos": 39,
       "france_nodes": 139
     },
     "category_order": [
@@ -817,6 +817,16 @@
           "archived": "2026-12-07"
         },
         {
+          "quote": "Les drama queens, c'est bon quoi !",
+          "date": "2026-12-07",
+          "medium": "franceinfo, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Marine Le Pen, a assumé ses propos contre Mediapart.",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207101349/https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+          "archived": "2026-12-07"
+        },
+        {
           "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",
           "date": "2026-11-29",
           "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@MLP_officiel), 29 novembre 2026, 23:21, heure de Paris. Elle ajoute : « Ce scrutin confirme qu’une vague patriote traverse l’Europe » et « Au sein du groupe des Patriotes pour l’Europe, le Rassemblement national et Vox travaillent ensemble ».",
@@ -1318,6 +1328,16 @@
           },
           "archive_url": "https://web.archive.org/web/20261201181422/https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
           "archived": "2026-12-01"
+        },
+        {
+          "quote": "L'urgence n'est pas de financer la guerre, mais de mettre en place les conditions de la paix",
+          "date": "2026-12-07",
+          "medium": "franceinfo, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Invité à réagir sur France 2 aux inquiétudes exprimées par le président ukrainien, Volodymyr Zelensky, à l'idée d'une élection de Marine Le Pen, Jordan Bardella affirme que le Rassemblement national \"a toujours condamné avec la plus grande fermeté la violation de la souveraineté territoriale de l'Ukraine par la Russie\".",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207101349/https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+          "archived": "2026-12-07"
         },
         {
           "quote": "Je félicite nos alliés de @vox_es et leur dirigeant @Santi_ABASCAL pour leur brillant résultat.",
@@ -6391,6 +6411,30 @@
           "archived": "2026-12-05"
         },
         {
+          "quote": "La caissière qui se lève à l'aube, l'agriculteur qui n'arrive pas à se payer un Smic, n'ont pas à payer pour des gens qui viennent d'arriver",
+          "date": "2026-12-08",
+          "medium": "BFMTV, page du 8 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Aides sociales",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-vous-avez-fini-bon-dernier-a-la-primaire-sociale-democrate-passe-d-armes-entre-sarah-knafo-eurodeputee-reconquete-et-jerome-guedj-depute-socialiste_VN-202612070977.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-vous-avez-fini-bon-dernier-a-la-primaire-sociale-democrate-passe-d-armes-entre-sarah-knafo-eurodeputee-reconquete-et-jerome-guedj-depute-socialiste_VN-202612070977.html",
+            "platform": "bfmtv.com",
+            "title": "\"Vous avez fini bon dernier à la primaire\" sociale-démocrate: passe d'armes entre Sarah Knafo, eurodéputée Reconquête, et Jérôme Guedj, dépu",
+            "source": "BFMTV"
+          }
+        },
+        {
+          "quote": "L'Union des droites arrivera à l'emporter",
+          "date": "2026-12-07",
+          "medium": "BFMTV, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-votre-vision-de-la-societe-que-vous-qualifiez-d-humaniste-c-est-celle-du-chacun-pour-soi-affirme-jerome-guedj-soutien-de-raphael-glucksmann-a-sarah-knafo-eurodeputee-reconquete_VN-202612070969.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207232520/https://www.bfmtv.com/politique/elections/presidentielle/video-votre-vision-de-la-societe-que-vous-qualifiez-d-humaniste-c-est-celle-du-chacun-pour-soi-affirme-jerome-guedj-soutien-de-raphael-glucksmann-a-sarah-knafo-eurodeputee-reconquete_VN-202612070969.html",
+          "archived": "2026-12-07"
+        },
+        {
           "quote": "Un journaliste qui met un signe égal entre les deux a choisi son camp, celui de l'extrême gauche, et doit être rappelé à l'ordre.",
           "date": "2026-11-29",
           "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@knafo_sarah), 29 novembre 2026, 14:00, heure de Paris. Elle reproche à franceinfo de parler du « très controversé » Canon français et à d'autres médias d'évoquer des échauffourées.",
@@ -10512,6 +10556,26 @@
           "url": "https://x.com/faureolivier/status/2124977592986120564",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Pour l'instant la pensée politique de David Lisnard se limite à une broyeuse, parce que la tronçonneuse a déjà été prise",
+          "date": "2026-12-06",
+          "medium": "LCP, page du 6 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Et c'est le premier secrétaire du Parti socialiste, Olivier Faure, qui se charge de l'offensive anti-Lisnard.",
+          "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207232231/https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+          "archived": "2026-12-07"
+        },
+        {
+          "quote": "Jamais l'extrême droite n'a été aussi proche du pouvoir",
+          "date": "2026-12-06",
+          "medium": "LCP, page du 6 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Et c'est le premier secrétaire du Parti socialiste, Olivier Faure, qui se charge de l'offensive anti-Lisnard.",
+          "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207232231/https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+          "archived": "2026-12-07"
         }
       ],
       "sections": [
