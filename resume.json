@@ -2,6 +2,49 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "person_id": "bally-bagayoko",
+          "name": "Bally Bagayoko",
+          "quote": "On ne respectera pas",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
+          "slot": "matin"
+        },
+        {
+          "person_id": "bally-bagayoko",
+          "name": "Bally Bagayoko",
+          "quote": "On [fera] de la désobéissance civique et on portera notre propre conception des questions migratoires, qui n'a rien à voir avec l'extrême droite",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
+          "slot": "matin"
+        },
+        {
+          "person_id": "marion-marechal",
+          "name": "Marion Maréchal",
+          "quote": "Bally Bagayoko rit et danse en célébrant la mort d'innocents",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
+          "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Cette grande réforme politique (...) sera possible grâce à l'alliance des trois nations latines et méditerranéennes, l'Italie, la France et maintenant l'Espagne, qui œuvreront de concert pour donner à l'Union européenne une nouvelle direction, une nouvelle impulsion",
+          "date": "2026-12-06",
+          "medium": "Sud Radio, page du 6 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/marine-le-pen-a-rome-pour-nouer-de-nouvelles-alliances-europeennes",
+          "slot": "matin"
+        }
+      ],
+      "count": 4,
+      "updated": "2026-12-07T07:08:38+01:00"
+    },
+    {
       "date": "2026-12-06",
       "items": [
         {

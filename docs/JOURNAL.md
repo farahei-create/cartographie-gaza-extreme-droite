@@ -4,6 +4,19 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-07 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Bally Bagayoko, 7 décembre 2026 : « On ne respectera pas » — https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206
+- Bally Bagayoko, 7 décembre 2026 : « On [fera] de la désobéissance civique et on portera notre propre conception des questions migratoires, qui n'a rien à voir avec l'extrême droite » — https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206
+- Marion Maréchal, 7 décembre 2026 : « Bally Bagayoko rit et danse en célébrant la mort d'innocents » — https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206
+- Marine Le Pen, 6 décembre 2026 : « Cette grande réforme politique (...) sera possible grâce à l'alliance des trois nations latines et méditerranéennes, l'Italie, la France et maintenant l'Espagne, qui œuvreront de concert pour donner à l'Union européenne une nouvelle direction, une nouvelle impulsion » — https://www.sudradio.fr/societe/marine-le-pen-a-rome-pour-nouer-de-nouvelles-alliances-europeennes
+
+Écarté, en file d'attente (27) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v85`.
+
 ## 2026-12-06 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 2 fiches. Pas de photo : monogramme.

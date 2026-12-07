@@ -167,6 +167,18 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "bally-bagayoko",
+      "name": "Bally Bagayoko",
+      "type": "person",
+      "role": "maire de Saint-Denis",
+      "description": "Bally Bagayoko. La page présente cette personne comme : maire de Saint-Denis.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
     }
   ],
   "statements": [
@@ -1019,6 +1031,46 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-06"
+    },
+    {
+      "person_id": "bally-bagayoko",
+      "quote": "On ne respectera pas",
+      "date": "2026-12-07",
+      "medium": "Le Figaro, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le référendum sur l'immigration n'aura pas droit de cité à Saint-Denis en cas d'arrivée de Marine Le Pen à l'Élysée.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-07"
+    },
+    {
+      "person_id": "bally-bagayoko",
+      "quote": "On [fera] de la désobéissance civique et on portera notre propre conception des questions migratoires, qui n'a rien à voir avec l'extrême droite",
+      "date": "2026-12-07",
+      "medium": "Le Figaro, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-07"
+    },
+    {
+      "person_id": "marion-marechal",
+      "quote": "Bally Bagayoko rit et danse en célébrant la mort d'innocents",
+      "date": "2026-12-07",
+      "medium": "Le Figaro, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le maire LFI de Saint-Denis a célébré l'anniversaire du 1er novembre 1954, jour où le FLN commence la guerre d'Algérie en commettant une série d'attentats tuant plusieurs militaires et civils.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-12-07"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Cette grande réforme politique (...) sera possible grâce à l'alliance des trois nations latines et méditerranéennes, l'Italie, la France et maintenant l'Espagne, qui œuvreront de concert pour donner à l'Union européenne une nouvelle direction, une nouvelle impulsion",
+      "date": "2026-12-06",
+      "medium": "Sud Radio, page du 6 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La favorite de l'élection présidentielle française, Marine Le Pen, a appelé dimanche à Rome à une alliance entre l'Italie, l'Espagne et la France, pour réaliser une \"grande réforme politique\" de l'Union européenne.",
+      "url": "https://www.sudradio.fr/societe/marine-le-pen-a-rome-pour-nouer-de-nouvelles-alliances-europeennes",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-07"
     }
   ],
   "edges": [],
@@ -1117,6 +1169,11 @@
       "date": "2026-12-06",
       "statements": 3,
       "people": 2
+    },
+    {
+      "date": "2026-12-07",
+      "statements": 4,
+      "people": 1
     }
   ]
 }
