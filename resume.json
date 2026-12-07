@@ -39,10 +39,82 @@
           "medium": "Sud Radio, page du 6 décembre 2026",
           "url": "https://www.sudradio.fr/societe/marine-le-pen-a-rome-pour-nouer-de-nouvelles-alliances-europeennes",
           "slot": "matin"
+        },
+        {
+          "person_id": "jean-noel-barrot",
+          "name": "Jean-Noël Barrot",
+          "quote": "La situation à Gaza comme en Cisjordanie est catastrophique",
+          "date": "2026-12-07",
+          "medium": "BFMTV, page du 7 décembre 2026",
+          "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-la-situation-a-gaza-comme-en-cisjordanie-est-catastrophique-jean-noel-barrot-appelle-avec-beaucoup-de-force-a-ce-que-l-aide-humanitaire-puisse-entrer-massivement-et-sans-entrave_VN-202612070566.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Tout cela est grotesque",
+          "date": "2026-12-07",
+          "medium": "franceinfo, page du 7 décembre 2026",
+          "url": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-[lestitres]",
+          "slot": "soir"
+        },
+        {
+          "person_id": "bally-bagayoko",
+          "name": "Bally Bagayoko",
+          "quote": "On fera de la désobéissance civique et on portera notre propre conception des questions migratoires, qui n'a rien à voir avec l'extrême droite",
+          "date": "2026-12-07",
+          "medium": "Le JDD, page du 7 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/presidentielle-bagayoko-promet-dentrer-en-desobeissance-civique-si-le-pen-est-elue-190677",
+          "slot": "soir"
+        },
+        {
+          "person_id": "bally-bagayoko",
+          "name": "Bally Bagayoko",
+          "quote": "On combattra, comme nous avons toujours combattu les discours et les projets d'extrême droite",
+          "date": "2026-12-07",
+          "medium": "Le JDD, page du 7 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/presidentielle-bagayoko-promet-dentrer-en-desobeissance-civique-si-le-pen-est-elue-190677",
+          "slot": "soir"
+        },
+        {
+          "person_id": "eric-zemmour",
+          "name": "Éric Zemmour",
+          "quote": "Nous avons affaire à des sectes totalitaires qui veulent pourrir les règles démocratiques et l'expression publique de ses adversaires",
+          "date": "2026-12-06",
+          "medium": "Le JDD, page du 6 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/absolument-scandaleux-eric-zemmour-vise-par-des-jets-de-projectiles-a-amiens-190626",
+          "slot": "soir"
+        },
+        {
+          "person_id": "raphael-glucksmann",
+          "name": "Raphaël Glucksmann",
+          "quote": "Pourquoi ? Parce que Madame Le Pen est la seule entre les deux qui peut réellement prendre le pouvoir. Donc je sais que la menace principale, c'est la prise du pouvoir par l'extrême droite",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jean-luc-melenchon",
+          "name": "Jean-Luc Mélenchon",
+          "quote": "Je suis favorable au fait que ce scandale public s'arrête",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jean-luc-melenchon",
+          "name": "Jean-Luc Mélenchon",
+          "quote": "L'accréditation n'est pas un droit",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "slot": "soir"
         }
       ],
-      "count": 4,
-      "updated": "2026-12-07T07:08:38+01:00"
+      "count": 12,
+      "updated": "2026-12-07T18:33:14+01:00"
     },
     {
       "date": "2026-12-06",

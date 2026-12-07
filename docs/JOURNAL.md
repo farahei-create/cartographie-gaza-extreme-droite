@@ -6,6 +6,23 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-07 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 8 phrases. Pas de photo : monogramme.
+
+- Jean-Noël Barrot, 7 décembre 2026 : « La situation à Gaza comme en Cisjordanie est catastrophique » — https://www.bfmtv.com/international/moyen-orient/israel/video-la-situation-a-gaza-comme-en-cisjordanie-est-catastrophique-jean-noel-barrot-appelle-avec-beaucoup-de-force-a-ce-que-l-aide-humanitaire-puisse-entrer-massivement-et-sans-entrave_VN-202612070566.html
+- Marine Le Pen, 7 décembre 2026 : « Tout cela est grotesque » — https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-[lestitres]
+- Bally Bagayoko, 7 décembre 2026 : « On fera de la désobéissance civique et on portera notre propre conception des questions migratoires, qui n'a rien à voir avec l'extrême droite » — https://www.lejdd.fr/politique/presidentielle-bagayoko-promet-dentrer-en-desobeissance-civique-si-le-pen-est-elue-190677
+- Bally Bagayoko, 7 décembre 2026 : « On combattra, comme nous avons toujours combattu les discours et les projets d'extrême droite » — https://www.lejdd.fr/politique/presidentielle-bagayoko-promet-dentrer-en-desobeissance-civique-si-le-pen-est-elue-190677
+- Éric Zemmour, 6 décembre 2026 : « Nous avons affaire à des sectes totalitaires qui veulent pourrir les règles démocratiques et l'expression publique de ses adversaires » — https://www.lejdd.fr/politique/absolument-scandaleux-eric-zemmour-vise-par-des-jets-de-projectiles-a-amiens-190626
+- Raphaël Glucksmann, 7 décembre 2026 : « Pourquoi ? Parce que Madame Le Pen est la seule entre les deux qui peut réellement prendre le pouvoir. Donc je sais que la menace principale, c'est la prise du pouvoir par l'extrême droite » — https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207
+- Jean-Luc Mélenchon, 7 décembre 2026 : « Je suis favorable au fait que ce scandale public s'arrête » — https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207
+- Jean-Luc Mélenchon, 7 décembre 2026 : « L'accréditation n'est pas un droit » — https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207
+
+Écarté, en file d'attente (27) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v86`.
+
+## 2026-12-07 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 1 fiche. Pas de photo : monogramme.
 
 - Bally Bagayoko, 7 décembre 2026 : « On ne respectera pas » — https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206

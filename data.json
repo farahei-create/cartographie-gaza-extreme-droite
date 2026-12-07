@@ -6,10 +6,10 @@
       "persons": 108,
       "orgs": 56,
       "edges": 214,
-      "statements": 554,
+      "statements": 562,
       "photos": 45,
       "logos": 21,
-      "videos": 37,
+      "videos": 38,
       "france_nodes": 139
     },
     "category_order": [
@@ -805,6 +805,16 @@
           "url": "https://www.sudradio.fr/societe/marine-le-pen-a-rome-pour-nouer-de-nouvelles-alliances-europeennes",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Tout cela est grotesque",
+          "date": "2026-12-07",
+          "medium": "franceinfo, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La candidate du Rassemblement national était interrogée sur ses propos, tenus fin septembre, visant Mediapart dans la foulée des révélations du média d'investigation sur Jordan Bardella.",
+          "url": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-[lestitres]",
+          "theme": "Médias – structure",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207143017/https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html",
+          "archived": "2026-12-07"
         },
         {
           "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",
@@ -1859,6 +1869,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261127150744/https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-place-sous-le-statut-de-temoin-assiste-dans-l-affaire-des-prets-accordes-au-parti-reconquete_8303232.html",
           "archived": "2026-11-27"
+        },
+        {
+          "quote": "Nous avons affaire à des sectes totalitaires qui veulent pourrir les règles démocratiques et l'expression publique de ses adversaires",
+          "date": "2026-12-06",
+          "medium": "Le JDD, page du 6 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Visé par des jets d'œufs et divers projectiles, le candidat a finalement quitté les lieux au pas de course",
+          "url": "https://www.lejdd.fr/politique/absolument-scandaleux-eric-zemmour-vise-par-des-jets-de-projectiles-a-amiens-190626",
+          "theme": "France – montée des violences",
+          "section": "france"
         },
         {
           "quote": "Si l’on nous avait dit, il y a vingt ans, que manger français vous vaudrait d’être catalogué à l’extrême droite et de devenir une cible, personne ne l’aurait cru.",
@@ -5483,6 +5501,26 @@
           "section": "france"
         },
         {
+          "quote": "Je suis favorable au fait que ce scandale public s'arrête",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Interrogé sur l'avenir des médias de Vincent Bolloré, Cnews, le JDD ou Europe 1, le candidat insoumis a concentré sa réponse sur le cas de CNews.",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "theme": "Médias – structure",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207103154/https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "archived": "2026-12-07"
+        },
+        {
+          "quote": "L'accréditation n'est pas un droit",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "theme": "Médias – structure",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207103154/https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "archived": "2026-12-07"
+        },
+        {
           "quote": "En Espagne, la droite ramène l'extrême droite au pouvoir. Tristesse totale.",
           "date": "2026-11-30",
           "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@JLMelenchon), 30 novembre 2026, 07:36, heure de Paris.",
@@ -5661,6 +5699,16 @@
           },
           "archive_url": "https://web.archive.org/web/20261201060922/https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html",
           "archived": "2026-12-01"
+        },
+        {
+          "quote": "Pourquoi ? Parce que Madame Le Pen est la seule entre les deux qui peut réellement prendre le pouvoir. Donc je sais que la menace principale, c'est la prise du pouvoir par l'extrême droite",
+          "date": "2026-12-07",
+          "medium": "Le Figaro, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207103154/https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+          "archived": "2026-12-07"
         }
       ],
       "sections": [
@@ -8049,6 +8097,24 @@
           "section": "gaza"
         },
         {
+          "quote": "La situation à Gaza comme en Cisjordanie est catastrophique",
+          "date": "2026-12-07",
+          "medium": "BFMTV, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le ministre de l'Europe et des Affaires étrangères, Jean-Noël Barrot, est en déplacement à Sweimeh en Jordanie, ce lundi 7 décembre, à l'occasion d'une conférence pour renforcer le droit international humanitaire.",
+          "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-la-situation-a-gaza-comme-en-cisjordanie-est-catastrophique-jean-noel-barrot-appelle-avec-beaucoup-de-force-a-ce-que-l-aide-humanitaire-puisse-entrer-massivement-et-sans-entrave_VN-202612070566.html",
+          "theme": "Gaza – déclarations",
+          "section": "gaza",
+          "video": {
+            "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-la-situation-a-gaza-comme-en-cisjordanie-est-catastrophique-jean-noel-barrot-appelle-avec-beaucoup-de-force-a-ce-que-l-aide-humanitaire-puisse-entrer-massivement-et-sans-entrave_VN-202612070566.html",
+            "platform": "bfmtv.com",
+            "title": "La situation à Gaza comme en Cisjordanie est catastrophique\": Jean-Noël Barrot appelle \"avec beaucoup de force\" à ce que l'aide humanitaire",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261207172739/https://www.bfmtv.com/international/moyen-orient/israel/video-la-situation-a-gaza-comme-en-cisjordanie-est-catastrophique-jean-noel-barrot-appelle-avec-beaucoup-de-force-a-ce-que-l-aide-humanitaire-puisse-entrer-massivement-et-sans-entrave_VN-202612070566.html",
+            "archived": "2026-12-07"
+          },
+          "archive_url": "https://web.archive.org/web/20261207172739/https://www.bfmtv.com/international/moyen-orient/israel/video-la-situation-a-gaza-comme-en-cisjordanie-est-catastrophique-jean-noel-barrot-appelle-avec-beaucoup-de-force-a-ce-que-l-aide-humanitaire-puisse-entrer-massivement-et-sans-entrave_VN-202612070566.html",
+          "archived": "2026-12-07"
+        },
+        {
           "quote": "Avec 7 pays, la France exhorte l'Autorité palestinienne à organiser au plus vite les élections législatives qui devaient se tenir aujourd'hui et qui ont été repoussées sans raison valable.",
           "date": "2026-11-28",
           "medium": "Message sur X (@jnbarrot), ministre de l'Europe et des Affaires étrangères, 28 novembre 2026, 18:18, heure de Paris. Il ajoute qu'« il est urgent de redonner la parole au peuple palestinien ».",
@@ -10384,6 +10450,26 @@
           "theme": "France – normalisation de l'extrême droite",
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261207060714/https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
+          "archived": "2026-12-07"
+        },
+        {
+          "quote": "On fera de la désobéissance civique et on portera notre propre conception des questions migratoires, qui n'a rien à voir avec l'extrême droite",
+          "date": "2026-12-07",
+          "medium": "Le JDD, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Interrogé sur son attitude dans l'hypothèse où la présidente du RN accéderait à l'Élysée, Bally Bagayoko a revendiqué une forme de non-respect de la légalité démocratique à l'égard du futur pouvoir.",
+          "url": "https://www.lejdd.fr/politique/presidentielle-bagayoko-promet-dentrer-en-desobeissance-civique-si-le-pen-est-elue-190677",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207173249/https://www.lejdd.fr/politique/presidentielle-bagayoko-promet-dentrer-en-desobeissance-civique-si-le-pen-est-elue-190677",
+          "archived": "2026-12-07"
+        },
+        {
+          "quote": "On combattra, comme nous avons toujours combattu les discours et les projets d'extrême droite",
+          "date": "2026-12-07",
+          "medium": "Le JDD, page du 7 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Une position qu'il oppose frontalement au projet du RN.",
+          "url": "https://www.lejdd.fr/politique/presidentielle-bagayoko-promet-dentrer-en-desobeissance-civique-si-le-pen-est-elue-190677",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261207173249/https://www.lejdd.fr/politique/presidentielle-bagayoko-promet-dentrer-en-desobeissance-civique-si-le-pen-est-elue-190677",
           "archived": "2026-12-07"
         }
       ],
