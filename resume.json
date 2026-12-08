@@ -57,10 +57,19 @@
           "medium": "franceinfo, page du 7 décembre 2026",
           "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
           "slot": "matin"
+        },
+        {
+          "person_id": "jean-noel-barrot",
+          "name": "Jean-Noël Barrot",
+          "quote": "Assurément, c'est une page qui se tourne, celle du gouvernement le plus extrémiste de l'histoire d'Israël",
+          "date": "2026-12-08",
+          "medium": "BFMTV, page du 8 décembre 2026",
+          "url": "https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html",
+          "slot": "soir"
         }
       ],
-      "count": 6,
-      "updated": "2026-12-08T00:30:35+01:00"
+      "count": 7,
+      "updated": "2026-12-08T18:02:19+01:00"
     },
     {
       "date": "2026-12-07",

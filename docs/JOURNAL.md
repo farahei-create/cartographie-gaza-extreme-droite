@@ -6,6 +6,16 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-08 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
+
+- Jean-Noël Barrot, 8 décembre 2026 : « Assurément, c'est une page qui se tourne, celle du gouvernement le plus extrémiste de l'histoire d'Israël » — https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html
+
+Écarté, en file d'attente (29) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v88`.
+
+## 2026-12-08 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 6 phrases. Pas de photo : monogramme.
 
 - Sarah Knafo, 8 décembre 2026 : « La caissière qui se lève à l'aube, l'agriculteur qui n'arrive pas à se payer un Smic, n'ont pas à payer pour des gens qui viennent d'arriver » — https://www.bfmtv.com/politique/elections/presidentielle/video-vous-avez-fini-bon-dernier-a-la-primaire-sociale-democrate-passe-d-armes-entre-sarah-knafo-eurodeputee-reconquete-et-jerome-guedj-depute-socialiste_VN-202612070977.html

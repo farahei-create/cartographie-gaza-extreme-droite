@@ -1223,6 +1223,22 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-08"
+    },
+    {
+      "person_id": "jean-noel-barrot",
+      "quote": "Assurément, c'est une page qui se tourne, celle du gouvernement le plus extrémiste de l'histoire d'Israël",
+      "date": "2026-12-08",
+      "medium": "BFMTV, page du 8 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le ministre des Affaires étrangères s'exprime à l'Assemblée nationale, mardi 8 décembre et revient sur l'annonce d'un futur gouvernement de Gadi Eisenkot en Israël.",
+      "url": "https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "video": {
+        "url": "https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html",
+        "platform": "bfmtv.com",
+        "title": "Futur gouvernement israélien: \"Assurément, c'est une page qui se tourne, celle du gouvernement le plus extrémiste de l'histoire d'Israël\", e",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-08"
     }
   ],
   "edges": [],
@@ -1335,6 +1351,11 @@
     {
       "date": "2026-12-08",
       "statements": 6,
+      "people": 0
+    },
+    {
+      "date": "2026-12-08",
+      "statements": 1,
       "people": 0
     }
   ]
