@@ -1239,6 +1239,16 @@
         "source": "BFMTV"
       },
       "added": "2026-12-08"
+    },
+    {
+      "person_id": "jean-noel-barrot",
+      "quote": "Marine Le Pen tourne le dos à la ligne historique de la France",
+      "date": "2026-12-08",
+      "medium": "BFMTV, page du 8 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Annulation de la reconnaissance de la Palestine en cas d'élection",
+      "url": "https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-09"
     }
   ],
   "edges": [],
@@ -1355,6 +1365,11 @@
     },
     {
       "date": "2026-12-08",
+      "statements": 1,
+      "people": 0
+    },
+    {
+      "date": "2026-12-09",
       "statements": 1,
       "people": 0
     }
