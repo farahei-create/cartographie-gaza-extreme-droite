@@ -1249,6 +1249,16 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-09"
+    },
+    {
+      "person_id": "bruno-retailleau",
+      "quote": "il ne peut pas y avoir d'avancée sans une forme de démocratisation d'institutions renouvelées et légitimes",
+      "date": "2026-12-09",
+      "medium": "BFMTV, page du 9 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-09"
     }
   ],
   "edges": [],
@@ -1365,6 +1375,11 @@
     },
     {
       "date": "2026-12-08",
+      "statements": 1,
+      "people": 0
+    },
+    {
+      "date": "2026-12-09",
       "statements": 1,
       "people": 0
     },

@@ -12,10 +12,19 @@
           "medium": "BFMTV, page du 8 décembre 2026",
           "url": "https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html",
           "slot": "matin"
+        },
+        {
+          "person_id": "bruno-retailleau",
+          "name": "Bruno Retailleau",
+          "quote": "il ne peut pas y avoir d'avancée sans une forme de démocratisation d'institutions renouvelées et légitimes",
+          "date": "2026-12-09",
+          "medium": "BFMTV, page du 9 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html",
+          "slot": "soir"
         }
       ],
-      "count": 1,
-      "updated": "2026-12-09T07:07:16+01:00"
+      "count": 2,
+      "updated": "2026-12-09T19:19:56+01:00"
     },
     {
       "date": "2026-12-08",
