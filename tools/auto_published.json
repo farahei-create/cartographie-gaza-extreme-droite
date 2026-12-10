@@ -1275,6 +1275,16 @@
         "source": "BFMTV"
       },
       "added": "2026-12-10"
+    },
+    {
+      "person_id": "santiago-abascal",
+      "quote": "des sanctions, la suspension d'accords internationaux et une révision des relations diplomatiques jusqu'à ce que le Maroc respecte les frontières et la souveraineté de l'Espagne",
+      "date": "2026-12-10",
+      "medium": "Sud Radio, page du 10 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : De l'autre côté, la droite radicale de Vox souffle sur les braises.",
+      "url": "https://www.sudradio.fr/sud-radio/espagne-le-gouvernement-marocain-responsable-de-la-crise-migratoire-de-ceuta",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-12-10"
     }
   ],
   "edges": [],
@@ -1401,6 +1411,11 @@
     },
     {
       "date": "2026-12-09",
+      "statements": 1,
+      "people": 0
+    },
+    {
+      "date": "2026-12-10",
       "statements": 1,
       "people": 0
     },
