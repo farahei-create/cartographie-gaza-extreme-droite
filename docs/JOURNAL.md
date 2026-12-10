@@ -4,6 +4,16 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-10 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
+
+- Bruno Retailleau, 9 décembre 2026 : « Tel que Emmanuel Macron l'a dit, c'est une erreur. » — https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html
+
+Écarté, en file d'attente (23) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v91`.
+
 ## 2026-12-09 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.

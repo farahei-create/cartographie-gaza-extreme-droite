@@ -2,6 +2,22 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "person_id": "bruno-retailleau",
+          "name": "Bruno Retailleau",
+          "quote": "Tel que Emmanuel Macron l'a dit, c'est une erreur.",
+          "date": "2026-12-09",
+          "medium": "BFMTV, page du 9 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html",
+          "slot": "matin"
+        }
+      ],
+      "count": 1,
+      "updated": "2026-12-10T01:25:57+01:00"
+    },
+    {
       "date": "2026-12-09",
       "items": [
         {
