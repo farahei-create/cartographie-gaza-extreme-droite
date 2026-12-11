@@ -4,6 +4,19 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-11 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.
+
+- Bruno Retailleau, 10 décembre 2026 : « Aujourd'hui, la situation est totalement insupportable. Mais il n'y a aucune fatalité » — https://www.europe1.fr/societe/presidentielle-dans-le-pas-de-calais-bruno-retailleau-defend-un-referendum-sur-limmigration-1255553?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Bruno Retailleau, 10 décembre 2026 : « Aujourd'hui, le message des Français est très clair. Il y a trop d'immigration en France et il faut vraiment la réduire » — https://www.europe1.fr/societe/presidentielle-dans-le-pas-de-calais-bruno-retailleau-defend-un-referendum-sur-limmigration-1255553?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Emmanuel Macron, 10 décembre 2026 : « Je forme le vœu que s'ouvre un nouveau chapitre de la relation entre la France et Israël, au service de la paix et de la sécurité pour tous » — https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html
+- Gabriel Attal, 10 décembre 2026 : « On ne peut pas faire confiance au Rassemblement national » — https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html
+
+Écarté, en file d'attente (23) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v93`.
+
 ## 2026-12-10 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.

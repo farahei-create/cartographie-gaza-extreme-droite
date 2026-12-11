@@ -1285,6 +1285,58 @@
       "theme": "Proximité extrême droite",
       "section": "france",
       "added": "2026-12-10"
+    },
+    {
+      "person_id": "bruno-retailleau",
+      "quote": "Aujourd'hui, la situation est totalement insupportable. Mais il n'y a aucune fatalité",
+      "date": "2026-12-10",
+      "medium": "Europe 1, page du 10 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : En déplacement dans le Pas-de-Calais ce jeudi, Bruno Retailleau a investi le thème de l'immigration dans le cadre de sa campagne présidentielle.",
+      "url": "https://www.europe1.fr/societe/presidentielle-dans-le-pas-de-calais-bruno-retailleau-defend-un-referendum-sur-limmigration-1255553?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-11"
+    },
+    {
+      "person_id": "bruno-retailleau",
+      "quote": "Aujourd'hui, le message des Français est très clair. Il y a trop d'immigration en France et il faut vraiment la réduire",
+      "date": "2026-12-10",
+      "medium": "Europe 1, page du 10 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le candidat LR à l'élection présidentielle réaffirme sa volonté de réduire l'immigration en France.",
+      "url": "https://www.europe1.fr/societe/presidentielle-dans-le-pas-de-calais-bruno-retailleau-defend-un-referendum-sur-limmigration-1255553?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-11"
+    },
+    {
+      "person_id": "emmanuel-macron",
+      "quote": "Je forme le vœu que s'ouvre un nouveau chapitre de la relation entre la France et Israël, au service de la paix et de la sécurité pour tous",
+      "date": "2026-12-10",
+      "medium": "franceinfo, page du 10 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "video": {
+        "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html",
+        "platform": "franceinfo.fr",
+        "title": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot, l'Autorité palestinienne espère qu'il sera un \"véritable parten",
+        "source": "franceinfo"
+      },
+      "added": "2026-12-11"
+    },
+    {
+      "person_id": "gabriel-attal",
+      "quote": "On ne peut pas faire confiance au Rassemblement national",
+      "date": "2026-12-10",
+      "medium": "BFMTV, page du 10 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le candidat Renaissance à la présidentielle, Gabriel Attal, s'exprime en marge de son déplacement au Mont-Saint-Michel, dans la Manche, ce jeudi 10 décembre.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html",
+        "platform": "bfmtv.com",
+        "title": "Budget 2027: \"On ne peut pas faire confiance au Rassemblement national\", déclare Gabriel Attal, candidat Renaissance à la présidentielle",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-11"
     }
   ],
   "edges": [],
@@ -1422,6 +1474,11 @@
     {
       "date": "2026-12-10",
       "statements": 1,
+      "people": 0
+    },
+    {
+      "date": "2026-12-11",
+      "statements": 4,
       "people": 0
     }
   ]

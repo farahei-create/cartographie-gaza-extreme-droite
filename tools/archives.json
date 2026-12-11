@@ -2523,5 +2523,20 @@
   "archive_url": "https://web.archive.org/web/20261210181616/https://www.sudradio.fr/sud-radio/espagne-le-gouvernement-marocain-responsable-de-la-crise-migratoire-de-ceuta",
   "archived": "2026-12-10",
   "status": "saved"
+ },
+ "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html": {
+  "archive_url": "https://web.archive.org/web/20261211025855/https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html",
+  "archived": "2026-12-11",
+  "status": "saved"
+ },
+ "https://www.europe1.fr/societe/presidentielle-dans-le-pas-de-calais-bruno-retailleau-defend-un-referendum-sur-limmigration-1255553?at_medium=RSS%20feeds&at_campaign=Flux%20Generique": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html": {
+  "archive_url": "https://web.archive.org/web/20261211030136/https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html",
+  "archived": "2026-12-11",
+  "status": "saved"
  }
 }
