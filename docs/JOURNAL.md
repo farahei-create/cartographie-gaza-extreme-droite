@@ -6,6 +6,17 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-11 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
+
+- Jean-Philippe Tanguy, 11 décembre 2026 : « Il n'y a plus de ligne rouge pour le Rassemblement national » — https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html
+- David Lisnard, 11 décembre 2026 : « Je ne suis pas extrémiste, c'est du bon sens de terrain » — https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu
+
+Écarté, en file d'attente (23) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v94`.
+
+## 2026-12-11 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.
 
 - Bruno Retailleau, 10 décembre 2026 : « Aujourd'hui, la situation est totalement insupportable. Mais il n'y a aucune fatalité » — https://www.europe1.fr/societe/presidentielle-dans-le-pas-de-calais-bruno-retailleau-defend-un-referendum-sur-limmigration-1255553?at_medium=RSS%20feeds&at_campaign=Flux%20Generique

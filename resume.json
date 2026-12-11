@@ -39,10 +39,28 @@
           "medium": "BFMTV, page du 10 décembre 2026",
           "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html",
           "slot": "matin"
+        },
+        {
+          "person_id": "jean-philippe-tanguy",
+          "name": "Jean-Philippe Tanguy",
+          "quote": "Il n'y a plus de ligne rouge pour le Rassemblement national",
+          "date": "2026-12-11",
+          "medium": "BFMTV, page du 11 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Je ne suis pas extrémiste, c'est du bon sens de terrain",
+          "date": "2026-12-11",
+          "medium": "Public Sénat, page du 11 décembre 2026",
+          "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu",
+          "slot": "soir"
         }
       ],
-      "count": 4,
-      "updated": "2026-12-11T04:02:08+01:00"
+      "count": 6,
+      "updated": "2026-12-11T19:16:09+01:00"
     },
     {
       "date": "2026-12-10",

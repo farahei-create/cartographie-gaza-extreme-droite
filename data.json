@@ -6,10 +6,10 @@
       "persons": 108,
       "orgs": 56,
       "edges": 214,
-      "statements": 577,
+      "statements": 579,
       "photos": 45,
       "logos": 21,
-      "videos": 43,
+      "videos": 44,
       "france_nodes": 139
     },
     "category_order": [
@@ -9728,6 +9728,24 @@
           "archived": "2026-11-28"
         },
         {
+          "quote": "Il n'y a plus de ligne rouge pour le Rassemblement national",
+          "date": "2026-12-11",
+          "medium": "BFMTV, page du 11 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Alors que le Premier ministre Sébastien Lecornu a engagé la responsabilité de son gouvernement via l'article 49.3 sur la première partie du projet de loi de finances (PLF) pour 2027, le député Rassemblement national de la Somme, Jean-Philippe Tanguy, a clarifié la posture de négociation de son groupe ce vendredi 11 décembre 2026.",
+          "url": "https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html",
+            "platform": "bfmtv.com",
+            "title": "Budget 2027 : \"Il n'y a plus de ligne rouge pour le Rassemblement national\", déclare Jean-Philippe Tanguy (RN)",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261211181543/https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html",
+            "archived": "2026-12-11"
+          },
+          "archive_url": "https://web.archive.org/web/20261211181543/https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html",
+          "archived": "2026-12-11"
+        },
+        {
           "quote": "Comme avec les violences subies par les personnes du Canon Français, la rédaction « numérique » de BFMTV gangrenée par les gauchistes banalise les agressions de la gauche, dissimule qu’ils appartiennent en partie à LFI.",
           "date": "2026-11-29",
           "medium": "Contexte : le 28 novembre 2026, la soirée de lancement du mouvement de jeunesse du RN à Paris a été perturbée ; douze personnes ont été interpellées (franceinfo, 29 novembre 2026). Message sur X (@JphTanguy), 29 novembre 2026, 11:59, heure de Paris. C'est son jugement sur la rédaction de BFMTV ; la réponse de la chaîne n'est pas citée ici.",
@@ -9960,6 +9978,16 @@
           },
           "archive_url": "https://web.archive.org/web/20261201181422/https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
           "archived": "2026-12-01"
+        },
+        {
+          "quote": "Je ne suis pas extrémiste, c'est du bon sens de terrain",
+          "date": "2026-12-11",
+          "medium": "Public Sénat, page du 11 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : David Lisnard entend élargir les modalités de déchéance de la nationalité française.",
+          "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261211164021/https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu",
+          "archived": "2026-12-11"
         },
         {
           "quote": "Est-ce qu’on se rend compte du degré de tyrannie qu’essaient d’imposer en France ces néo-fascistes qui osent s’appeler « antifascistes » ?",
