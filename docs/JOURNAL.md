@@ -4,6 +4,17 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-12 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
+
+- Édouard Philippe, 11 décembre 2026 : « Je continue à être désireux de poser une limite absolue et infranchissable entre l'extrême droite et le rassemblement de la droite et du centre » — https://www.bfmtv.com/politique/elections/presidentielle/video-je-continue-a-etre-desireux-de-poser-une-limite-absolue-et-infranchissable-entre-l-extreme-droite-et-le-rassemblement-de-la-droite-et-du-centre-affirme-edouard-philippe-candidat-horizons-a-la-presidentielle_VN-202612110815.html
+- Éric Zemmour, 11 décembre 2026 : « On m'attaque, on fabrique un monstre Éric Zemmour, et mon temps de parole dans les médias ne me permet pas de me défendre… Je n'ai plus le temps de parole que j'avais avant » — https://www.lefigaro.fr/on-me-fabrique-un-monstre-ce-n-est-pas-moi-eric-zemmour-se-confie-dans-empreintes-20261211
+
+Écarté, en file d'attente (23) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v95`.
+
 ## 2026-12-11 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.

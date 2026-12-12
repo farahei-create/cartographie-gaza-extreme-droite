@@ -1363,6 +1363,32 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-11"
+    },
+    {
+      "person_id": "edouard-philippe",
+      "quote": "Je continue à être désireux de poser une limite absolue et infranchissable entre l'extrême droite et le rassemblement de la droite et du centre",
+      "date": "2026-12-11",
+      "medium": "BFMTV, page du 11 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-continue-a-etre-desireux-de-poser-une-limite-absolue-et-infranchissable-entre-l-extreme-droite-et-le-rassemblement-de-la-droite-et-du-centre-affirme-edouard-philippe-candidat-horizons-a-la-presidentielle_VN-202612110815.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-continue-a-etre-desireux-de-poser-une-limite-absolue-et-infranchissable-entre-l-extreme-droite-et-le-rassemblement-de-la-droite-et-du-centre-affirme-edouard-philippe-candidat-horizons-a-la-presidentielle_VN-202612110815.html",
+        "platform": "bfmtv.com",
+        "title": "\"Je continue à être désireux de poser une limite absolue et infranchissable entre l'extrême droite et le rassemblement de la droite et du ce",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "person_id": "eric-zemmour",
+      "quote": "On m'attaque, on fabrique un monstre Éric Zemmour, et mon temps de parole dans les médias ne me permet pas de me défendre… Je n'ai plus le temps de parole que j'avais avant",
+      "date": "2026-12-11",
+      "medium": "Le Figaro, page du 11 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le président et fondateur de Reconquête, Éric Zemmour, est l'invité de Vincent Trémolet de Villers pour un nouveau numéro d'«Empreintes».",
+      "url": "https://www.lefigaro.fr/on-me-fabrique-un-monstre-ce-n-est-pas-moi-eric-zemmour-se-confie-dans-empreintes-20261211",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-12"
     }
   ],
   "edges": [],
@@ -1509,6 +1535,11 @@
     },
     {
       "date": "2026-12-11",
+      "statements": 2,
+      "people": 0
+    },
+    {
+      "date": "2026-12-12",
       "statements": 2,
       "people": 0
     }
