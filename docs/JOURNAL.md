@@ -6,6 +6,21 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-12 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 6 phrases. Pas de photo : monogramme.
+
+- Marine Le Pen, 12 décembre 2026 : « Sa position est claire, la mienne est exactement à l'inverse. Donc au moins, là, les Français ont un choix qui est limpide » — https://www.sudradio.fr/societe/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon
+- Emmanuel Macron, 12 décembre 2026 : « Je ne suis pas en campagne je ne suis pas en recherche de bons mots » — https://www.sudradio.fr/societe/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon
+- Thomas Portes, 12 décembre 2026 : « Le “préfet” nervi Alexandre Brugère, porte-flingue du RN, veut ce soir empêcher Raphaël Arnault de s'exprimer » — https://www.lefigaro.fr/faits-divers/le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-lfi-thomas-portes-pour-injures-publiques-20261212
+- Thomas Portes, 12 décembre 2026 : « En 2027 nous ferons le ménage dans le corps préfectoral pour en finir avec ces petits soldats à la solde de l'extrême droite. » — https://www.lefigaro.fr/faits-divers/le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-lfi-thomas-portes-pour-injures-publiques-20261212
+- Jordan Bardella, 12 décembre 2026 : « Le système croit avoir trouvé son nouveau Macron » — https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html
+- Jordan Bardella, 12 décembre 2026 : « On connaît beaucoup de candidats qui étaient élus très confortablement à l'automne et ça ne s'est jamais passé comme prévu à la fin » — https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html
+
+Écarté, en file d'attente (30) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v96`.
+
+## 2026-12-12 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
 
 - Édouard Philippe, 11 décembre 2026 : « Je continue à être désireux de poser une limite absolue et infranchissable entre l'extrême droite et le rassemblement de la droite et du centre » — https://www.bfmtv.com/politique/elections/presidentielle/video-je-continue-a-etre-desireux-de-poser-une-limite-absolue-et-infranchissable-entre-l-extreme-droite-et-le-rassemblement-de-la-droite-et-du-centre-affirme-edouard-philippe-candidat-horizons-a-la-presidentielle_VN-202612110815.html

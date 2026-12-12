@@ -21,10 +21,64 @@
           "medium": "Le Figaro, page du 11 décembre 2026",
           "url": "https://www.lefigaro.fr/on-me-fabrique-un-monstre-ce-n-est-pas-moi-eric-zemmour-se-confie-dans-empreintes-20261211",
           "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Sa position est claire, la mienne est exactement à l'inverse. Donc au moins, là, les Français ont un choix qui est limpide",
+          "date": "2026-12-12",
+          "medium": "Sud Radio, page du 12 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon",
+          "slot": "soir"
+        },
+        {
+          "person_id": "emmanuel-macron",
+          "name": "Emmanuel Macron",
+          "quote": "Je ne suis pas en campagne je ne suis pas en recherche de bons mots",
+          "date": "2026-12-12",
+          "medium": "Sud Radio, page du 12 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon",
+          "slot": "soir"
+        },
+        {
+          "person_id": "thomas-portes",
+          "name": "Thomas Portes",
+          "quote": "Le “préfet” nervi Alexandre Brugère, porte-flingue du RN, veut ce soir empêcher Raphaël Arnault de s'exprimer",
+          "date": "2026-12-12",
+          "medium": "Le Figaro, page du 12 décembre 2026",
+          "url": "https://www.lefigaro.fr/faits-divers/le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-lfi-thomas-portes-pour-injures-publiques-20261212",
+          "slot": "soir"
+        },
+        {
+          "person_id": "thomas-portes",
+          "name": "Thomas Portes",
+          "quote": "En 2027 nous ferons le ménage dans le corps préfectoral pour en finir avec ces petits soldats à la solde de l'extrême droite.",
+          "date": "2026-12-12",
+          "medium": "Le Figaro, page du 12 décembre 2026",
+          "url": "https://www.lefigaro.fr/faits-divers/le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-lfi-thomas-portes-pour-injures-publiques-20261212",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jordan-bardella",
+          "name": "Jordan Bardella",
+          "quote": "Le système croit avoir trouvé son nouveau Macron",
+          "date": "2026-12-12",
+          "medium": "BFMTV, page du 12 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jordan-bardella",
+          "name": "Jordan Bardella",
+          "quote": "On connaît beaucoup de candidats qui étaient élus très confortablement à l'automne et ça ne s'est jamais passé comme prévu à la fin",
+          "date": "2026-12-12",
+          "medium": "BFMTV, page du 12 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
+          "slot": "soir"
         }
       ],
-      "count": 2,
-      "updated": "2026-12-12T03:59:53+01:00"
+      "count": 8,
+      "updated": "2026-12-12T19:16:59+01:00"
     },
     {
       "date": "2026-12-11",

@@ -1389,6 +1389,90 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-12"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Sa position est claire, la mienne est exactement à l'inverse. Donc au moins, là, les Français ont un choix qui est limpide",
+      "date": "2026-12-12",
+      "medium": "Sud Radio, page du 12 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : a insisté la patronne du RN, favorite des sondages à quatre mois du scrutin, loin devant le chef de file de la gauche radicale.",
+      "url": "https://www.sudradio.fr/societe/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.sudradio.fr/societe/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon",
+        "platform": "sudradio.fr",
+        "title": "Marine Le Pen Mayotte attaque Mélenchon sur l'outre-mer",
+        "source": "Sud Radio"
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "person_id": "emmanuel-macron",
+      "quote": "Je ne suis pas en campagne je ne suis pas en recherche de bons mots",
+      "date": "2026-12-12",
+      "medium": "Sud Radio, page du 12 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : a répondu à distance Emmanuel Macron aux Abymes, en Guadeloupe.",
+      "url": "https://www.sudradio.fr/societe/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.sudradio.fr/societe/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon",
+        "platform": "sudradio.fr",
+        "title": "Marine Le Pen Mayotte attaque Mélenchon sur l'outre-mer",
+        "source": "Sud Radio"
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "person_id": "thomas-portes",
+      "quote": "Le “préfet” nervi Alexandre Brugère, porte-flingue du RN, veut ce soir empêcher Raphaël Arnault de s'exprimer",
+      "date": "2026-12-12",
+      "medium": "Le Figaro, page du 12 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le préfet Alexandre Brugère avait été traité de «nervi» et de «porte-flingue du RN» par l'élu insoumis le 2 décembre, après avoir interdit une conférence de Raphaël Arnault.",
+      "url": "https://www.lefigaro.fr/faits-divers/le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-lfi-thomas-portes-pour-injures-publiques-20261212",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-12"
+    },
+    {
+      "person_id": "thomas-portes",
+      "quote": "En 2027 nous ferons le ménage dans le corps préfectoral pour en finir avec ces petits soldats à la solde de l'extrême droite.",
+      "date": "2026-12-12",
+      "medium": "Le Figaro, page du 12 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : En cause, un tweet rageur que l'élu avait publié sur le réseau social X le 2 décembre après l'interdiction par la préfecture d'une réunion de Raphaël Arnault à Nanterre, autour de la sortie de son dernier livre.",
+      "url": "https://www.lefigaro.fr/faits-divers/le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-lfi-thomas-portes-pour-injures-publiques-20261212",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-12"
+    },
+    {
+      "person_id": "jordan-bardella",
+      "quote": "Le système croit avoir trouvé son nouveau Macron",
+      "date": "2026-12-12",
+      "medium": "BFMTV, page du 12 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le système croit avoir trouvé son nouveau Macron",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
+        "platform": "bfmtv.com",
+        "title": "Le système croit avoir trouvé son nouveau Macron\": Jordan Bardella voit en David Lisnard \"un contrebandier du macronisme",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "person_id": "jordan-bardella",
+      "quote": "On connaît beaucoup de candidats qui étaient élus très confortablement à l'automne et ça ne s'est jamais passé comme prévu à la fin",
+      "date": "2026-12-12",
+      "medium": "BFMTV, page du 12 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : On connaît beaucoup de candidats qui étaient élus très confortablement à l'automne et ça ne s'est jamais passé comme prévu à la fin",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
+        "platform": "bfmtv.com",
+        "title": "Le système croit avoir trouvé son nouveau Macron\": Jordan Bardella voit en David Lisnard \"un contrebandier du macronisme",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-12"
     }
   ],
   "edges": [],
@@ -1541,6 +1625,11 @@
     {
       "date": "2026-12-12",
       "statements": 2,
+      "people": 0
+    },
+    {
+      "date": "2026-12-12",
+      "statements": 6,
       "people": 0
     }
   ]
