@@ -30,10 +30,64 @@
           "medium": "Le HuffPost, page du 12 décembre 2026",
           "url": "https://www.huffingtonpost.fr/politique/video/marine-le-pen-est-arrivee-a-mayotte-et-me-rn-n-avait-pas-envie-de-montrer-toutes-les-images-de-l-aeroport_373199.html",
           "slot": "matin"
+        },
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Nous sommes ici guidés par l'amour de la France et par la volonté de voir enfin triompher le bon sens [...] Le bon sens, c'est celui qui fera qu'un agriculteur ne mettra pas plus de temps pour obtenir une autorisation pour construire un bâtiment que notre pays pour restaurer Notre-Dame de Paris. Le bon sens, c'est celui qui fait que le travail, le mérite, l'investissement rapporteront plus que l'oisiveté",
+          "date": "2026-12-13",
+          "medium": "BFMTV, page du 13 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "L'urgence à Mayotte, c'est l'insécurité, l'immigration, l'eau et les déchets",
+          "date": "2026-12-13",
+          "medium": "Europe 1, page du 13 décembre 2026",
+          "url": "https://www.europe1.fr/politique/mayotte-en-visite-a-la-maternite-de-mamoudzou-marine-le-pen-reaffirme-lurgence-de-lutter-contre-limmigration-illegale-1257044?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "L'extrême gauche met du poison dans la tête de trop de jeunes.",
+          "date": "2026-12-13",
+          "medium": "CNews, page du 13 décembre 2026",
+          "url": "https://www.cnews.fr/france/2026-12-13/35-heures-dans-le-viseur-baisse-de-la-csg-immigration-ce-quil-faut-retenir-du",
+          "slot": "soir"
+        },
+        {
+          "person_id": "yannick-jadot",
+          "name": "Yannick Jadot",
+          "quote": "Je ferai toujours partie des électrices et des électeurs qui voteront contre le Rassemblement national",
+          "date": "2026-12-13",
+          "medium": "BFMTV, page du 13 décembre 2026",
+          "url": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-je-ferai-toujours-partie-des-electrices-et-des-electeurs-qui-voteront-contre-le-rassemblement-national-assure-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612130382.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "eric-ciotti",
+          "name": "Éric Ciotti",
+          "quote": "Il risque d'être pieds et poings liés par ses alliances au centre.",
+          "date": "2026-12-13",
+          "medium": "CNews, page du 13 décembre 2026",
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-marine-le-pen-est-la-seule-qui-incarne-une-rupture-avec-le",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "d'organiser un grand référendum constitutionnel sur l'immigration",
+          "date": "2026-12-13",
+          "medium": "BFMTV, page du 13 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-francois-xavier-bellamy-lr-maintient-son-soutien-a-bruno-retailleau_VN-202612130240.html",
+          "slot": "soir"
         }
       ],
-      "count": 3,
-      "updated": "2026-12-13T02:41:14+01:00"
+      "count": 9,
+      "updated": "2026-12-13T19:31:39+01:00"
     },
     {
       "date": "2026-12-12",

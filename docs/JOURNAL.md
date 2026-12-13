@@ -6,6 +6,21 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-13 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 6 phrases. Pas de photo : monogramme.
+
+- David Lisnard, 13 décembre 2026 : « Nous sommes ici guidés par l'amour de la France et par la volonté de voir enfin triompher le bon sens [...] Le bon sens, c'est celui qui fera qu'un agriculteur ne mettra pas plus de temps pour obtenir une autorisation pour construire un bâtiment que notre pays pour restaurer Notre-Dame de Paris. Le bon sens, c'est celui qui fait que le travail, le mérite, l'investissement rapporteront plus que l'oisiveté » — https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html
+- Marine Le Pen, 13 décembre 2026 : « L'urgence à Mayotte, c'est l'insécurité, l'immigration, l'eau et les déchets » — https://www.europe1.fr/politique/mayotte-en-visite-a-la-maternite-de-mamoudzou-marine-le-pen-reaffirme-lurgence-de-lutter-contre-limmigration-illegale-1257044?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- David Lisnard, 13 décembre 2026 : « L'extrême gauche met du poison dans la tête de trop de jeunes. » — https://www.cnews.fr/france/2026-12-13/35-heures-dans-le-viseur-baisse-de-la-csg-immigration-ce-quil-faut-retenir-du
+- Yannick Jadot, 13 décembre 2026 : « Je ferai toujours partie des électrices et des électeurs qui voteront contre le Rassemblement national » — https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-je-ferai-toujours-partie-des-electrices-et-des-electeurs-qui-voteront-contre-le-rassemblement-national-assure-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612130382.html
+- Éric Ciotti, 13 décembre 2026 : « Il risque d'être pieds et poings liés par ses alliances au centre. » — https://www.cnews.fr/france/2026-12-13/presidentielle-2027-marine-le-pen-est-la-seule-qui-incarne-une-rupture-avec-le
+- Marine Le Pen, 13 décembre 2026 : « d'organiser un grand référendum constitutionnel sur l'immigration » — https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-francois-xavier-bellamy-lr-maintient-son-soutien-a-bruno-retailleau_VN-202612130240.html
+
+Écarté, en file d'attente (26) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v98`.
+
+## 2026-12-13 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
 
 - Marine Le Pen, 12 décembre 2026 : « Il faut en même temps mettre effectivement un certain nombre de forces navales. Il faut aussi élever la voix à l'égard d'Azali Assoumani et des Comores qui organisent cette immigration clandestine. » — https://www.europe1.fr/politique/marine-le-pen-a-mayotte-la-candidate-du-rn-appelle-a-elever-la-voix-contre-les-comores-qui-organisent-limmigration-clandestine-1256807?at_medium=RSS%20feeds&at_campaign=Flux%20Generique

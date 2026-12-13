@@ -2588,5 +2588,35 @@
   "archive_url": null,
   "status": "failed",
   "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html": {
+  "archive_url": "https://web.archive.org/web/20261213181431/https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html",
+  "archived": "2026-12-13",
+  "status": "saved"
+ },
+ "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-francois-xavier-bellamy-lr-maintient-son-soutien-a-bruno-retailleau_VN-202612130240.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-je-ferai-toujours-partie-des-electrices-et-des-electeurs-qui-voteront-contre-le-rassemblement-national-assure-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612130382.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error timed out>"
+ },
+ "https://www.cnews.fr/france/2026-12-13/35-heures-dans-le-viseur-baisse-de-la-csg-immigration-ce-quil-faut-retenir-du": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error timed out>"
+ },
+ "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-marine-le-pen-est-la-seule-qui-incarne-une-rupture-avec-le": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error timed out>"
+ },
+ "https://www.europe1.fr/politique/mayotte-en-visite-a-la-maternite-de-mamoudzou-marine-le-pen-reaffirme-lurgence-de-lutter-contre-limmigration-illegale-1257044?at_medium=RSS%20feeds&at_campaign=Flux%20Generique": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error timed out>"
  }
 }
