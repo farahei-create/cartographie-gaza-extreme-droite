@@ -1473,6 +1473,42 @@
         "source": "BFMTV"
       },
       "added": "2026-12-12"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Il faut en même temps mettre effectivement un certain nombre de forces navales. Il faut aussi élever la voix à l'égard d'Azali Assoumani et des Comores qui organisent cette immigration clandestine.",
+      "date": "2026-12-12",
+      "medium": "Europe 1, page du 12 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/politique/marine-le-pen-a-mayotte-la-candidate-du-rn-appelle-a-elever-la-voix-contre-les-comores-qui-organisent-limmigration-clandestine-1256807?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-13"
+    },
+    {
+      "person_id": "jean-philippe-tanguy",
+      "quote": "J'ai l'impression de revivre exactement ce que j'ai vécu il y a dix ans, à savoir Emmanuel Macron qui était vendu par le système matin, midi et soir et n'était jamais contredit",
+      "date": "2026-12-11",
+      "medium": "CNews, page du 11 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le député du Rassemblement national, Jean-Philippe Tanguy, a ironisé ce vendredi sur David Lisnard, «candidat antisystème soutenu par le système», y voyant un parallèle avec la campagne d'Emmanuel Macron de 2017.",
+      "url": "https://www.cnews.fr/france/2026-12-11/presidentielle-2027-david-lisnard-est-le-candidat-du-systeme-comme-emmanuel",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.cnews.fr/france/2026-12-11/presidentielle-2027-david-lisnard-est-le-candidat-du-systeme-comme-emmanuel",
+        "platform": "cnews.fr",
+        "title": "Présidentielle 2027 : David Lisnard «est le candidat du système, comme Emmanuel Macron en 2017», fustige Jean-Philippe Tanguy",
+        "source": "CNews"
+      },
+      "added": "2026-12-13"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Je remercie nos compatriotes mahorais pour l'accueil toujours aussi chaleureux qu'ils me réservent chaque fois que je me rends sur l'île",
+      "date": "2026-12-12",
+      "medium": "Le HuffPost, page du 12 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Rapidement après son arrivée, le parti a diffusé une vidéo où sa cheffe de file apparaît tout sourire, au milieu d'un groupe de femmes brandissant une banderole de bienvenue.",
+      "url": "https://www.huffingtonpost.fr/politique/video/marine-le-pen-est-arrivee-a-mayotte-et-me-rn-n-avait-pas-envie-de-montrer-toutes-les-images-de-l-aeroport_373199.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-13"
     }
   ],
   "edges": [],
@@ -1630,6 +1666,11 @@
     {
       "date": "2026-12-12",
       "statements": 6,
+      "people": 0
+    },
+    {
+      "date": "2026-12-13",
+      "statements": 3,
       "people": 0
     }
   ]

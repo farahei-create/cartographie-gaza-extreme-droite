@@ -4,6 +4,18 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-13 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
+
+- Marine Le Pen, 12 décembre 2026 : « Il faut en même temps mettre effectivement un certain nombre de forces navales. Il faut aussi élever la voix à l'égard d'Azali Assoumani et des Comores qui organisent cette immigration clandestine. » — https://www.europe1.fr/politique/marine-le-pen-a-mayotte-la-candidate-du-rn-appelle-a-elever-la-voix-contre-les-comores-qui-organisent-limmigration-clandestine-1256807?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Jean-Philippe Tanguy, 11 décembre 2026 : « J'ai l'impression de revivre exactement ce que j'ai vécu il y a dix ans, à savoir Emmanuel Macron qui était vendu par le système matin, midi et soir et n'était jamais contredit » — https://www.cnews.fr/france/2026-12-11/presidentielle-2027-david-lisnard-est-le-candidat-du-systeme-comme-emmanuel
+- Marine Le Pen, 12 décembre 2026 : « Je remercie nos compatriotes mahorais pour l'accueil toujours aussi chaleureux qu'ils me réservent chaque fois que je me rends sur l'île » — https://www.huffingtonpost.fr/politique/video/marine-le-pen-est-arrivee-a-mayotte-et-me-rn-n-avait-pas-envie-de-montrer-toutes-les-images-de-l-aeroport_373199.html
+
+Écarté, en file d'attente (23) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v97`.
+
 ## 2026-12-12 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 6 phrases. Pas de photo : monogramme.
