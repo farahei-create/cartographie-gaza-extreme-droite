@@ -6,6 +6,10 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-14 — relevé automatique
 
+Tu ne publies aucune phrase. 27 éléments attendent une relecture sur la page admin.
+
+## 2026-12-14 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 2 fiches. Pas de photo : monogramme.
 
 - David Lisnard, 13 décembre 2026 : « Nous mettrons fin au droit du sol automatique. Nous réduirons le regroupement familial par un véritable test d'assimilation. Tout délinquant ou criminel étranger sera systématiquement expulsé. Et j'assume pleinement la question de la déchéance de nationalité » — https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D
