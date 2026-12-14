@@ -4,6 +4,18 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-14 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 2 fiches. Pas de photo : monogramme.
+
+- David Lisnard, 13 décembre 2026 : « Nous mettrons fin au droit du sol automatique. Nous réduirons le regroupement familial par un véritable test d'assimilation. Tout délinquant ou criminel étranger sera systématiquement expulsé. Et j'assume pleinement la question de la déchéance de nationalité » — https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D
+- Raphaël Ayma, 13 décembre 2026 : « on ne doit pas juste attendre la solution électorale, qui est d'aller poser un bulletin Rassemblement National tous les cinq ans dans l'urne - mais le peuple français travailleur de ce pays qui est touché émotionnellement par des drames comme celui-ci, il doit sortir dans la rue » — https://www.sudradio.fr/societe/nimes-une-marche-non-autorisee-pour-valentin-rassemble-des-centaines-de-personnes
+- Yaïr Lapid, 13 décembre 2026 : « La souffrance humaine n'est pas une arme » — https://www.tf1info.fr/international/une-tragedie-humaine-a-gaza-avec-son-nouveau-gouvernement-la-diplomatie-israelienne-change-de-ton-2481722.html
+
+Écarté, en file d'attente (33) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v99`.
+
 ## 2026-12-13 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 6 phrases. Pas de photo : monogramme.

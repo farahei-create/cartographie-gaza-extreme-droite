@@ -179,6 +179,30 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "raphael-ayma",
+      "name": "Raphaël Ayma",
+      "type": "person",
+      "role": "porte-parole",
+      "description": "Raphaël Ayma. La page présente cette personne comme : porte-parole.",
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "sections": [
+        "france"
+      ]
+    },
+    {
+      "id": "yair-lapid",
+      "name": "Yaïr Lapid",
+      "type": "person",
+      "role": "ministre des Affaires étrangères",
+      "description": "Yaïr Lapid. La page présente cette personne comme : ministre des Affaires étrangères.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -1593,6 +1617,36 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-13"
+    },
+    {
+      "person_id": "david-lisnard",
+      "quote": "Nous mettrons fin au droit du sol automatique. Nous réduirons le regroupement familial par un véritable test d'assimilation. Tout délinquant ou criminel étranger sera systématiquement expulsé. Et j'assume pleinement la question de la déchéance de nationalité",
+      "date": "2026-12-13",
+      "medium": "franceinfo, page du 13 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : David Lisnard a défendu, dimanche 13 décembre, ses propositions économiques et sociales, tout en durcissant son discours sur l'immigration et la sécurité.",
+      "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-14"
+    },
+    {
+      "person_id": "raphael-ayma",
+      "quote": "on ne doit pas juste attendre la solution électorale, qui est d'aller poser un bulletin Rassemblement National tous les cinq ans dans l'urne - mais le peuple français travailleur de ce pays qui est touché émotionnellement par des drames comme celui-ci, il doit sortir dans la rue",
+      "date": "2026-12-13",
+      "medium": "Sud Radio, page du 13 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Une marche non autorisée, à l'appel de plusieurs groupes d'ultradroite, a rassemblé dimanche plusieurs centaines de personnes pour rendre hommage à Valentin",
+      "url": "https://www.sudradio.fr/societe/nimes-une-marche-non-autorisee-pour-valentin-rassemble-des-centaines-de-personnes",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-14"
+    },
+    {
+      "person_id": "yair-lapid",
+      "quote": "La souffrance humaine n'est pas une arme",
+      "date": "2026-12-13",
+      "medium": "TF1 Info, page du 13 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.tf1info.fr/international/une-tragedie-humaine-a-gaza-avec-son-nouveau-gouvernement-la-diplomatie-israelienne-change-de-ton-2481722.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-14"
     }
   ],
   "edges": [],
@@ -1761,6 +1815,11 @@
       "date": "2026-12-13",
       "statements": 6,
       "people": 0
+    },
+    {
+      "date": "2026-12-14",
+      "statements": 3,
+      "people": 2
     }
   ]
 }
