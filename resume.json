@@ -48,10 +48,55 @@
           "medium": "Sud Radio, page du 14 décembre 2026",
           "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
           "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Un hommage national ne peut pas se faire en excluant une partie de la nation",
+          "date": "2026-12-15",
+          "medium": "CNews, page du 15 décembre 2026",
+          "url": "https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "J'incarne le bon sens",
+          "date": "2026-12-14",
+          "medium": "Public Sénat, page du 14 décembre 2026",
+          "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-et-le-discours-du-bon-sens-ca-active-un-imaginaire-anti-elites-anti-systeme-et-anti-ideologies",
+          "slot": "soir"
+        },
+        {
+          "person_id": "sebastien-chenu",
+          "name": "Sébastien Chenu",
+          "quote": "Nous prendrons de toute façon les choses comme elles viendront, rien n'arrêtera Marine Le Pen dans cette course à l'élection présidentielle, dans son rendez-vous avec les Français",
+          "date": "2026-12-15",
+          "medium": "franceinfo, page du 15 décembre 2026",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/il-n-y-a-ni-espoir-ni-strategie-affirme-sebastien-chenu-avant-l-examen-des-questions-prioritaires-de-constitutionnalite-dans-le-pourvoi-marine-le-pen_8329968.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Vous vous rendez compte de ce que vous êtes en train de faire ? Vous voulez faire croire quoi ? Qu'on est néonazi ou pétainiste ?",
+          "date": "2026-12-15",
+          "medium": "Le HuffPost, page du 15 décembre 2026",
+          "url": "https://www.huffingtonpost.fr/politique/article/david-lisnard-soutient-ardemment-son-porte-parole-etienne-blanc-apres-l-exhumation-de-propos-sur-vichy_374720.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "clemence-guette",
+          "name": "Clémence Guetté",
+          "quote": "Ni de Marine Tondelier, ni de nos adversaires politiques ni des médias",
+          "date": "2026-12-15",
+          "medium": "Le HuffPost, page du 15 décembre 2026",
+          "url": "https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html",
+          "slot": "soir"
         }
       ],
-      "count": 5,
-      "updated": "2026-12-15T07:09:29+01:00"
+      "count": 10,
+      "updated": "2026-12-15T19:23:07+01:00"
     },
     {
       "date": "2026-12-14",

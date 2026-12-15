@@ -3,14 +3,14 @@
     "generated": "2026-12-15",
     "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-15 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
-      "persons": 112,
+      "persons": 113,
       "orgs": 56,
       "edges": 214,
-      "statements": 604,
+      "statements": 609,
       "photos": 45,
       "logos": 21,
-      "videos": 54,
-      "france_nodes": 142
+      "videos": 56,
+      "france_nodes": 143
     },
     "category_order": [
       "Responsables politiques",
@@ -875,6 +875,32 @@
           "date": "2026-12-13",
           "medium": "BFMTV, page du 13 décembre 2026. La phrase est reproduite telle que cette page la publie.",
           "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-francois-xavier-bellamy-lr-maintient-son-soutien-a-bruno-retailleau_VN-202612130240.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Un hommage national ne peut pas se faire en excluant une partie de la nation",
+          "date": "2026-12-15",
+          "medium": "CNews, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en",
+            "platform": "cnews.fr",
+            "title": "Marine Le Pen estime que l'hommage à Ginette Kolinka ne peut pas se faire en «excluant» le RN",
+            "source": "CNews",
+            "archive_url": "https://web.archive.org/web/20261215181635/https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en",
+            "archived": "2026-12-15"
+          },
+          "archive_url": "https://web.archive.org/web/20261215181635/https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en",
+          "archived": "2026-12-15"
+        },
+        {
+          "quote": "J'incarne le bon sens",
+          "date": "2026-12-14",
+          "medium": "Public Sénat, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : dès décembre 2010, la leader du RN déclare au JDD",
+          "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-et-le-discours-du-bon-sens-ca-active-un-imaginaire-anti-elites-anti-systeme-et-anti-ideologies",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
         },
@@ -9501,6 +9527,14 @@
           "section": "france"
         },
         {
+          "quote": "Nous prendrons de toute façon les choses comme elles viendront, rien n'arrêtera Marine Le Pen dans cette course à l'élection présidentielle, dans son rendez-vous avec les Français",
+          "date": "2026-12-15",
+          "medium": "franceinfo, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : avant l'examen mercredi par la Cour de cassation des questions prioritaires de constitutionnalité déposées par Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/il-n-y-a-ni-espoir-ni-strategie-affirme-sebastien-chenu-avant-l-examen-des-questions-prioritaires-de-constitutionnalite-dans-le-pourvoi-marine-le-pen_8329968.html#xtor=RSS-3-%5Bpolitique%5D",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
           "quote": "L’extrême gauche a décidé de faire peser, dans cette campagne présidentielle, un climat de violence.",
           "date": "2026-11-29",
           "medium": "Contexte : le 28 novembre 2026, la soirée de lancement du mouvement de jeunesse du RN à Paris a été perturbée ; douze personnes ont été interpellées (franceinfo, 29 novembre 2026). Message sur X (@sebchenu), 29 novembre 2026, 15:30, heure de Paris, extrait de son passage sur BFMTV (#BFMPolitique).",
@@ -10218,6 +10252,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261214012558/https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D",
           "archived": "2026-12-14"
+        },
+        {
+          "quote": "Vous vous rendez compte de ce que vous êtes en train de faire ? Vous voulez faire croire quoi ? Qu'on est néonazi ou pétainiste ?",
+          "date": "2026-12-15",
+          "medium": "Le HuffPost, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.huffingtonpost.fr/politique/article/david-lisnard-soutient-ardemment-son-porte-parole-etienne-blanc-apres-l-exhumation-de-propos-sur-vichy_374720.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         },
         {
           "quote": "Est-ce qu’on se rend compte du degré de tyrannie qu’essaient d’imposer en France ces néo-fascistes qui osent s’appeler « antifascistes » ?",
@@ -11060,6 +11102,49 @@
           "text": "Vincent Bouget. La page présente cette personne comme : maire.",
           "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
           "source": "Sud Radio, page du 14 décembre 2026"
+        }
+      ]
+    },
+    {
+      "id": "clemence-guette",
+      "name": "Clémence Guetté",
+      "type": "person",
+      "role": "députée",
+      "description": "Clémence Guetté. La page présente cette personne comme : députée.",
+      "statements": [
+        {
+          "quote": "Ni de Marine Tondelier, ni de nos adversaires politiques ni des médias",
+          "date": "2026-12-15",
+          "medium": "Le HuffPost, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html",
+            "platform": "huffingtonpost.fr",
+            "title": "La France insoumise refuse « les injonctions » de Marine Tondelier sur l'antisémitisme",
+            "source": "Le HuffPost",
+            "archive_url": "https://web.archive.org/web/20261215182126/https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html",
+            "archived": "2026-12-15"
+          },
+          "archive_url": "https://web.archive.org/web/20261215182126/https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html",
+          "archived": "2026-12-15"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "parcours": [
+        {
+          "date": "2026-12-15",
+          "title": "députée",
+          "text": "Clémence Guetté. La page présente cette personne comme : députée.",
+          "url": "https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html",
+          "source": "Le HuffPost, page du 15 décembre 2026",
+          "archive_url": "https://web.archive.org/web/20261215182126/https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html",
+          "archived": "2026-12-15"
         }
       ]
     },

@@ -6,6 +6,20 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-15 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Marine Le Pen, 15 décembre 2026 : « Un hommage national ne peut pas se faire en excluant une partie de la nation » — https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en
+- Marine Le Pen, 14 décembre 2026 : « J'incarne le bon sens » — https://www.publicsenat.fr/actualites/politique/david-lisnard-et-le-discours-du-bon-sens-ca-active-un-imaginaire-anti-elites-anti-systeme-et-anti-ideologies
+- Sébastien Chenu, 15 décembre 2026 : « Nous prendrons de toute façon les choses comme elles viendront, rien n'arrêtera Marine Le Pen dans cette course à l'élection présidentielle, dans son rendez-vous avec les Français » — https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/il-n-y-a-ni-espoir-ni-strategie-affirme-sebastien-chenu-avant-l-examen-des-questions-prioritaires-de-constitutionnalite-dans-le-pourvoi-marine-le-pen_8329968.html#xtor=RSS-3-%5Bpolitique%5D
+- David Lisnard, 15 décembre 2026 : « Vous vous rendez compte de ce que vous êtes en train de faire ? Vous voulez faire croire quoi ? Qu'on est néonazi ou pétainiste ? » — https://www.huffingtonpost.fr/politique/article/david-lisnard-soutient-ardemment-son-porte-parole-etienne-blanc-apres-l-exhumation-de-propos-sur-vichy_374720.html
+- Clémence Guetté, 15 décembre 2026 : « Ni de Marine Tondelier, ni de nos adversaires politiques ni des médias » — https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html
+
+Écarté, en file d'attente (23) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v101`.
+
+## 2026-12-15 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases et 2 fiches. Pas de photo : monogramme.
 
 - Rima Hassan, 14 décembre 2026 : « Protester contre un génocide n'est pas un délit : c'est un devoir » — https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau
