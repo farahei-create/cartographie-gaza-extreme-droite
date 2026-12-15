@@ -3,11 +3,11 @@
   "items": [
     {
       "id": "1999552aa1db",
-      "at": "2026-12-02T18:23:28Z",
+      "at": "2026-12-15T18:31:10Z",
       "kind": "workflow",
       "title": "Le relevé automatique a échoué",
-      "detail": "Une étape du workflow s'est arrêtée avant la publication. Rien n'a été publié pendant ce passage. Détail technique : https://github.com/farahei-create/cartographie-gaza-extreme-droite/actions/runs/46936068073",
-      "count": 1,
+      "detail": "Une étape du workflow s'est arrêtée avant la publication. Rien n'a été publié pendant ce passage. Détail technique : https://github.com/farahei-create/cartographie-gaza-extreme-droite/actions/runs/49611445360",
+      "count": 2,
       "resolved": false
     },
     {
