@@ -2,6 +2,58 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "person_id": "rima-hassan",
+          "name": "Rima Hassan",
+          "quote": "Protester contre un génocide n'est pas un délit : c'est un devoir",
+          "date": "2026-12-14",
+          "medium": "CNews, page du 14 décembre 2026",
+          "url": "https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau",
+          "slot": "matin"
+        },
+        {
+          "person_id": "rima-hassan",
+          "name": "Rima Hassan",
+          "quote": "Décrocher le drapeau israélien de l'enceinte du Parlement européen n'était pas un acte de \"dégradation\", mais de protestation contre la normalisation des crimes commis par Israël à l'encontre du peuple palestinien",
+          "date": "2026-12-14",
+          "medium": "CNews, page du 14 décembre 2026",
+          "url": "https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau",
+          "slot": "matin"
+        },
+        {
+          "person_id": "xavier-bonhomme",
+          "name": "Xavier Bonhomme",
+          "quote": "les nombreuses injures et menaces de mort",
+          "date": "2026-12-14",
+          "medium": "Sud Radio, page du 14 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
+          "slot": "matin"
+        },
+        {
+          "person_id": "gerald-darmanin",
+          "name": "Gérald Darmanin",
+          "quote": "La procureure de la République, qui fait face à des insultes et des menaces inacceptables alors qu'elle agit dans le cadre de la loi, a tout mon soutien",
+          "date": "2026-12-14",
+          "medium": "Sud Radio, page du 14 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
+          "slot": "matin"
+        },
+        {
+          "person_id": "vincent-bouget",
+          "name": "Vincent Bouget",
+          "quote": "Nous voulons construire une ville unie, une ville apaisée pour l'ensemble de ses habitants.",
+          "date": "2026-12-14",
+          "medium": "Sud Radio, page du 14 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
+          "slot": "matin"
+        }
+      ],
+      "count": 5,
+      "updated": "2026-12-15T07:09:29+01:00"
+    },
+    {
       "date": "2026-12-14",
       "items": [
         {
@@ -865,67 +917,6 @@
       ],
       "count": 5,
       "updated": "2026-12-02T19:15:28+01:00"
-    },
-    {
-      "date": "2026-12-01",
-      "items": [
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "ce scrutin (confirmait) qu'une vague patriote traverse l'Europe",
-          "date": "2026-11-30",
-          "medium": "BFMTV, page du 30 novembre 2026",
-          "url": "https://www.bfmtv.com/international/europe/espagne/donald-trump-se-rejouit-marine-le-pen-salue-un-resultat-historique-les-reactions-apres-la-victoire-de-la-droite-et-de-l-extreme-droite-en-espagne_AV-202611300154.html",
-          "slot": "matin"
-        },
-        {
-          "person_id": "raphael-glucksmann",
-          "name": "Raphaël Glucksmann",
-          "quote": "Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !",
-          "date": "2026-11-30",
-          "medium": "BFMTV, page du 30 novembre 2026",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html",
-          "slot": "matin"
-        },
-        {
-          "person_id": "david-lisnard",
-          "name": "David Lisnard",
-          "quote": "Condamné par la justice de l'État parce qu'il a refusé de marier quelqu'un que l'État avait interdit d'être là (...) C'est absurde, c'est injuste, c'est grave",
-          "date": "2026-12-01",
-          "medium": "BFMTV, page du 1 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
-          "slot": "soir"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "la défaillance de l'État, incapable de lutter contre l'immigration illégale et de renvoyer les OQTF",
-          "date": "2026-12-01",
-          "medium": "BFMTV, page du 1 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
-          "slot": "soir"
-        },
-        {
-          "person_id": "jordan-bardella",
-          "name": "Jordan Bardella",
-          "quote": "une inversion des valeurs que les Français ne comprennent pas et ne supportent plus",
-          "date": "2026-12-01",
-          "medium": "BFMTV, page du 1 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
-          "slot": "soir"
-        },
-        {
-          "person_id": "sebastien-chenu",
-          "name": "Sébastien Chenu",
-          "quote": "Si je considère les résultats obtenus par Giorgia Meloni dans un contexte très différent, il est toujours intéressant de pouvoir échanger des points de vue",
-          "date": "2026-12-01",
-          "medium": "Le Figaro, page du 1 décembre 2026",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/il-est-toujours-interessant-de-pouvoir-echanger-des-points-de-vue-marine-le-pen-va-rencontrer-giorgia-meloni-dimanche-a-rome-20261201",
-          "slot": "soir"
-        }
-      ],
-      "count": 6,
-      "updated": "2026-12-01T19:16:24+01:00"
     }
   ]
 }

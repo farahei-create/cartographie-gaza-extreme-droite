@@ -203,6 +203,30 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "xavier-bonhomme",
+      "name": "Xavier Bonhomme",
+      "type": "person",
+      "role": "procureur général",
+      "description": "Xavier Bonhomme. La page présente cette personne comme : procureur général.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
+    },
+    {
+      "id": "vincent-bouget",
+      "name": "Vincent Bouget",
+      "type": "person",
+      "role": "maire",
+      "description": "Vincent Bouget. La page présente cette personne comme : maire.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
     }
   ],
   "statements": [
@@ -1647,6 +1671,56 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-14"
+    },
+    {
+      "person_id": "rima-hassan",
+      "quote": "Protester contre un génocide n'est pas un délit : c'est un devoir",
+      "date": "2026-12-14",
+      "medium": "CNews, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Rima Hassan riposte quelques heures après la décision du Parlement européen de la sanctionner pour avoir perturbé une exposition",
+      "url": "https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-15"
+    },
+    {
+      "person_id": "rima-hassan",
+      "quote": "Décrocher le drapeau israélien de l'enceinte du Parlement européen n'était pas un acte de \"dégradation\", mais de protestation contre la normalisation des crimes commis par Israël à l'encontre du peuple palestinien",
+      "date": "2026-12-14",
+      "medium": "CNews, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-15"
+    },
+    {
+      "person_id": "xavier-bonhomme",
+      "quote": "les nombreuses injures et menaces de mort",
+      "date": "2026-12-14",
+      "medium": "Sud Radio, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-15"
+    },
+    {
+      "person_id": "gerald-darmanin",
+      "quote": "La procureure de la République, qui fait face à des insultes et des menaces inacceptables alors qu'elle agit dans le cadre de la loi, a tout mon soutien",
+      "date": "2026-12-14",
+      "medium": "Sud Radio, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-15"
+    },
+    {
+      "person_id": "vincent-bouget",
+      "quote": "Nous voulons construire une ville unie, une ville apaisée pour l'ensemble de ses habitants.",
+      "date": "2026-12-14",
+      "medium": "Sud Radio, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le maire communiste Vincent Bouget a lui indiqué avoir également fait l'objet de telles menaces et a annoncé porter plainte.",
+      "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-15"
     }
   ],
   "edges": [],
@@ -1819,6 +1893,11 @@
     {
       "date": "2026-12-14",
       "statements": 3,
+      "people": 2
+    },
+    {
+      "date": "2026-12-15",
+      "statements": 5,
       "people": 2
     }
   ]

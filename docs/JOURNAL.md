@@ -4,6 +4,20 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-15 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases et 2 fiches. Pas de photo : monogramme.
+
+- Rima Hassan, 14 décembre 2026 : « Protester contre un génocide n'est pas un délit : c'est un devoir » — https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau
+- Rima Hassan, 14 décembre 2026 : « Décrocher le drapeau israélien de l'enceinte du Parlement européen n'était pas un acte de "dégradation", mais de protestation contre la normalisation des crimes commis par Israël à l'encontre du peuple palestinien » — https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau
+- Xavier Bonhomme, 14 décembre 2026 : « les nombreuses injures et menaces de mort » — https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes
+- Gérald Darmanin, 14 décembre 2026 : « La procureure de la République, qui fait face à des insultes et des menaces inacceptables alors qu'elle agit dans le cadre de la loi, a tout mon soutien » — https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes
+- Vincent Bouget, 14 décembre 2026 : « Nous voulons construire une ville unie, une ville apaisée pour l'ensemble de ses habitants. » — https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v100`.
+
 ## 2026-12-14 — relevé automatique
 
 Tu ne publies aucune phrase. 27 éléments attendent une relecture sur la page admin.
