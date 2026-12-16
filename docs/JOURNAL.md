@@ -4,6 +4,20 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-16 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases. Pas de photo : monogramme.
+
+- Marine Le Pen, 14 décembre 2026 : « qu'une des femmes arrêtées avait deux armes blanches sur elle » — https://www.cnews.fr/france/2026-12-14/marine-le-pen-la-reunion-une-femme-porteuse-darmes-blanches-interpellee-pour
+- Marine Le Pen, 15 décembre 2026 : « Nous ne pouvons pas accepter qu'un hommage national se déroule sans une partie de la nation. » — https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]
+- Yaïr Lapid, 15 décembre 2026 : « Le gouvernement sortant n'en a pas fait assez pour éradiquer ce phénomène qui nous fait honte. Nous allons changer cela » — https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html
+- Yaïr Lapid, 15 décembre 2026 : « L'Union européenne est un partenaire qui partage nos valeurs fondamentales. Nous croyons en la démocratie. Nous croyons aux droits humains. Nous croyons en la liberté d'expression » — https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html
+- Olivier Faure, 15 décembre 2026 : « une profanation de sa mémoire » — https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v102`.
+
 ## 2026-12-15 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases et 1 fiche. Pas de photo : monogramme.

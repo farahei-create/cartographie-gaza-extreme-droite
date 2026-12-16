@@ -2,6 +2,58 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "qu'une des femmes arrêtées avait deux armes blanches sur elle",
+          "date": "2026-12-14",
+          "medium": "CNews, page du 14 décembre 2026",
+          "url": "https://www.cnews.fr/france/2026-12-14/marine-le-pen-la-reunion-une-femme-porteuse-darmes-blanches-interpellee-pour",
+          "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Nous ne pouvons pas accepter qu'un hommage national se déroule sans une partie de la nation.",
+          "date": "2026-12-15",
+          "medium": "franceinfo, page du 15 décembre 2026",
+          "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]",
+          "slot": "matin"
+        },
+        {
+          "person_id": "yair-lapid",
+          "name": "Yaïr Lapid",
+          "quote": "Le gouvernement sortant n'en a pas fait assez pour éradiquer ce phénomène qui nous fait honte. Nous allons changer cela",
+          "date": "2026-12-15",
+          "medium": "Le HuffPost, page du 15 décembre 2026",
+          "url": "https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "yair-lapid",
+          "name": "Yaïr Lapid",
+          "quote": "L'Union européenne est un partenaire qui partage nos valeurs fondamentales. Nous croyons en la démocratie. Nous croyons aux droits humains. Nous croyons en la liberté d'expression",
+          "date": "2026-12-15",
+          "medium": "Le HuffPost, page du 15 décembre 2026",
+          "url": "https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "olivier-faure",
+          "name": "Olivier Faure",
+          "quote": "une profanation de sa mémoire",
+          "date": "2026-12-15",
+          "medium": "Sud Radio, page du 15 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
+          "slot": "matin"
+        }
+      ],
+      "count": 5,
+      "updated": "2026-12-16T02:28:31+01:00"
+    },
+    {
       "date": "2026-12-15",
       "items": [
         {
@@ -910,58 +962,6 @@
       ],
       "count": 12,
       "updated": "2026-12-03T19:17:31+01:00"
-    },
-    {
-      "date": "2026-12-02",
-      "items": [
-        {
-          "person_id": "valerie-pecresse",
-          "name": "Valérie Pécresse",
-          "quote": "Un clandestin sommé de quitter la France, un maire sommé de le marier, et c'est le maire qui est condamné. On marche littéralement sur la tête !",
-          "date": "2026-12-01",
-          "medium": "BFMTV, page du 1 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/injuste-inversion-des-valeurs-defaillance-de-l-etat-la-droite-et-l-extreme-droite-s-indignent-de-la-condamnation-de-robert-menard_AN-202612010762.html",
-          "slot": "matin"
-        },
-        {
-          "person_id": "stephane-demilly",
-          "name": "Stéphane Demilly",
-          "quote": "La vraie question s'adresse au gouvernement. Est-ce qu'il veut ou il ne veut pas mettre en place ce texte ? Emmanuel Macron a apporté son soutien à ce texte comme le garde des Sceaux ou encore le président de l'Association des maires de France, David Lisnard. Alors qu'est-ce qu'on attend ?",
-          "date": "2026-12-01",
-          "medium": "Public Sénat, page du 1 décembre 2026",
-          "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg",
-          "slot": "matin"
-        },
-        {
-          "person_id": "marine-tondelier",
-          "name": "Marine Tondelier",
-          "quote": "L'union, il y a ceux qui en parlent et il y a ceux qui la font",
-          "date": "2026-12-02",
-          "medium": "franceinfo, page du 2 décembre 2026",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]",
-          "slot": "soir"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "La Cour de cassation ne peut pas confirmer mon inéligibilité. Si elle valide l'arrêt de la cour d'appel, elle confirme au contraire que celle-ci est purgée. Certains cherchent à instiller le doute et à faire croire que, si je gagnais, je perdrais",
-          "date": "2026-12-02",
-          "medium": "franceinfo, page du 2 décembre 2026",
-          "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D",
-          "slot": "soir"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "C'est une tentative de déstabilisation, c'est évident et c'est grossier",
-          "date": "2026-12-02",
-          "medium": "franceinfo, page du 2 décembre 2026",
-          "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D",
-          "slot": "soir"
-        }
-      ],
-      "count": 5,
-      "updated": "2026-12-02T19:15:28+01:00"
     }
   ]
 }

@@ -1795,6 +1795,62 @@
         "source": "Le HuffPost"
       },
       "added": "2026-12-15"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "qu'une des femmes arrêtées avait deux armes blanches sur elle",
+      "date": "2026-12-14",
+      "medium": "CNews, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.cnews.fr/france/2026-12-14/marine-le-pen-la-reunion-une-femme-porteuse-darmes-blanches-interpellee-pour",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-16"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Nous ne pouvons pas accepter qu'un hommage national se déroule sans une partie de la nation.",
+      "date": "2026-12-15",
+      "medium": "franceinfo, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-16"
+    },
+    {
+      "person_id": "yair-lapid",
+      "quote": "Le gouvernement sortant n'en a pas fait assez pour éradiquer ce phénomène qui nous fait honte. Nous allons changer cela",
+      "date": "2026-12-15",
+      "medium": "Le HuffPost, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-16"
+    },
+    {
+      "person_id": "yair-lapid",
+      "quote": "L'Union européenne est un partenaire qui partage nos valeurs fondamentales. Nous croyons en la démocratie. Nous croyons aux droits humains. Nous croyons en la liberté d'expression",
+      "date": "2026-12-15",
+      "medium": "Le HuffPost, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Parmi les objectifs affichés par le successeur de Benjamin Netanyahu figure la restauration de l'image du pays à l'étranger, et notamment auprès de l'Union européenne, son premier partenaire commercial.",
+      "url": "https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-16"
+    },
+    {
+      "person_id": "olivier-faure",
+      "quote": "une profanation de sa mémoire",
+      "date": "2026-12-15",
+      "medium": "Sud Radio, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le premier secrétaire du PS Olivier Faure a dénoncé",
+      "url": "https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
+        "platform": "sudradio.fr",
+        "title": "Hommage à Ginette Kolinka : le RN défend sa présence",
+        "source": "Sud Radio"
+      },
+      "added": "2026-12-16"
     }
   ],
   "edges": [],
@@ -1978,6 +2034,11 @@
       "date": "2026-12-15",
       "statements": 5,
       "people": 1
+    },
+    {
+      "date": "2026-12-16",
+      "statements": 5,
+      "people": 0
     }
   ]
 }

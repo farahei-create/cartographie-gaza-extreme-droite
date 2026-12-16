@@ -2668,5 +2668,25 @@
   "archive_url": null,
   "status": "failed",
   "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.cnews.fr/france/2026-12-14/marine-le-pen-la-reunion-une-femme-porteuse-darmes-blanches-interpellee-pour": {
+  "archive_url": "https://web.archive.org/web/20261216012527/https://www.cnews.fr/france/2026-12-14/marine-le-pen-la-reunion-une-femme-porteuse-darmes-blanches-interpellee-pour",
+  "archived": "2026-12-16",
+  "status": "saved"
+ },
+ "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka": {
+  "archive_url": "https://web.archive.org/web/20261216012803/https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
+  "archived": "2026-12-16",
+  "status": "saved"
  }
 }

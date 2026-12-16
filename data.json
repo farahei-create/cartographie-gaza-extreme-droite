@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated": "2026-12-15",
-    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-15 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
+    "generated": "2026-12-16",
+    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-16 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
       "persons": 113,
       "orgs": 56,
       "edges": 214,
-      "statements": 609,
+      "statements": 614,
       "photos": 45,
       "logos": 21,
-      "videos": 56,
+      "videos": 57,
       "france_nodes": 143
     },
     "category_order": [
@@ -901,6 +901,24 @@
           "date": "2026-12-14",
           "medium": "Public Sénat, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : dès décembre 2010, la leader du RN déclare au JDD",
           "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-et-le-discours-du-bon-sens-ca-active-un-imaginaire-anti-elites-anti-systeme-et-anti-ideologies",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "qu'une des femmes arrêtées avait deux armes blanches sur elle",
+          "date": "2026-12-14",
+          "medium": "CNews, page du 14 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.cnews.fr/france/2026-12-14/marine-le-pen-la-reunion-une-femme-porteuse-darmes-blanches-interpellee-pour",
+          "theme": "France – montée des violences",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261216012527/https://www.cnews.fr/france/2026-12-14/marine-le-pen-la-reunion-une-femme-porteuse-darmes-blanches-interpellee-pour",
+          "archived": "2026-12-16"
+        },
+        {
+          "quote": "Nous ne pouvons pas accepter qu'un hommage national se déroule sans une partie de la nation.",
+          "date": "2026-12-15",
+          "medium": "franceinfo, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
         },
@@ -11024,6 +11042,22 @@
           "section": "gaza",
           "archive_url": "https://web.archive.org/web/20261214012707/https://www.tf1info.fr/international/une-tragedie-humaine-a-gaza-avec-son-nouveau-gouvernement-la-diplomatie-israelienne-change-de-ton-2481722.html",
           "archived": "2026-12-14"
+        },
+        {
+          "quote": "Le gouvernement sortant n'en a pas fait assez pour éradiquer ce phénomène qui nous fait honte. Nous allons changer cela",
+          "date": "2026-12-15",
+          "medium": "Le HuffPost, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html",
+          "theme": "Gaza – déclarations",
+          "section": "gaza"
+        },
+        {
+          "quote": "L'Union européenne est un partenaire qui partage nos valeurs fondamentales. Nous croyons en la démocratie. Nous croyons aux droits humains. Nous croyons en la liberté d'expression",
+          "date": "2026-12-15",
+          "medium": "Le HuffPost, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Parmi les objectifs affichés par le successeur de Benjamin Netanyahu figure la restauration de l'image du pays à l'étranger, et notamment auprès de l'Union européenne, son premier partenaire commercial.",
+          "url": "https://www.huffingtonpost.fr/international/article/sur-la-cisjordanie-le-nouveau-chef-de-la-diplomatie-israelienne-fait-un-pas-vers-l-union-europeenne_374849.html",
+          "theme": "Gaza – déclarations",
+          "section": "gaza"
         }
       ],
       "sections": [
@@ -11190,6 +11224,24 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261207232231/https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
           "archived": "2026-12-07"
+        },
+        {
+          "quote": "une profanation de sa mémoire",
+          "date": "2026-12-15",
+          "medium": "Sud Radio, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le premier secrétaire du PS Olivier Faure a dénoncé",
+          "url": "https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
+            "platform": "sudradio.fr",
+            "title": "Hommage à Ginette Kolinka : le RN défend sa présence",
+            "source": "Sud Radio",
+            "archive_url": "https://web.archive.org/web/20261216012803/https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
+            "archived": "2026-12-16"
+          },
+          "archive_url": "https://web.archive.org/web/20261216012803/https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
+          "archived": "2026-12-16"
         }
       ],
       "sections": [
