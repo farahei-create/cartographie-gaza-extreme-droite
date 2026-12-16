@@ -3,14 +3,14 @@
     "generated": "2026-12-16",
     "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-16 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
-      "persons": 113,
+      "persons": 114,
       "orgs": 56,
       "edges": 214,
-      "statements": 614,
+      "statements": 618,
       "photos": 45,
       "logos": 21,
       "videos": 57,
-      "france_nodes": 143
+      "france_nodes": 144
     },
     "category_order": [
       "Responsables politiques",
@@ -921,6 +921,16 @@
           "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Pour le coup, je n'ai pas d'état d'esprit particulier. Les avocats vont faire leur travail et la Cour de cassation passera",
+          "date": "2026-12-16",
+          "medium": "franceinfo, page du 16 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Marine Le Pen continue de faire campagne sur l'île de La Réunion.",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261216161042/https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D",
+          "archived": "2026-12-16"
         },
         {
           "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",
@@ -10317,6 +10327,14 @@
           "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-gerard-larcher-ne-ressent-pas-de-proximite-avec-eric-zemmour-et-ne-souhaite-pas-l-inclure-dans-la-primaire-de-la-droite_AV-202611190987.html",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "d'une affaire de respect",
+          "date": "2026-12-16",
+          "medium": "Sud Radio, page du 16 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -11183,6 +11201,37 @@
       ]
     },
     {
+      "id": "louis-aliot",
+      "name": "Louis Aliot",
+      "type": "person",
+      "role": "vice-président du parti",
+      "description": "Louis Aliot. La page présente cette personne comme : vice-président du parti.",
+      "statements": [
+        {
+          "quote": "Vous voulez qu'on s'exclue et qu'on exclue les Français qui sont derrière nous ? Eh bien c'est non",
+          "date": "2026-12-16",
+          "medium": "Sud Radio, page du 16 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Vous voulez qu'on s'exclue et qu'on exclue les Français qui sont derrière nous ? Eh bien c'est non",
+          "url": "https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        }
+      ],
+      "sections": [
+        "france"
+      ],
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "parcours": [
+        {
+          "date": "2026-12-16",
+          "title": "vice-président du parti",
+          "text": "Louis Aliot. La page présente cette personne comme : vice-président du parti.",
+          "url": "https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
+          "source": "Sud Radio, page du 16 décembre 2026"
+        }
+      ]
+    },
+    {
       "id": "olivier-faure",
       "name": "Olivier Faure",
       "type": "person",
@@ -11312,6 +11361,14 @@
           "section": "gaza",
           "archive_url": "https://web.archive.org/web/20261215060836/https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau",
           "archived": "2026-12-15"
+        },
+        {
+          "quote": "décrocher le drapeau israélien de l'enceinte du Parlement européen n'était pas un acte de “dégradation” mais de protestation contre la normalisation des crimes commis par Israël à l'encontre du peuple palestinien",
+          "date": "2026-12-15",
+          "medium": "Le JDD, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : L'eurodéputée a défendu son geste sur les réseaux sociaux",
+          "url": "https://www.lejdd.fr/politique/rima-hassan-sanctionnee-par-le-parlement-europeen-apres-avoir-perturbe-une-exposition-sur-le-7-octobre-191380",
+          "theme": "Gaza – déclarations",
+          "section": "gaza"
         }
       ],
       "sections": [

@@ -48,10 +48,46 @@
           "medium": "Sud Radio, page du 15 décembre 2026",
           "url": "https://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka",
           "slot": "matin"
+        },
+        {
+          "person_id": "louis-aliot",
+          "name": "Louis Aliot",
+          "quote": "Vous voulez qu'on s'exclue et qu'on exclue les Français qui sont derrière nous ? Eh bien c'est non",
+          "date": "2026-12-16",
+          "medium": "Sud Radio, page du 16 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
+          "slot": "soir"
+        },
+        {
+          "person_id": "gerard-larcher",
+          "name": "Gérard Larcher",
+          "quote": "d'une affaire de respect",
+          "date": "2026-12-16",
+          "medium": "Sud Radio, page du 16 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Pour le coup, je n'ai pas d'état d'esprit particulier. Les avocats vont faire leur travail et la Cour de cassation passera",
+          "date": "2026-12-16",
+          "medium": "franceinfo, page du 16 décembre 2026",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "rima-hassan",
+          "name": "Rima Hassan",
+          "quote": "décrocher le drapeau israélien de l'enceinte du Parlement européen n'était pas un acte de “dégradation” mais de protestation contre la normalisation des crimes commis par Israël à l'encontre du peuple palestinien",
+          "date": "2026-12-15",
+          "medium": "Le JDD, page du 15 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/rima-hassan-sanctionnee-par-le-parlement-europeen-apres-avoir-perturbe-une-exposition-sur-le-7-octobre-191380",
+          "slot": "soir"
         }
       ],
-      "count": 5,
-      "updated": "2026-12-16T02:28:31+01:00"
+      "count": 9,
+      "updated": "2026-12-16T17:13:15+01:00"
     },
     {
       "date": "2026-12-15",

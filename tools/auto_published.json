@@ -239,6 +239,18 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "louis-aliot",
+      "name": "Louis Aliot",
+      "type": "person",
+      "role": "vice-président du parti",
+      "description": "Louis Aliot. La page présente cette personne comme : vice-président du parti.",
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "sections": [
+        "france"
+      ]
     }
   ],
   "statements": [
@@ -1851,6 +1863,46 @@
         "source": "Sud Radio"
       },
       "added": "2026-12-16"
+    },
+    {
+      "person_id": "louis-aliot",
+      "quote": "Vous voulez qu'on s'exclue et qu'on exclue les Français qui sont derrière nous ? Eh bien c'est non",
+      "date": "2026-12-16",
+      "medium": "Sud Radio, page du 16 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Vous voulez qu'on s'exclue et qu'on exclue les Français qui sont derrière nous ? Eh bien c'est non",
+      "url": "https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-16"
+    },
+    {
+      "person_id": "gerard-larcher",
+      "quote": "d'une affaire de respect",
+      "date": "2026-12-16",
+      "medium": "Sud Radio, page du 16 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-16"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Pour le coup, je n'ai pas d'état d'esprit particulier. Les avocats vont faire leur travail et la Cour de cassation passera",
+      "date": "2026-12-16",
+      "medium": "franceinfo, page du 16 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Marine Le Pen continue de faire campagne sur l'île de La Réunion.",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-16"
+    },
+    {
+      "person_id": "rima-hassan",
+      "quote": "décrocher le drapeau israélien de l'enceinte du Parlement européen n'était pas un acte de “dégradation” mais de protestation contre la normalisation des crimes commis par Israël à l'encontre du peuple palestinien",
+      "date": "2026-12-15",
+      "medium": "Le JDD, page du 15 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : L'eurodéputée a défendu son geste sur les réseaux sociaux",
+      "url": "https://www.lejdd.fr/politique/rima-hassan-sanctionnee-par-le-parlement-europeen-apres-avoir-perturbe-une-exposition-sur-le-7-octobre-191380",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-16"
     }
   ],
   "edges": [],
@@ -2039,6 +2091,11 @@
       "date": "2026-12-16",
       "statements": 5,
       "people": 0
+    },
+    {
+      "date": "2026-12-16",
+      "statements": 4,
+      "people": 1
     }
   ]
 }

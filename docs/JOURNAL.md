@@ -6,6 +6,19 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-16 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Louis Aliot, 16 décembre 2026 : « Vous voulez qu'on s'exclue et qu'on exclue les Français qui sont derrière nous ? Eh bien c'est non » — https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron
+- Gérard Larcher, 16 décembre 2026 : « d'une affaire de respect » — https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron
+- Marine Le Pen, 16 décembre 2026 : « Pour le coup, je n'ai pas d'état d'esprit particulier. Les avocats vont faire leur travail et la Cour de cassation passera » — https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D
+- Rima Hassan, 15 décembre 2026 : « décrocher le drapeau israélien de l'enceinte du Parlement européen n'était pas un acte de “dégradation” mais de protestation contre la normalisation des crimes commis par Israël à l'encontre du peuple palestinien » — https://www.lejdd.fr/politique/rima-hassan-sanctionnee-par-le-parlement-europeen-apres-avoir-perturbe-une-exposition-sur-le-7-octobre-191380
+
+Écarté, en file d'attente (26) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v103`.
+
+## 2026-12-16 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases. Pas de photo : monogramme.
 
 - Marine Le Pen, 14 décembre 2026 : « qu'une des femmes arrêtées avait deux armes blanches sur elle » — https://www.cnews.fr/france/2026-12-14/marine-le-pen-la-reunion-une-femme-porteuse-darmes-blanches-interpellee-pour
