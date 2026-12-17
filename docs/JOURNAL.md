@@ -6,6 +6,20 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-17 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases et 2 fiches. Pas de photo : monogramme.
+
+- David Lisnard, 17 décembre 2026 : « Je ne gouvernerai pas avec le RN, pas plus que je ne suis allé au macronisme » — https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217
+- Robert Ménard, 17 décembre 2026 : « L'élection présidentielle est prise en otage » — https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217
+- Aurore Bergé, 16 décembre 2026 : « De son vivant, elle avait dit son aversion pour le Rassemblement national » — https://www.publicsenat.fr/actualites/politique/hommage-du-senat-a-ginette-kolinka-son-temoignage-nous-oblige-a-nous-souvenir-a-demeurer-vigilant-et-a-ne-jamais-en-aucune-circonstance-detourner-le-regard-declare-ger
+- Député UDR, 16 décembre 2026 : « mettre fin à l'omerta et dire aux Français où va leur argent » — https://www.lejdd.fr/politique/cout-de-limmigration-les-dessous-de-lenquete-deric-ciotti-empechee-a-lassemblee-nationale-191536
+- Stéphane Bonichot, 17 décembre 2026 : « Ce n'est absolument pas un coup d'arrêt à la candidature de Mme Le Pen. La seule chose qu'on peut regretter, c'est le calendrier judiciaire, qui va heurter de plein fouet le calendrier électoral. Elle sera candidate, il n'y a aucun obstacle à cet égard » — https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html#xtor=RSS-3-%5Bpolitique%5D
+
+Écarté, en file d'attente (35) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v105`.
+
+## 2026-12-17 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
 
 - Édouard Philippe, 17 décembre 2026 : « Notre pays est menacé par une crise financière dont beaucoup nient le risque » — https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216

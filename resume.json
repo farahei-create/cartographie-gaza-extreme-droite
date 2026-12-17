@@ -12,10 +12,55 @@
           "medium": "Le Figaro, page du 17 décembre 2026",
           "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216",
           "slot": "matin"
+        },
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Je ne gouvernerai pas avec le RN, pas plus que je ne suis allé au macronisme",
+          "date": "2026-12-17",
+          "medium": "Le Figaro, page du 17 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217",
+          "slot": "soir"
+        },
+        {
+          "person_id": "robert-menard",
+          "name": "Robert Ménard",
+          "quote": "L'élection présidentielle est prise en otage",
+          "date": "2026-12-17",
+          "medium": "Le Figaro, page du 17 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217",
+          "slot": "soir"
+        },
+        {
+          "person_id": "aurore-berge",
+          "name": "Aurore Bergé",
+          "quote": "De son vivant, elle avait dit son aversion pour le Rassemblement national",
+          "date": "2026-12-16",
+          "medium": "Public Sénat, page du 16 décembre 2026",
+          "url": "https://www.publicsenat.fr/actualites/politique/hommage-du-senat-a-ginette-kolinka-son-temoignage-nous-oblige-a-nous-souvenir-a-demeurer-vigilant-et-a-ne-jamais-en-aucune-circonstance-detourner-le-regard-declare-ger",
+          "slot": "soir"
+        },
+        {
+          "person_id": "depute-udr",
+          "name": "Député UDR",
+          "quote": "mettre fin à l'omerta et dire aux Français où va leur argent",
+          "date": "2026-12-16",
+          "medium": "Le JDD, page du 16 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/cout-de-limmigration-les-dessous-de-lenquete-deric-ciotti-empechee-a-lassemblee-nationale-191536",
+          "slot": "soir"
+        },
+        {
+          "person_id": "stephane-bonichot",
+          "name": "Stéphane Bonichot",
+          "quote": "Ce n'est absolument pas un coup d'arrêt à la candidature de Mme Le Pen. La seule chose qu'on peut regretter, c'est le calendrier judiciaire, qui va heurter de plein fouet le calendrier électoral. Elle sera candidate, il n'y a aucun obstacle à cet égard",
+          "date": "2026-12-17",
+          "medium": "franceinfo, page du 17 décembre 2026",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
         }
       ],
-      "count": 1,
-      "updated": "2026-12-17T07:08:06+01:00"
+      "count": 6,
+      "updated": "2026-12-17T17:15:33+01:00"
     },
     {
       "date": "2026-12-16",

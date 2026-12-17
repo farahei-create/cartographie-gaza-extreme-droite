@@ -2708,5 +2708,25 @@
   "archive_url": "https://web.archive.org/web/20261216124254/https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216",
   "archived": "2026-12-16",
   "status": "existing"
+ },
+ "https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html#xtor=RSS-3-%5Bpolitique%5D": {
+  "archive_url": "https://web.archive.org/web/20261217160953/https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html#xtor=RSS-3-%5Bpolitique%5D",
+  "archived": "2026-12-17",
+  "status": "saved"
+ },
+ "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.lejdd.fr/politique/cout-de-limmigration-les-dessous-de-lenquete-deric-ciotti-empechee-a-lassemblee-nationale-191536": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error _ssl.c:1063: The handshake operation timed out>"
+ },
+ "https://www.publicsenat.fr/actualites/politique/hommage-du-senat-a-ginette-kolinka-son-temoignage-nous-oblige-a-nous-souvenir-a-demeurer-vigilant-et-a-ne-jamais-en-aucune-circonstance-detourner-le-regard-declare-ger": {
+  "archive_url": "https://web.archive.org/web/20261217161504/https://www.publicsenat.fr/actualites/politique/hommage-du-senat-a-ginette-kolinka-son-temoignage-nous-oblige-a-nous-souvenir-a-demeurer-vigilant-et-a-ne-jamais-en-aucune-circonstance-detourner-le-regard-declare-ger",
+  "archived": "2026-12-17",
+  "status": "saved"
  }
 }
