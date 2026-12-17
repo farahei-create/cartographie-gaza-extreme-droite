@@ -4,6 +4,16 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-17 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
+
+- Édouard Philippe, 17 décembre 2026 : « Notre pays est menacé par une crise financière dont beaucoup nient le risque » — https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216
+
+Écarté, en file d'attente (31) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v104`.
+
 ## 2026-12-16 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 1 fiche. Pas de photo : monogramme.
