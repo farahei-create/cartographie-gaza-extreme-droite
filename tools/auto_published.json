@@ -1987,6 +1987,36 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-17"
+    },
+    {
+      "person_id": "sarah-knafo",
+      "quote": "Si vous me demandez si je suis pour l'union des droites, la réponse est oui",
+      "date": "2026-12-17",
+      "medium": "Europe 1, page du 17 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sarah Knafo s'est prononcée en faveur d'une alliance de toutes les forces de droite, y compris avec le Rassemblement national et David Lisnard.",
+      "url": "https://www.europe1.fr/politique/sarah-knafo-se-dit-favorable-a-lunion-des-droites-y-compris-avec-le-rn-et-david-lisnard-1260626?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-18"
+    },
+    {
+      "person_id": "sarah-knafo",
+      "quote": "Nous sommes peut-être les seuls à dire : nous voulons gouverner avec les deux",
+      "date": "2026-12-17",
+      "medium": "Europe 1, page du 17 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/politique/sarah-knafo-se-dit-favorable-a-lunion-des-droites-y-compris-avec-le-rn-et-david-lisnard-1260626?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-18"
+    },
+    {
+      "person_id": "emmanuel-macron",
+      "quote": "Des mots avaient été prononcés aussi, voulant réduire les chambres à gaz des camps d'extermination nazis à un point de détail de l'histoire.",
+      "date": "2026-12-17",
+      "medium": "Public Sénat, page du 17 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-18"
     }
   ],
   "edges": [],
@@ -2190,6 +2220,11 @@
       "date": "2026-12-17",
       "statements": 5,
       "people": 2
+    },
+    {
+      "date": "2026-12-18",
+      "statements": 3,
+      "people": 0
     }
   ]
 }

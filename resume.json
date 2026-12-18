@@ -2,6 +2,40 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "Si vous me demandez si je suis pour l'union des droites, la réponse est oui",
+          "date": "2026-12-17",
+          "medium": "Europe 1, page du 17 décembre 2026",
+          "url": "https://www.europe1.fr/politique/sarah-knafo-se-dit-favorable-a-lunion-des-droites-y-compris-avec-le-rn-et-david-lisnard-1260626?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "matin"
+        },
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "Nous sommes peut-être les seuls à dire : nous voulons gouverner avec les deux",
+          "date": "2026-12-17",
+          "medium": "Europe 1, page du 17 décembre 2026",
+          "url": "https://www.europe1.fr/politique/sarah-knafo-se-dit-favorable-a-lunion-des-droites-y-compris-avec-le-rn-et-david-lisnard-1260626?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "matin"
+        },
+        {
+          "person_id": "emmanuel-macron",
+          "name": "Emmanuel Macron",
+          "quote": "Des mots avaient été prononcés aussi, voulant réduire les chambres à gaz des camps d'extermination nazis à un point de détail de l'histoire.",
+          "date": "2026-12-17",
+          "medium": "Public Sénat, page du 17 décembre 2026",
+          "url": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un",
+          "slot": "matin"
+        }
+      ],
+      "count": 3,
+      "updated": "2026-12-18T07:11:13+01:00"
+    },
+    {
       "date": "2026-12-17",
       "items": [
         {
@@ -892,58 +926,6 @@
       ],
       "count": 7,
       "updated": "2026-12-05T15:35:07+01:00"
-    },
-    {
-      "date": "2026-12-04",
-      "items": [
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "Oui, je dénoncerai la reconnaissance, tout en expliquant que je serai la première fervente à défendre l'existence de deux États, et donc la reconnaissance de la Palestine, lorsque cet État ne sera plus un État terroriste à la main du Hamas",
-          "date": "2026-12-03",
-          "medium": "Le JDD, page du 3 décembre 2026",
-          "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371",
-          "slot": "matin"
-        },
-        {
-          "person_id": "sarah-knafo",
-          "name": "Sarah Knafo",
-          "quote": "L'argent public n'existe pas : l'argent public, c'est votre argent ! La seule richesse dont dispose l'État, c'est celle que vous avez créée !",
-          "date": "2026-12-04",
-          "medium": "Sud Radio, page du 4 décembre 2026",
-          "url": "https://www.sudradio.fr/sud-radio/sarah-knafo-mais-ou-va-notre-argent-alors-que-les-francais-payent-plus-chaque-annee",
-          "slot": "soir"
-        },
-        {
-          "person_id": "sarah-knafo",
-          "name": "Sarah Knafo",
-          "quote": "On marche sur la tête ! En France, il vaut mieux défendre le Hamas que refuser de marier un clandestin !",
-          "date": "2026-12-04",
-          "medium": "Sud Radio, page du 4 décembre 2026",
-          "url": "https://www.sudradio.fr/sud-radio/sarah-knafo-mais-ou-va-notre-argent-alors-que-les-francais-payent-plus-chaque-annee",
-          "slot": "soir"
-        },
-        {
-          "person_id": "laure-lavalette",
-          "name": "Laure Lavalette",
-          "quote": "Quelle honte",
-          "date": "2026-12-04",
-          "medium": "Le JDD, page du 4 décembre 2026",
-          "url": "https://www.lejdd.fr/politique/bardella-pris-a-partie-en-guadeloupe-jean-noel-barrot-condamne-les-violences-mais-met-en-cause-le-rn-190422",
-          "slot": "soir"
-        },
-        {
-          "person_id": "bichara-khader",
-          "name": "Bichara Khader",
-          "quote": "Je crains que si l'Occident ne fait rien pour arrêter la colonisation israélienne, dans vingt ans, nous aurons peut-être des lieux saints, mais sans les chrétiens",
-          "date": "2026-12-04",
-          "medium": "RCF, page du 4 décembre 2026",
-          "url": "https://www.rcf.fr/articles/actualite/attaques-contre-plusieurs-eglises-en-cisjordanie-dans-vingt-ans-nous-aurons",
-          "slot": "soir"
-        }
-      ],
-      "count": 5,
-      "updated": "2026-12-04T19:21:08+01:00"
     }
   ]
 }

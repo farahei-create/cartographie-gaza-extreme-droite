@@ -4,6 +4,18 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-18 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
+
+- Sarah Knafo, 17 décembre 2026 : « Si vous me demandez si je suis pour l'union des droites, la réponse est oui » — https://www.europe1.fr/politique/sarah-knafo-se-dit-favorable-a-lunion-des-droites-y-compris-avec-le-rn-et-david-lisnard-1260626?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Sarah Knafo, 17 décembre 2026 : « Nous sommes peut-être les seuls à dire : nous voulons gouverner avec les deux » — https://www.europe1.fr/politique/sarah-knafo-se-dit-favorable-a-lunion-des-droites-y-compris-avec-le-rn-et-david-lisnard-1260626?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Emmanuel Macron, 17 décembre 2026 : « Des mots avaient été prononcés aussi, voulant réduire les chambres à gaz des camps d'extermination nazis à un point de détail de l'histoire. » — https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un
+
+Écarté, en file d'attente (25) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v106`.
+
 ## 2026-12-17 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases et 2 fiches. Pas de photo : monogramme.
