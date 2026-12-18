@@ -6,6 +6,22 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-18 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 7 phrases. Pas de photo : monogramme.
+
+- Aurore Bergé, 17 décembre 2026 : « De son vivant, elle avait très clairement dit les choses, sur l'aversion qui était la sienne, des extrêmes et du Rassemblement national » — https://www.publicsenat.fr/actualites/politique/presence-du-rn-a-lhommage-national-a-ginette-kolinka-de-son-vivant-elle-avait-dit-son-aversion-pour-le-rassemblement-national-rappelle-aurore-berge
+- Jean-Luc Mélenchon, 18 décembre 2026 : « Ça risque de peser d'une manière qui n'est pas juste sur le vote. Tout le monde sait ce qui me sépare de Mme Le Pen, mais pas au point d'accepter que, par exemple, l'élection soit en quelque sorte prise en charge par la justice » — https://www.europe1.fr/politique/affaire-des-assistants-parlementaires-du-fn-jean-luc-melenchon-monte-au-creneau-et-prend-la-defense-de-marine-le-pen-1260761?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- David Lisnard, 17 décembre 2026 : « Vous voulez faire croire quoi ? Qu'on est néonazis ou pétainistes ? Vous ressortez un propos de 2021 qui était totalement clair d'Étienne Blanc. » — https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D
+- David Lisnard, 17 décembre 2026 : « Le pétainisme a été la honte de la nation française. Le régime de Vichy a été antisémite, même au-delà de ce que demandaient les Nazis. » — https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D
+- Gérard Larcher, 16 décembre 2026 : « Je suis moins libéral que lui, c'est évident, je suis plus attaché à un Etat qui soit protecteur » — https://www.publicsenat.fr/actualites/politique/budget-gerard-larcher-denonce-la-rupture-de-confiance-avec-le-gouvernement
+- Jordan Bardella, 18 décembre 2026 : « Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation » — https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-[lestitres]
+- Marion Maréchal, 18 décembre 2026 : « Des milliers de petits Français sages et travailleurs mériteraient un stage à l'Elysée » — https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-[lestitres]
+
+Écarté, en file d'attente (37) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v107`.
+
+## 2026-12-18 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
 
 - Sarah Knafo, 17 décembre 2026 : « Si vous me demandez si je suis pour l'union des droites, la réponse est oui » — https://www.europe1.fr/politique/sarah-knafo-se-dit-favorable-a-lunion-des-droites-y-compris-avec-le-rn-et-david-lisnard-1260626?at_medium=RSS%20feeds&at_campaign=Flux%20Generique

@@ -6,7 +6,7 @@
       "persons": 116,
       "orgs": 56,
       "edges": 214,
-      "statements": 627,
+      "statements": 634,
       "photos": 45,
       "logos": 21,
       "videos": 57,
@@ -161,6 +161,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261217161504/https://www.publicsenat.fr/actualites/politique/hommage-du-senat-a-ginette-kolinka-son-temoignage-nous-oblige-a-nous-souvenir-a-demeurer-vigilant-et-a-ne-jamais-en-aucune-circonstance-detourner-le-regard-declare-ger",
           "archived": "2026-12-17"
+        },
+        {
+          "quote": "De son vivant, elle avait très clairement dit les choses, sur l'aversion qui était la sienne, des extrêmes et du Rassemblement national",
+          "date": "2026-12-17",
+          "medium": "Public Sénat, page du 17 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : C'est en ces termes que la ministre chargée de la Lutte contre les discriminations, Aurore Bergé, a interprété l'obstination de Marine Le Pen et du RN à participer à l'hommage national à Ginette Kolinka malgré le refus de la famille et les positions de la défunte.",
+          "url": "https://www.publicsenat.fr/actualites/politique/presence-du-rn-a-lhommage-national-a-ginette-kolinka-de-son-vivant-elle-avait-dit-son-aversion-pour-le-rassemblement-national-rappelle-aurore-berge",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -1493,6 +1501,14 @@
           "archived": "2026-12-12"
         },
         {
+          "quote": "Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation",
+          "date": "2026-12-18",
+          "medium": "franceinfo, page du 18 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Cette demande de stage a fait réagir la droite et l'extrême droite.",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-[lestitres]",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
           "quote": "Je félicite nos alliés de @vox_es et leur dirigeant @Santi_ABASCAL pour leur brillant résultat.",
           "date": "2026-11-29",
           "medium": "Contexte : élections générales espagnoles du 29 novembre 2026, remportées par le Parti populaire (droite), dont la majorité dépend de Vox, parti allié du RN au sein du groupe des Patriotes pour l'Europe. Message sur X (@J_Bardella), 29 novembre 2026, 22:34, heure de Paris. Il écrit aussi que Pedro Sánchez avait fait de son pays « l'une des portes d'entrée de l'immigration vers le continent européen » ; c'est son jugement.",
@@ -1731,6 +1747,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261207060714/https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
           "archived": "2026-12-07"
+        },
+        {
+          "quote": "Des milliers de petits Français sages et travailleurs mériteraient un stage à l'Elysée",
+          "date": "2026-12-18",
+          "medium": "franceinfo, page du 18 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Cette demande de stage a fait réagir la droite et l'extrême droite.",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-[lestitres]",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         },
         {
           "quote": "Nos amis de Vox seront indispensables à la formation d’un gouvernement et veilleront à ce que les promesses de rupture soient tenues.",
@@ -5823,6 +5847,16 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261207103154/https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
           "archived": "2026-12-07"
+        },
+        {
+          "quote": "Ça risque de peser d'une manière qui n'est pas juste sur le vote. Tout le monde sait ce qui me sépare de Mme Le Pen, mais pas au point d'accepter que, par exemple, l'élection soit en quelque sorte prise en charge par la justice",
+          "date": "2026-12-18",
+          "medium": "Europe 1, page du 18 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : En déplacement aux Antilles, Jean-Luc Mélenchon monte au créneau pour défendre le cas de sa principale rivale, Marine Le Pen.",
+          "url": "https://www.europe1.fr/politique/affaire-des-assistants-parlementaires-du-fn-jean-luc-melenchon-monte-au-creneau-et-prend-la-defense-de-marine-le-pen-1260761?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261218160511/https://www.europe1.fr/politique/affaire-des-assistants-parlementaires-du-fn-jean-luc-melenchon-monte-au-creneau-et-prend-la-defense-de-marine-le-pen-1260761?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-18"
         },
         {
           "quote": "En Espagne, la droite ramène l'extrême droite au pouvoir. Tristesse totale.",
@@ -10357,6 +10391,22 @@
           "section": "france"
         },
         {
+          "quote": "Vous voulez faire croire quoi ? Qu'on est néonazis ou pétainistes ? Vous ressortez un propos de 2021 qui était totalement clair d'Étienne Blanc.",
+          "date": "2026-12-17",
+          "medium": "franceinfo, page du 17 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sur RTL, mardi 15 décembre, David Lisnard a apporté son soutien à son porte-parole Précision ou réponse dans la même page : Vous voulez faire croire quoi ? Qu'on est néonazis ou pétainistes ?",
+          "url": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Le pétainisme a été la honte de la nation française. Le régime de Vichy a été antisémite, même au-delà de ce que demandaient les Nazis.",
+          "date": "2026-12-17",
+          "medium": "franceinfo, page du 17 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
           "quote": "Est-ce qu’on se rend compte du degré de tyrannie qu’essaient d’imposer en France ces néo-fascistes qui osent s’appeler « antifascistes » ?",
           "date": "2026-11-28",
           "medium": "Contexte : le 28 novembre 2026 à Biarritz, une manifestation contre un banquet du Canon français, entreprise dont Pierre-Édouard Stérin est actionnaire, a donné lieu à des heurts ; la procureure de Bayonne compte sept policiers et cinq convives blessés et a ouvert une enquête pour violences aggravées (franceinfo, 29 novembre 2026). Message sur X (@davidlisnard), 28 novembre 2026, 16:39, heure de Paris.",
@@ -10401,6 +10451,14 @@
           "medium": "Sud Radio, page du 16 décembre 2026. La phrase est reproduite telle que cette page la publie.",
           "url": "https://www.sudradio.fr/societe/hommage-a-ginette-kolinka-en-france-le-parti-dextreme-droite-rn-appele-a-la-decence-par-macron",
           "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
+        },
+        {
+          "quote": "Je suis moins libéral que lui, c'est évident, je suis plus attaché à un Etat qui soit protecteur",
+          "date": "2026-12-16",
+          "medium": "Public Sénat, page du 16 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-gerard-larcher-denonce-la-rupture-de-confiance-avec-le-gouvernement",
+          "theme": "Proximité extrême droite",
           "section": "france"
         }
       ],

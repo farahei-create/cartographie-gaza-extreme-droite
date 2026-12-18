@@ -30,10 +30,73 @@
           "medium": "Public Sénat, page du 17 décembre 2026",
           "url": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un",
           "slot": "matin"
+        },
+        {
+          "person_id": "aurore-berge",
+          "name": "Aurore Bergé",
+          "quote": "De son vivant, elle avait très clairement dit les choses, sur l'aversion qui était la sienne, des extrêmes et du Rassemblement national",
+          "date": "2026-12-17",
+          "medium": "Public Sénat, page du 17 décembre 2026",
+          "url": "https://www.publicsenat.fr/actualites/politique/presence-du-rn-a-lhommage-national-a-ginette-kolinka-de-son-vivant-elle-avait-dit-son-aversion-pour-le-rassemblement-national-rappelle-aurore-berge",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jean-luc-melenchon",
+          "name": "Jean-Luc Mélenchon",
+          "quote": "Ça risque de peser d'une manière qui n'est pas juste sur le vote. Tout le monde sait ce qui me sépare de Mme Le Pen, mais pas au point d'accepter que, par exemple, l'élection soit en quelque sorte prise en charge par la justice",
+          "date": "2026-12-18",
+          "medium": "Europe 1, page du 18 décembre 2026",
+          "url": "https://www.europe1.fr/politique/affaire-des-assistants-parlementaires-du-fn-jean-luc-melenchon-monte-au-creneau-et-prend-la-defense-de-marine-le-pen-1260761?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Vous voulez faire croire quoi ? Qu'on est néonazis ou pétainistes ? Vous ressortez un propos de 2021 qui était totalement clair d'Étienne Blanc.",
+          "date": "2026-12-17",
+          "medium": "franceinfo, page du 17 décembre 2026",
+          "url": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Le pétainisme a été la honte de la nation française. Le régime de Vichy a été antisémite, même au-delà de ce que demandaient les Nazis.",
+          "date": "2026-12-17",
+          "medium": "franceinfo, page du 17 décembre 2026",
+          "url": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "gerard-larcher",
+          "name": "Gérard Larcher",
+          "quote": "Je suis moins libéral que lui, c'est évident, je suis plus attaché à un Etat qui soit protecteur",
+          "date": "2026-12-16",
+          "medium": "Public Sénat, page du 16 décembre 2026",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-gerard-larcher-denonce-la-rupture-de-confiance-avec-le-gouvernement",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jordan-bardella",
+          "name": "Jordan Bardella",
+          "quote": "Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation",
+          "date": "2026-12-18",
+          "medium": "franceinfo, page du 18 décembre 2026",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-[lestitres]",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marion-marechal",
+          "name": "Marion Maréchal",
+          "quote": "Des milliers de petits Français sages et travailleurs mériteraient un stage à l'Elysée",
+          "date": "2026-12-18",
+          "medium": "franceinfo, page du 18 décembre 2026",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-[lestitres]",
+          "slot": "soir"
         }
       ],
-      "count": 3,
-      "updated": "2026-12-18T07:11:13+01:00"
+      "count": 10,
+      "updated": "2026-12-18T17:12:40+01:00"
     },
     {
       "date": "2026-12-17",
