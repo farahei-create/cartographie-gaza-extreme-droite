@@ -6,6 +6,17 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-19 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
+
+- Marine Le Pen, 18 décembre 2026 : « Mes avocats vont solliciter de la Cour de cassation d'avoir [...] un avis précis sur quelles peuvent être les conséquences de la cassation de l'arrêt » — https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Marine Le Pen, 18 décembre 2026 : « Je pense que ce pourvoi a de grandes chances d'entraîner la cassation de l'arrêt de la cour d'appel » — https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v109`.
+
+## 2026-12-19 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase et 1 fiche. Pas de photo : monogramme.
 
 - Gadi Eisenkot, 18 décembre 2026 : « L'objectif de guerre que nous avons défini dès la première semaine du conflit, à savoir démanteler les capacités militaires et le pouvoir de gouvernement du Jihad islamique et du Hamas, n'a pas encore été atteint » — https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html

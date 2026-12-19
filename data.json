@@ -6,7 +6,7 @@
       "persons": 117,
       "orgs": 56,
       "edges": 214,
-      "statements": 635,
+      "statements": 637,
       "photos": 45,
       "logos": 21,
       "videos": 58,
@@ -950,6 +950,26 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261216161042/https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D",
           "archived": "2026-12-16"
+        },
+        {
+          "quote": "Mes avocats vont solliciter de la Cour de cassation d'avoir [...] un avis précis sur quelles peuvent être les conséquences de la cassation de l'arrêt",
+          "date": "2026-12-18",
+          "medium": "Europe 1, page du 18 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261219151506/https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-19"
+        },
+        {
+          "quote": "Je pense que ce pourvoi a de grandes chances d'entraîner la cassation de l'arrêt de la cour d'appel",
+          "date": "2026-12-18",
+          "medium": "Europe 1, page du 18 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261219151506/https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-19"
         },
         {
           "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",

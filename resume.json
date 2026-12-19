@@ -12,10 +12,28 @@
           "medium": "franceinfo, page du 18 décembre 2026",
           "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html",
           "slot": "matin"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Mes avocats vont solliciter de la Cour de cassation d'avoir [...] un avis précis sur quelles peuvent être les conséquences de la cassation de l'arrêt",
+          "date": "2026-12-18",
+          "medium": "Europe 1, page du 18 décembre 2026",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Je pense que ce pourvoi a de grandes chances d'entraîner la cassation de l'arrêt de la cour d'appel",
+          "date": "2026-12-18",
+          "medium": "Europe 1, page du 18 décembre 2026",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
         }
       ],
-      "count": 1,
-      "updated": "2026-12-19T07:08:11+01:00"
+      "count": 3,
+      "updated": "2026-12-19T16:15:31+01:00"
     },
     {
       "date": "2026-12-18",

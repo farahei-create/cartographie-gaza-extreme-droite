@@ -2115,6 +2115,26 @@
         "source": "franceinfo"
       },
       "added": "2026-12-19"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Mes avocats vont solliciter de la Cour de cassation d'avoir [...] un avis précis sur quelles peuvent être les conséquences de la cassation de l'arrêt",
+      "date": "2026-12-18",
+      "medium": "Europe 1, page du 18 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-19"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Je pense que ce pourvoi a de grandes chances d'entraîner la cassation de l'arrêt de la cour d'appel",
+      "date": "2026-12-18",
+      "medium": "Europe 1, page du 18 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-19"
     }
   ],
   "edges": [],
@@ -2333,6 +2353,11 @@
       "date": "2026-12-19",
       "statements": 1,
       "people": 1
+    },
+    {
+      "date": "2026-12-19",
+      "statements": 2,
+      "people": 0
     }
   ]
 }
