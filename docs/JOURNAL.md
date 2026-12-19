@@ -4,6 +4,16 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-19 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase et 1 fiche. Pas de photo : monogramme.
+
+- Gadi Eisenkot, 18 décembre 2026 : « L'objectif de guerre que nous avons défini dès la première semaine du conflit, à savoir démanteler les capacités militaires et le pouvoir de gouvernement du Jihad islamique et du Hamas, n'a pas encore été atteint » — https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html
+
+Écarté, en file d'attente (33) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v108`.
+
 ## 2026-12-18 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 7 phrases. Pas de photo : monogramme.

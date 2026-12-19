@@ -275,6 +275,18 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "gadi-eisenkot",
+      "name": "Gadi Eisenkot",
+      "type": "person",
+      "role": "Premier ministre israélien",
+      "description": "Gadi Eisenkot. La page présente cette personne comme : Premier ministre israélien.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -2087,6 +2099,22 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-18"
+    },
+    {
+      "person_id": "gadi-eisenkot",
+      "quote": "L'objectif de guerre que nous avons défini dès la première semaine du conflit, à savoir démanteler les capacités militaires et le pouvoir de gouvernement du Jihad islamique et du Hamas, n'a pas encore été atteint",
+      "date": "2026-12-18",
+      "medium": "franceinfo, page du 18 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Durant ce déplacement, Gadi Eisenkot a salué les \"résultats impressionnants\" obtenus par les troupes israéliennes, tout en jugeant que leur mission n'était pas terminée.",
+      "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "video": {
+        "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html",
+        "platform": "franceinfo.fr",
+        "title": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dan",
+        "source": "franceinfo"
+      },
+      "added": "2026-12-19"
     }
   ],
   "edges": [],
@@ -2300,6 +2328,11 @@
       "date": "2026-12-18",
       "statements": 7,
       "people": 0
+    },
+    {
+      "date": "2026-12-19",
+      "statements": 1,
+      "people": 1
     }
   ]
 }
