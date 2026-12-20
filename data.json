@@ -6,10 +6,10 @@
       "persons": 117,
       "orgs": 56,
       "edges": 214,
-      "statements": 640,
+      "statements": 645,
       "photos": 45,
       "logos": 21,
-      "videos": 59,
+      "videos": 61,
       "france_nodes": 147
     },
     "category_order": [
@@ -6147,6 +6147,24 @@
           "section": "france"
         },
         {
+          "quote": "Si Marine Le Pen est présidente, j'aimerais qu'elle nous dise ce qu'elle va interdire",
+          "date": "2026-12-20",
+          "medium": "BFMTV, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Chanson d'Aldebert dans une école",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html",
+            "platform": "bfmtv.com",
+            "title": "Budget : le Rassemblement national \"protège le gouvernement\" en ne votant pas la censure, estime Fabien Roussel, candidat à l'élection prési",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261220153114/https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html",
+            "archived": "2026-12-20"
+          },
+          "archive_url": "https://web.archive.org/web/20261220153114/https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html",
+          "archived": "2026-12-20"
+        },
+        {
           "quote": "Des propos racistes et des saluts nazis ont été constatés au « Canon Français » ; ils sont organisés par le milliardaire d’extrême droite Stérin.",
           "date": "2026-11-29",
           "medium": "Selon franceinfo et l'AFP (France 24, 28 novembre 2026), une enquête a été ouverte en mai par le parquet de Caen après des signalements de saluts nazis et de propos xénophobes lors d'un banquet du 18 avril ; un cofondateur parle d'un « bras gauche levé » pendant la Marseillaise et dit « ne pas tolérer les nazis » ; les fondateurs réfutent toute étiquette politique. Franceinfo écrit que Pierre-Édouard Stérin compte parmi les actionnaires de l'entreprise organisatrice. Message sur X (@Fabien_Roussel), 29 novembre 2026, 18:29, heure de Paris.",
@@ -6857,6 +6875,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261220060925/https://www.lejdd.fr/politique/presidentielle-2027-sarah-knafo-fidele-a-zemmour-et-courtisee-par-toute-la-droite-191737",
           "archived": "2026-12-20"
+        },
+        {
+          "quote": "Je serai toujours loyale à Éric, toujours",
+          "date": "2026-12-20",
+          "medium": "CNews, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La députée européenne nie pourtant toute alliance.",
+          "url": "https://www.cnews.fr/france/2026-12-20/je-serai-toujours-loyale-eric-zemmour-sarah-knafo-dement-un-rapprochement-avec",
+          "theme": "Proximité extrême droite",
+          "section": "france"
         },
         {
           "quote": "Un journaliste qui met un signe égal entre les deux a choisi son camp, celui de l'extrême gauche, et doit être rappelé à l'ordre.",
@@ -8609,6 +8635,22 @@
           "section": "gaza",
           "archive_url": "https://web.archive.org/web/20261208170153/https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html",
           "archived": "2026-12-08"
+        },
+        {
+          "quote": "C'est en soutenant les institutions de l'Etat libanais et en accompagnant le redéploiement de ses forces armées sur l'ensemble de son territoire, parallèlement à l'arrêt des bombardements et au retrait des forces israéliennes, que nous parviendrons à restaurer le monopole de l'Etat sur les armes, à faire refluer l'influence de l'Iran",
+          "date": "2026-12-20",
+          "medium": "franceinfo, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le chef de la diplomatie française a appelé Israël à retirer ses troupes du sud du Liban, dimanche 20 décembre.",
+          "url": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]",
+          "theme": "Gaza – déclarations",
+          "section": "gaza"
+        },
+        {
+          "quote": "la progression effrénée de la colonisation et les actes de terreur commis par des colons extrémistes à l'encontre de la population civile palestinienne de Cisjordanie",
+          "date": "2026-12-20",
+          "medium": "franceinfo, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]",
+          "theme": "Gaza – déclarations",
+          "section": "gaza"
         },
         {
           "quote": "Avec 7 pays, la France exhorte l'Autorité palestinienne à organiser au plus vite les élections législatives qui devaient se tenir aujourd'hui et qui ont été repoussées sans raison valable.",
@@ -10462,6 +10504,24 @@
             "archived": "2026-12-20"
           },
           "archive_url": "https://web.archive.org/web/20261220060849/https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les",
+          "archived": "2026-12-20"
+        },
+        {
+          "quote": "Vous mentez tout en faisant la morale, [...] vous habillez votre paresse en simulacre de sagesse",
+          "date": "2026-12-19",
+          "medium": "Le JDD, page du 19 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le maire de Cannes s'en prend au bilan politique de l'ancien Premier ministre et l'invite à se retirer.",
+          "url": "https://www.lejdd.fr/politique/pensez-a-ne-plus-squatter-la-republique-la-cinglante-reponse-de-david-lisnard-a-francois-bayrou-191716",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.lejdd.fr/politique/pensez-a-ne-plus-squatter-la-republique-la-cinglante-reponse-de-david-lisnard-a-francois-bayrou-191716",
+            "platform": "lejdd.fr",
+            "title": "«Pensez à ne plus squatter la République» : la cinglante réponse de David Lisnard à François Bayrou",
+            "source": "Le JDD",
+            "archive_url": "https://web.archive.org/web/20261220153708/https://www.lejdd.fr/politique/pensez-a-ne-plus-squatter-la-republique-la-cinglante-reponse-de-david-lisnard-a-francois-bayrou-191716",
+            "archived": "2026-12-20"
+          },
+          "archive_url": "https://web.archive.org/web/20261220153708/https://www.lejdd.fr/politique/pensez-a-ne-plus-squatter-la-republique-la-cinglante-reponse-de-david-lisnard-a-francois-bayrou-191716",
           "archived": "2026-12-20"
         },
         {

@@ -6,6 +6,20 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-20 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases. Pas de photo : monogramme.
+
+- Jean-Noël Barrot, 20 décembre 2026 : « C'est en soutenant les institutions de l'Etat libanais et en accompagnant le redéploiement de ses forces armées sur l'ensemble de son territoire, parallèlement à l'arrêt des bombardements et au retrait des forces israéliennes, que nous parviendrons à restaurer le monopole de l'Etat sur les armes, à faire refluer l'influence de l'Iran » — https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]
+- Jean-Noël Barrot, 20 décembre 2026 : « la progression effrénée de la colonisation et les actes de terreur commis par des colons extrémistes à l'encontre de la population civile palestinienne de Cisjordanie » — https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]
+- Sarah Knafo, 20 décembre 2026 : « Je serai toujours loyale à Éric, toujours » — https://www.cnews.fr/france/2026-12-20/je-serai-toujours-loyale-eric-zemmour-sarah-knafo-dement-un-rapprochement-avec
+- David Lisnard, 19 décembre 2026 : « Vous mentez tout en faisant la morale, [...] vous habillez votre paresse en simulacre de sagesse » — https://www.lejdd.fr/politique/pensez-a-ne-plus-squatter-la-republique-la-cinglante-reponse-de-david-lisnard-a-francois-bayrou-191716
+- Fabien Roussel, 20 décembre 2026 : « Si Marine Le Pen est présidente, j'aimerais qu'elle nous dise ce qu'elle va interdire » — https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html
+
+Écarté, en file d'attente (35) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v111`.
+
+## 2026-12-20 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
 
 - David Lisnard, 19 décembre 2026 : « Il faut partir maintenant. Parce que vous n'avez plus de mandat, qu'on connaît votre incapacité à obtenir le moindre résultat, que vous êtes avec vos amis donneurs de leçons une des principales causes de la montée des extrêmes » — https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les

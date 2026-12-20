@@ -30,10 +30,55 @@
           "medium": "Sud Radio, page du 19 décembre 2026",
           "url": "https://www.sudradio.fr/societe/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
           "slot": "matin"
+        },
+        {
+          "person_id": "jean-noel-barrot",
+          "name": "Jean-Noël Barrot",
+          "quote": "C'est en soutenant les institutions de l'Etat libanais et en accompagnant le redéploiement de ses forces armées sur l'ensemble de son territoire, parallèlement à l'arrêt des bombardements et au retrait des forces israéliennes, que nous parviendrons à restaurer le monopole de l'Etat sur les armes, à faire refluer l'influence de l'Iran",
+          "date": "2026-12-20",
+          "medium": "franceinfo, page du 20 décembre 2026",
+          "url": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jean-noel-barrot",
+          "name": "Jean-Noël Barrot",
+          "quote": "la progression effrénée de la colonisation et les actes de terreur commis par des colons extrémistes à l'encontre de la population civile palestinienne de Cisjordanie",
+          "date": "2026-12-20",
+          "medium": "franceinfo, page du 20 décembre 2026",
+          "url": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]",
+          "slot": "soir"
+        },
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "Je serai toujours loyale à Éric, toujours",
+          "date": "2026-12-20",
+          "medium": "CNews, page du 20 décembre 2026",
+          "url": "https://www.cnews.fr/france/2026-12-20/je-serai-toujours-loyale-eric-zemmour-sarah-knafo-dement-un-rapprochement-avec",
+          "slot": "soir"
+        },
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Vous mentez tout en faisant la morale, [...] vous habillez votre paresse en simulacre de sagesse",
+          "date": "2026-12-19",
+          "medium": "Le JDD, page du 19 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/pensez-a-ne-plus-squatter-la-republique-la-cinglante-reponse-de-david-lisnard-a-francois-bayrou-191716",
+          "slot": "soir"
+        },
+        {
+          "person_id": "fabien-roussel",
+          "name": "Fabien Roussel",
+          "quote": "Si Marine Le Pen est présidente, j'aimerais qu'elle nous dise ce qu'elle va interdire",
+          "date": "2026-12-20",
+          "medium": "BFMTV, page du 20 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html",
+          "slot": "soir"
         }
       ],
-      "count": 3,
-      "updated": "2026-12-20T07:10:27+01:00"
+      "count": 8,
+      "updated": "2026-12-20T16:37:33+01:00"
     },
     {
       "date": "2026-12-19",
