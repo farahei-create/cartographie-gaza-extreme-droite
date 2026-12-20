@@ -2,6 +2,13 @@
   "_notice": "Versions enregistrées du site. Le retour se fait depuis la page admin, sur GitHub.",
   "versions": [
     {
+      "name": "version-2026-12-20-hebdo",
+      "date": "2026-12-20T21:17:58Z",
+      "note": "Version automatique du dimanche.",
+      "commit": "225d08e8feef6b13b0a6f111ca05272711117f9f",
+      "github": "https://github.com/farahei-create/cartographie-gaza-extreme-droite/tree/version-2026-12-20-hebdo"
+    },
+    {
       "name": "version-2026-12-14-hebdo",
       "date": "2026-12-14T07:32:01Z",
       "note": "Version automatique du dimanche.",
