@@ -2135,6 +2135,42 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-19"
+    },
+    {
+      "person_id": "david-lisnard",
+      "quote": "Il faut partir maintenant. Parce que vous n'avez plus de mandat, qu'on connaît votre incapacité à obtenir le moindre résultat, que vous êtes avec vos amis donneurs de leçons une des principales causes de la montée des extrêmes",
+      "date": "2026-12-19",
+      "medium": "CNews, page du 19 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Accusé par François Bayrou d'ouvrir la voie à un rapprochement avec l'extrême droite, David Lisnard a vivement répliqué ce samedi dans un message posté sur X.",
+      "url": "https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les",
+        "platform": "cnews.fr",
+        "title": "«Il faut partir maintenant» : David Lisnard répond à François Bayrou après les critiques de l'ancien Premier ministre",
+        "source": "CNews"
+      },
+      "added": "2026-12-20"
+    },
+    {
+      "person_id": "sarah-knafo",
+      "quote": "Je ne prépare aucun ralliement, assure l'eurodéputée au JDD. Mais si vous me demandez si je souhaite que nous arrivions au pouvoir pour gouverner avec toutes les bonnes volontés de la droite, la réponse est un grand oui.",
+      "date": "2026-12-19",
+      "medium": "Le JDD, page du 19 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Ces spéculations, Éric Zemmour et Sarah Knafo les observent avec amusement.",
+      "url": "https://www.lejdd.fr/politique/presidentielle-2027-sarah-knafo-fidele-a-zemmour-et-courtisee-par-toute-la-droite-191737",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-20"
+    },
+    {
+      "person_id": "edouard-philippe",
+      "quote": "Ma droite considère que, pour gouverner, elle doit s'attacher à rassembler et être d'une totale étanchéité avec l'extrême droite.",
+      "date": "2026-12-19",
+      "medium": "Sud Radio, page du 19 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.sudradio.fr/societe/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-20"
     }
   ],
   "edges": [],
@@ -2357,6 +2393,11 @@
     {
       "date": "2026-12-19",
       "statements": 2,
+      "people": 0
+    },
+    {
+      "date": "2026-12-20",
+      "statements": 3,
       "people": 0
     }
   ]

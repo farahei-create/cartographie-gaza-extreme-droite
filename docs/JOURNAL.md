@@ -4,6 +4,18 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-20 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
+
+- David Lisnard, 19 décembre 2026 : « Il faut partir maintenant. Parce que vous n'avez plus de mandat, qu'on connaît votre incapacité à obtenir le moindre résultat, que vous êtes avec vos amis donneurs de leçons une des principales causes de la montée des extrêmes » — https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les
+- Sarah Knafo, 19 décembre 2026 : « Je ne prépare aucun ralliement, assure l'eurodéputée au JDD. Mais si vous me demandez si je souhaite que nous arrivions au pouvoir pour gouverner avec toutes les bonnes volontés de la droite, la réponse est un grand oui. » — https://www.lejdd.fr/politique/presidentielle-2027-sarah-knafo-fidele-a-zemmour-et-courtisee-par-toute-la-droite-191737
+- Édouard Philippe, 19 décembre 2026 : « Ma droite considère que, pour gouverner, elle doit s'attacher à rassembler et être d'une totale étanchéité avec l'extrême droite. » — https://www.sudradio.fr/societe/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table
+
+Écarté, en file d'attente (31) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v110`.
+
 ## 2026-12-19 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.

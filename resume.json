@@ -2,6 +2,40 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Il faut partir maintenant. Parce que vous n'avez plus de mandat, qu'on connaît votre incapacité à obtenir le moindre résultat, que vous êtes avec vos amis donneurs de leçons une des principales causes de la montée des extrêmes",
+          "date": "2026-12-19",
+          "medium": "CNews, page du 19 décembre 2026",
+          "url": "https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les",
+          "slot": "matin"
+        },
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "Je ne prépare aucun ralliement, assure l'eurodéputée au JDD. Mais si vous me demandez si je souhaite que nous arrivions au pouvoir pour gouverner avec toutes les bonnes volontés de la droite, la réponse est un grand oui.",
+          "date": "2026-12-19",
+          "medium": "Le JDD, page du 19 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-sarah-knafo-fidele-a-zemmour-et-courtisee-par-toute-la-droite-191737",
+          "slot": "matin"
+        },
+        {
+          "person_id": "edouard-philippe",
+          "name": "Édouard Philippe",
+          "quote": "Ma droite considère que, pour gouverner, elle doit s'attacher à rassembler et être d'une totale étanchéité avec l'extrême droite.",
+          "date": "2026-12-19",
+          "medium": "Sud Radio, page du 19 décembre 2026",
+          "url": "https://www.sudradio.fr/societe/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
+          "slot": "matin"
+        }
+      ],
+      "count": 3,
+      "updated": "2026-12-20T07:10:27+01:00"
+    },
+    {
       "date": "2026-12-19",
       "items": [
         {
@@ -874,85 +908,6 @@
       ],
       "count": 12,
       "updated": "2026-12-07T18:33:14+01:00"
-    },
-    {
-      "date": "2026-12-06",
-      "items": [
-        {
-          "person_id": "yannick-jadot",
-          "name": "Yannick Jadot",
-          "quote": "il y a un projet politique, un projet d'extrême droite",
-          "date": "2026-12-05",
-          "medium": "franceinfo, page du 5 décembre 2026",
-          "url": "https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html#xtor=RSS-3-%5Bpolitique%5D",
-          "slot": "matin"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "Il y a un soutien, une complicité, entre les violences commises et LFI",
-          "date": "2026-12-05",
-          "medium": "Europe 1, page du 5 décembre 2026",
-          "url": "https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "slot": "matin"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "Si par la violence on empêche les autres de faire campagne, ça veut dire qu'on n'accepte pas le fonctionnement démocratique",
-          "date": "2026-12-05",
-          "medium": "Europe 1, page du 5 décembre 2026",
-          "url": "https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "slot": "matin"
-        },
-        {
-          "person_id": "florence-portelli",
-          "name": "Florence Portelli",
-          "quote": "Il y a un climat de violence qui est absolument abominable et à condamner",
-          "date": "2026-12-05",
-          "medium": "BFMTV, page du 5 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-un-climat-de-violence-qui-est-absolument-abominable-et-a-condamner-declare-florence-portelli-vice-presidente-des-lr_VN-202612050389.html",
-          "slot": "matin"
-        },
-        {
-          "person_id": "dominique-de-villepin",
-          "name": "Dominique de Villepin",
-          "quote": "Il veut démanteler l'Etat",
-          "date": "2026-12-05",
-          "medium": "franceinfo, page du 5 décembre 2026",
-          "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-[lestitres]",
-          "slot": "matin"
-        },
-        {
-          "person_id": "emmanuel-gregoire",
-          "name": "Emmanuel Grégoire",
-          "quote": "pour la première fois, l'extrême droite nous menace de gagner dans les urnes",
-          "date": "2026-12-06",
-          "medium": "BFMTV, page du 6 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-pour-la-premiere-fois-l-extreme-droite-nous-menace-de-gagner-dans-les-urnes-declare-emmanuel-gregoire-en-amont-du-meeting-de-campagne-de-raphael-glucksmann_VN-202612060250.html",
-          "slot": "soir"
-        },
-        {
-          "person_id": "eric-ciotti",
-          "name": "Éric Ciotti",
-          "quote": "Quand je vois la réussite de madame Meloni, qui recevra d'ailleurs dans quelques jours madame Le Pen, quand je vois cette efficacité d'une gestion à droite, je trouve que ces barrages, ce front républicain montrent une vision du passé",
-          "date": "2026-12-06",
-          "medium": "Le Figaro, page du 6 décembre 2026",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
-          "slot": "soir"
-        },
-        {
-          "person_id": "andrea-kotarac",
-          "name": "Andréa Kotarac",
-          "quote": "Le bracelet électronique sera le symbole d'une obsession qui vise à freiner la dynamique de victoire de Marine Le Pen",
-          "date": "2026-12-06",
-          "medium": "franceinfo, page du 6 décembre 2026",
-          "url": "https://www.franceinfo.fr/monde/russie/jean-noel-barrot-durcit-le-ton-face-a-moscou_8316849.html#xtor=RSS-3-%5Bmonde%5D",
-          "slot": "soir"
-        }
-      ],
-      "count": 8,
-      "updated": "2026-12-06T15:38:56+01:00"
     }
   ]
 }
