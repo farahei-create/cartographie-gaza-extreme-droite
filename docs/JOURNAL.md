@@ -6,6 +6,19 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-21 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.
+
+- Jean-Noël Barrot, 21 décembre 2026 : « Aujourd'hui, la porte de Gaza s'est entrouverte et elle ne doit plus jamais se refermer, ni a l'aide humanitaire, ni aux journalistes, ni aux diplomates » — https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D
+- Jordan Bardella, 21 décembre 2026 : « Le Puy du Fou est une ode à la France, à son histoire et à sa formidable épopée » — https://actu.fr/pays-de-la-loire/les-epesses_85082/une-ode-a-la-france-jordan-bardella-et-sa-compagne-maria-carolina-en-visite-au-puy-du-fou-ce-week-end_65205577.html
+- Gilles-William Goldnadel, 21 décembre 2026 : « Dans mes pires cauchemars, je n'imaginais pas que ça irait jusque-là et que le mensonge triompherait » — https://www.europe1.fr/international/7-octobre-le-mensonge-a-gagne-estime-gilles-william-goldnadel-1262303?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Gilles-William Goldnadel, 21 décembre 2026 : « le mensonge, il a gagné. C'est fini » — https://www.europe1.fr/international/7-octobre-le-mensonge-a-gagne-estime-gilles-william-goldnadel-1262303?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+
+Écarté, en file d'attente (37) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v113`.
+
+## 2026-12-21 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
 
 - Jean-Noël Barrot, 20 décembre 2026 : « La France s'opposera à toute levée de sanctions tant que l'Iran n'aura pas renoncé à se doter de l'arme nucléaire et à ses autres activités déstabilisatrices » — https://www.bfmtv.com/international/moyen-orient/israel/video-la-france-s-opposera-a-toute-levee-de-sanctions-tant-que-l-iran-n-aura-pas-renonce-a-se-doter-de-l-arme-nucleaire-et-a-ses-autres-activites-destabilisatrices-declare-jean-noel-barrot-en-deplacement-en-israel_VN-202612200259.html

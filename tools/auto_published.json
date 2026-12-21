@@ -2269,6 +2269,46 @@
       "theme": "France – montée des violences",
       "section": "france",
       "added": "2026-12-21"
+    },
+    {
+      "person_id": "jean-noel-barrot",
+      "quote": "Aujourd'hui, la porte de Gaza s'est entrouverte et elle ne doit plus jamais se refermer, ni a l'aide humanitaire, ni aux journalistes, ni aux diplomates",
+      "date": "2026-12-21",
+      "medium": "franceinfo, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-21"
+    },
+    {
+      "person_id": "jordan-bardella",
+      "quote": "Le Puy du Fou est une ode à la France, à son histoire et à sa formidable épopée",
+      "date": "2026-12-21",
+      "medium": "Actu.fr, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Jordan Bardella, président du Rassemblement National et eurodéputé, et sa compagne Maria Carolina de Bourbon étaient présents aux Epesses pour visiter le parc d'attractions vendéen.",
+      "url": "https://actu.fr/pays-de-la-loire/les-epesses_85082/une-ode-a-la-france-jordan-bardella-et-sa-compagne-maria-carolina-en-visite-au-puy-du-fou-ce-week-end_65205577.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-12-21"
+    },
+    {
+      "person_id": "gilles-william-goldnadel",
+      "quote": "Dans mes pires cauchemars, je n'imaginais pas que ça irait jusque-là et que le mensonge triompherait",
+      "date": "2026-12-21",
+      "medium": "Europe 1, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Gilles-William Goldnadel est revenu sur les conséquences des attaques du 7 octobre 2023 et sur la perception d'Israël depuis le début de la guerre à Gaza.",
+      "url": "https://www.europe1.fr/international/7-octobre-le-mensonge-a-gagne-estime-gilles-william-goldnadel-1262303?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-21"
+    },
+    {
+      "person_id": "gilles-william-goldnadel",
+      "quote": "le mensonge, il a gagné. C'est fini",
+      "date": "2026-12-21",
+      "medium": "Europe 1, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/international/7-octobre-le-mensonge-a-gagne-estime-gilles-william-goldnadel-1262303?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-21"
     }
   ],
   "edges": [],
@@ -2506,6 +2546,11 @@
     {
       "date": "2026-12-21",
       "statements": 3,
+      "people": 0
+    },
+    {
+      "date": "2026-12-21",
+      "statements": 4,
       "people": 0
     }
   ]

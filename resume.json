@@ -30,10 +30,46 @@
           "medium": "France Inter, page du 20 décembre 2026",
           "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202",
           "slot": "matin"
+        },
+        {
+          "person_id": "jean-noel-barrot",
+          "name": "Jean-Noël Barrot",
+          "quote": "Aujourd'hui, la porte de Gaza s'est entrouverte et elle ne doit plus jamais se refermer, ni a l'aide humanitaire, ni aux journalistes, ni aux diplomates",
+          "date": "2026-12-21",
+          "medium": "franceinfo, page du 21 décembre 2026",
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jordan-bardella",
+          "name": "Jordan Bardella",
+          "quote": "Le Puy du Fou est une ode à la France, à son histoire et à sa formidable épopée",
+          "date": "2026-12-21",
+          "medium": "Actu",
+          "url": "https://actu.fr/pays-de-la-loire/les-epesses_85082/une-ode-a-la-france-jordan-bardella-et-sa-compagne-maria-carolina-en-visite-au-puy-du-fou-ce-week-end_65205577.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "gilles-william-goldnadel",
+          "name": "Gilles-William Goldnadel",
+          "quote": "Dans mes pires cauchemars, je n'imaginais pas que ça irait jusque-là et que le mensonge triompherait",
+          "date": "2026-12-21",
+          "medium": "Europe 1, page du 21 décembre 2026",
+          "url": "https://www.europe1.fr/international/7-octobre-le-mensonge-a-gagne-estime-gilles-william-goldnadel-1262303?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "gilles-william-goldnadel",
+          "name": "Gilles-William Goldnadel",
+          "quote": "le mensonge, il a gagné. C'est fini",
+          "date": "2026-12-21",
+          "medium": "Europe 1, page du 21 décembre 2026",
+          "url": "https://www.europe1.fr/international/7-octobre-le-mensonge-a-gagne-estime-gilles-william-goldnadel-1262303?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
         }
       ],
-      "count": 3,
-      "updated": "2026-12-21T07:09:55+01:00"
+      "count": 7,
+      "updated": "2026-12-21T14:18:19+01:00"
     },
     {
       "date": "2026-12-20",
