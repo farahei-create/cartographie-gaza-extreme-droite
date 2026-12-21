@@ -4,6 +4,18 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-21 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
+
+- Jean-Noël Barrot, 20 décembre 2026 : « La France s'opposera à toute levée de sanctions tant que l'Iran n'aura pas renoncé à se doter de l'arme nucléaire et à ses autres activités déstabilisatrices » — https://www.bfmtv.com/international/moyen-orient/israel/video-la-france-s-opposera-a-toute-levee-de-sanctions-tant-que-l-iran-n-aura-pas-renonce-a-se-doter-de-l-arme-nucleaire-et-a-ses-autres-activites-destabilisatrices-declare-jean-noel-barrot-en-deplacement-en-israel_VN-202612200259.html
+- Manuel Bompard, 20 décembre 2026 : « Je trouve stupéfiant de ne pas avoir été directement informé » — https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202
+- Laurent Nuñez, 20 décembre 2026 : « On est dans la nouvelle forme de terrorisme qui se développe dans les démocraties occidentales » — https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202
+
+Écarté, en file d'attente (25) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v112`.
+
 ## 2026-12-20 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases. Pas de photo : monogramme.

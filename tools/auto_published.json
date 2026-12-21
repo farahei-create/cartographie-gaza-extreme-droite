@@ -2233,6 +2233,42 @@
         "source": "BFMTV"
       },
       "added": "2026-12-20"
+    },
+    {
+      "person_id": "jean-noel-barrot",
+      "quote": "La France s'opposera à toute levée de sanctions tant que l'Iran n'aura pas renoncé à se doter de l'arme nucléaire et à ses autres activités déstabilisatrices",
+      "date": "2026-12-20",
+      "medium": "BFMTV, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : En déplacement en Israël, Jean-Noël Barrot, ministre de l'Europe et des Affaires étrangères, a déclaré, ce dimanche 20 novembre 2026, que la France s'opposerait à toute levée de sanctions tant que l'Iran n'aurait pas renoncé à se doter de l'arme nucléaire et à ses autres activités déstabilisatrices.",
+      "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-la-france-s-opposera-a-toute-levee-de-sanctions-tant-que-l-iran-n-aura-pas-renonce-a-se-doter-de-l-arme-nucleaire-et-a-ses-autres-activites-destabilisatrices-declare-jean-noel-barrot-en-deplacement-en-israel_VN-202612200259.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "video": {
+        "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-la-france-s-opposera-a-toute-levee-de-sanctions-tant-que-l-iran-n-aura-pas-renonce-a-se-doter-de-l-arme-nucleaire-et-a-ses-autres-activites-destabilisatrices-declare-jean-noel-barrot-en-deplacement-en-israel_VN-202612200259.html",
+        "platform": "bfmtv.com",
+        "title": "\"La France s'opposera à toute levée de sanctions tant que l'Iran n'aura pas renoncé à se doter de l'arme nucléaire et à ses autres activités",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-21"
+    },
+    {
+      "person_id": "manuel-bompard",
+      "quote": "Je trouve stupéfiant de ne pas avoir été directement informé",
+      "date": "2026-12-20",
+      "medium": "France Inter, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-21"
+    },
+    {
+      "person_id": "laurent-nunez",
+      "quote": "On est dans la nouvelle forme de terrorisme qui se développe dans les démocraties occidentales",
+      "date": "2026-12-20",
+      "medium": "France Inter, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-21"
     }
   ],
   "edges": [],
@@ -2465,6 +2501,11 @@
     {
       "date": "2026-12-20",
       "statements": 5,
+      "people": 0
+    },
+    {
+      "date": "2026-12-21",
+      "statements": 3,
       "people": 0
     }
   ]

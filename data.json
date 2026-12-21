@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated": "2026-12-20",
-    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-20 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
+    "generated": "2026-12-21",
+    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-21 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
       "persons": 117,
       "orgs": 56,
       "edges": 214,
-      "statements": 645,
+      "statements": 648,
       "photos": 45,
       "logos": 21,
-      "videos": 61,
+      "videos": 62,
       "france_nodes": 147
     },
     "category_order": [
@@ -8653,6 +8653,24 @@
           "section": "gaza"
         },
         {
+          "quote": "La France s'opposera à toute levée de sanctions tant que l'Iran n'aura pas renoncé à se doter de l'arme nucléaire et à ses autres activités déstabilisatrices",
+          "date": "2026-12-20",
+          "medium": "BFMTV, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : En déplacement en Israël, Jean-Noël Barrot, ministre de l'Europe et des Affaires étrangères, a déclaré, ce dimanche 20 novembre 2026, que la France s'opposerait à toute levée de sanctions tant que l'Iran n'aurait pas renoncé à se doter de l'arme nucléaire et à ses autres activités déstabilisatrices.",
+          "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-la-france-s-opposera-a-toute-levee-de-sanctions-tant-que-l-iran-n-aura-pas-renonce-a-se-doter-de-l-arme-nucleaire-et-a-ses-autres-activites-destabilisatrices-declare-jean-noel-barrot-en-deplacement-en-israel_VN-202612200259.html",
+          "theme": "Gaza – déclarations",
+          "section": "gaza",
+          "video": {
+            "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-la-france-s-opposera-a-toute-levee-de-sanctions-tant-que-l-iran-n-aura-pas-renonce-a-se-doter-de-l-arme-nucleaire-et-a-ses-autres-activites-destabilisatrices-declare-jean-noel-barrot-en-deplacement-en-israel_VN-202612200259.html",
+            "platform": "bfmtv.com",
+            "title": "\"La France s'opposera à toute levée de sanctions tant que l'Iran n'aura pas renoncé à se doter de l'arme nucléaire et à ses autres activités",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261221060748/https://www.bfmtv.com/international/moyen-orient/israel/video-la-france-s-opposera-a-toute-levee-de-sanctions-tant-que-l-iran-n-aura-pas-renonce-a-se-doter-de-l-arme-nucleaire-et-a-ses-autres-activites-destabilisatrices-declare-jean-noel-barrot-en-deplacement-en-israel_VN-202612200259.html",
+            "archived": "2026-12-21"
+          },
+          "archive_url": "https://web.archive.org/web/20261221060748/https://www.bfmtv.com/international/moyen-orient/israel/video-la-france-s-opposera-a-toute-levee-de-sanctions-tant-que-l-iran-n-aura-pas-renonce-a-se-doter-de-l-arme-nucleaire-et-a-ses-autres-activites-destabilisatrices-declare-jean-noel-barrot-en-deplacement-en-israel_VN-202612200259.html",
+          "archived": "2026-12-21"
+        },
+        {
           "quote": "Avec 7 pays, la France exhorte l'Autorité palestinienne à organiser au plus vite les élections législatives qui devaient se tenir aujourd'hui et qui ont été repoussées sans raison valable.",
           "date": "2026-11-28",
           "medium": "Message sur X (@jnbarrot), ministre de l'Europe et des Affaires étrangères, 28 novembre 2026, 18:18, heure de Paris. Il ajoute qu'« il est urgent de redonner la parole au peuple palestinien ».",
@@ -9256,6 +9274,16 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261127152047/https://www.huffingtonpost.fr/sport/article/apres-les-affrontements-qui-ont-emaille-le-match-om-levski-sofia-emmanuel-macron-s-indigne_365477.html",
           "archived": "2026-11-27"
+        },
+        {
+          "quote": "Je trouve stupéfiant de ne pas avoir été directement informé",
+          "date": "2026-12-20",
+          "medium": "France Inter, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202",
+          "theme": "France – montée des violences",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261221060929/https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202",
+          "archived": "2026-12-21"
         }
       ],
       "sections": [
@@ -10245,6 +10273,16 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261203181701/https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
           "archived": "2026-12-03"
+        },
+        {
+          "quote": "On est dans la nouvelle forme de terrorisme qui se développe dans les démocraties occidentales",
+          "date": "2026-12-20",
+          "medium": "France Inter, page du 20 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202",
+          "theme": "France – montée des violences",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261221060929/https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202",
+          "archived": "2026-12-21"
         }
       ],
       "sections": [
