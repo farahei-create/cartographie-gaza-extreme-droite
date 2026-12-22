@@ -6,10 +6,10 @@
       "persons": 117,
       "orgs": 56,
       "edges": 214,
-      "statements": 657,
+      "statements": 661,
       "photos": 45,
       "logos": 21,
-      "videos": 63,
+      "videos": 64,
       "france_nodes": 147
     },
     "category_order": [
@@ -4718,6 +4718,22 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261218061049/https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un",
           "archived": "2026-12-18"
+        },
+        {
+          "quote": "Il ne faut pas abandonner la Finul",
+          "date": "2026-12-22",
+          "medium": "franceinfo, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html#xtor=RSS-3-%5Bpolitique%5D",
+          "theme": "Gaza – déclarations",
+          "section": "gaza",
+          "video": {
+            "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html",
+            "platform": "franceinfo.fr",
+            "title": "Depuis le Liban, Emmanuel Macron lance un appel à Israël – franceinfo",
+            "source": "franceinfo"
+          },
+          "archive_url": "https://web.archive.org/web/20261222144130/https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html",
+          "archived": "2026-12-22"
         },
         {
           "quote": "Félicitations à Alberto Núñez Feijóo pour sa victoire. La France est prête à travailler ensemble pour une Europe plus forte et plus souveraine, fidèle à ses valeurs.",
@@ -10339,6 +10355,16 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261221060929/https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202",
           "archived": "2026-12-21"
+        },
+        {
+          "quote": "Aucun déplacement, aucune réunion politique ne doivent être empêchés",
+          "date": "2026-12-22",
+          "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.europe1.fr/politique/info-europe-1-campagne-presidentielle-laurent-nunez-exige-quaucun-deplacement-aucune-reunion-politique-ne-soient-empeches-1262876?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – montée des violences",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261222172021/https://www.europe1.fr/politique/info-europe-1-campagne-presidentielle-laurent-nunez-exige-quaucun-deplacement-aucune-reunion-politique-ne-soient-empeches-1262876?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-22"
         }
       ],
       "sections": [
@@ -11298,6 +11324,26 @@
           "url": "https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Marine Le Pen n'est pas au-dessus des lois, elle est en-dessous",
+          "date": "2026-12-22",
+          "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le porte-parole du Rassemblement national Andréa Kotarac était l'invité de La Grande interview Europe 1-Cnews ce mardi matin.",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261222172051/https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-22"
+        },
+        {
+          "quote": "Marine Le Pen doit choisir entre l'ambition présidentielle et le fait de pouvoir défendre son innocence qui sont deux droits fondamentaux pour un citoyen",
+          "date": "2026-12-22",
+          "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Invité ce mardi matin sur le plateau de La Grande interview Europe 1-CNews, le porte-parole du Rassemblement national et président du groupe RN au conseil régional d'Auvergne-Rhône-Alpes Andréa Kotarac, regrette que Marine le Pen fait face à une équation insoluble.",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261222172051/https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-22"
         }
       ],
       "sections": [

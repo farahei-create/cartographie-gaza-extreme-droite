@@ -6,6 +6,19 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-22 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.
+
+- Emmanuel Macron, 22 décembre 2026 : « Il ne faut pas abandonner la Finul » — https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html#xtor=RSS-3-%5Bpolitique%5D
+- Andréa Kotarac, 22 décembre 2026 : « Marine Le Pen n'est pas au-dessus des lois, elle est en-dessous » — https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Andréa Kotarac, 22 décembre 2026 : « Marine Le Pen doit choisir entre l'ambition présidentielle et le fait de pouvoir défendre son innocence qui sont deux droits fondamentaux pour un citoyen » — https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Laurent Nuñez, 22 décembre 2026 : « Aucun déplacement, aucune réunion politique ne doivent être empêchés » — https://www.europe1.fr/politique/info-europe-1-campagne-presidentielle-laurent-nunez-exige-quaucun-deplacement-aucune-reunion-politique-ne-soient-empeches-1262876?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+
+Écarté, en file d'attente (27) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v115`.
+
+## 2026-12-22 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases. Pas de photo : monogramme.
 
 - Edwige Diaz, 21 décembre 2026 : « Je le dis aux électeurs de droite : ne vous faites pas avoir ! » — https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html

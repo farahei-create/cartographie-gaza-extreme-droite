@@ -48,10 +48,46 @@
           "medium": "L'Humanité, page du 21 décembre 2026",
           "url": "https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon",
           "slot": "matin"
+        },
+        {
+          "person_id": "emmanuel-macron",
+          "name": "Emmanuel Macron",
+          "quote": "Il ne faut pas abandonner la Finul",
+          "date": "2026-12-22",
+          "medium": "franceinfo, page du 22 décembre 2026",
+          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "andrea-kotarac",
+          "name": "Andréa Kotarac",
+          "quote": "Marine Le Pen n'est pas au-dessus des lois, elle est en-dessous",
+          "date": "2026-12-22",
+          "medium": "Europe 1, page du 22 décembre 2026",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "andrea-kotarac",
+          "name": "Andréa Kotarac",
+          "quote": "Marine Le Pen doit choisir entre l'ambition présidentielle et le fait de pouvoir défendre son innocence qui sont deux droits fondamentaux pour un citoyen",
+          "date": "2026-12-22",
+          "medium": "Europe 1, page du 22 décembre 2026",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
+        },
+        {
+          "person_id": "laurent-nunez",
+          "name": "Laurent Nuñez",
+          "quote": "Aucun déplacement, aucune réunion politique ne doivent être empêchés",
+          "date": "2026-12-22",
+          "medium": "Europe 1, page du 22 décembre 2026",
+          "url": "https://www.europe1.fr/politique/info-europe-1-campagne-presidentielle-laurent-nunez-exige-quaucun-deplacement-aucune-reunion-politique-ne-soient-empeches-1262876?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
         }
       ],
-      "count": 5,
-      "updated": "2026-12-22T07:15:25+01:00"
+      "count": 9,
+      "updated": "2026-12-22T18:21:22+01:00"
     },
     {
       "date": "2026-12-21",

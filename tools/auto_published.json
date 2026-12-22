@@ -2365,6 +2365,52 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-22"
+    },
+    {
+      "person_id": "emmanuel-macron",
+      "quote": "Il ne faut pas abandonner la Finul",
+      "date": "2026-12-22",
+      "medium": "franceinfo, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html#xtor=RSS-3-%5Bpolitique%5D",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "video": {
+        "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html",
+        "platform": "franceinfo.fr",
+        "title": "Depuis le Liban, Emmanuel Macron lance un appel à Israël – franceinfo",
+        "source": "franceinfo"
+      },
+      "added": "2026-12-22"
+    },
+    {
+      "person_id": "andrea-kotarac",
+      "quote": "Marine Le Pen n'est pas au-dessus des lois, elle est en-dessous",
+      "date": "2026-12-22",
+      "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le porte-parole du Rassemblement national Andréa Kotarac était l'invité de La Grande interview Europe 1-Cnews ce mardi matin.",
+      "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-22"
+    },
+    {
+      "person_id": "andrea-kotarac",
+      "quote": "Marine Le Pen doit choisir entre l'ambition présidentielle et le fait de pouvoir défendre son innocence qui sont deux droits fondamentaux pour un citoyen",
+      "date": "2026-12-22",
+      "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Invité ce mardi matin sur le plateau de La Grande interview Europe 1-CNews, le porte-parole du Rassemblement national et président du groupe RN au conseil régional d'Auvergne-Rhône-Alpes Andréa Kotarac, regrette que Marine le Pen fait face à une équation insoluble.",
+      "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-22"
+    },
+    {
+      "person_id": "laurent-nunez",
+      "quote": "Aucun déplacement, aucune réunion politique ne doivent être empêchés",
+      "date": "2026-12-22",
+      "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/politique/info-europe-1-campagne-presidentielle-laurent-nunez-exige-quaucun-deplacement-aucune-reunion-politique-ne-soient-empeches-1262876?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "added": "2026-12-22"
     }
   ],
   "edges": [],
@@ -2612,6 +2658,11 @@
     {
       "date": "2026-12-22",
       "statements": 5,
+      "people": 0
+    },
+    {
+      "date": "2026-12-22",
+      "statements": 4,
       "people": 0
     }
   ]
