@@ -2309,6 +2309,62 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-21"
+    },
+    {
+      "person_id": "edwige-diaz",
+      "quote": "Je le dis aux électeurs de droite : ne vous faites pas avoir !",
+      "date": "2026-12-21",
+      "medium": "Le HuffPost, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Alors au fur et à mesure que la popularité du Cannois grandit dans l'opinion, les attaques du parti se sont faites plus virulentes.",
+      "url": "https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-22"
+    },
+    {
+      "person_id": "andrea-kotarac",
+      "quote": "On ne court pas après la radicalité nous",
+      "date": "2026-12-21",
+      "medium": "Le HuffPost, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Cinq ans plus tard, le RN joue la même partition.",
+      "url": "https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-22"
+    },
+    {
+      "person_id": "edwige-diaz",
+      "quote": "La violence est telle en France qu'on en vient à réfléchir quant à la modification des dates de l'élection présidentielle",
+      "date": "2026-12-21",
+      "medium": "BFMTV, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html",
+      "theme": "France – montée des violences",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html",
+        "platform": "bfmtv.com",
+        "title": "Projet d'attentat: \"La violence est telle en France qu'on en vient à réfléchir quant à la modification des dates de l'élection présidentiell",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-22"
+    },
+    {
+      "person_id": "jean-noel-barrot",
+      "quote": "C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Netanyahou et que la France avait dénoncé sans relâche",
+      "date": "2026-12-21",
+      "medium": "L'Humanité, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-22"
+    },
+    {
+      "person_id": "jean-noel-barrot",
+      "quote": "Aujourd'hui, la porte de Gaza s'est ouverte, en tout cas, elle s'est entrouverte et elle ne doit plus jamais se refermer, ni à l'aide humanitaire, ni aux journalistes, ni aux diplomates",
+      "date": "2026-12-21",
+      "medium": "L'Humanité, page du 21 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-22"
     }
   ],
   "edges": [],
@@ -2551,6 +2607,11 @@
     {
       "date": "2026-12-21",
       "statements": 4,
+      "people": 0
+    },
+    {
+      "date": "2026-12-22",
+      "statements": 5,
       "people": 0
     }
   ]

@@ -2,6 +2,58 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "person_id": "edwige-diaz",
+          "name": "Edwige Diaz",
+          "quote": "Je le dis aux électeurs de droite : ne vous faites pas avoir !",
+          "date": "2026-12-21",
+          "medium": "Le HuffPost, page du 21 décembre 2026",
+          "url": "https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "andrea-kotarac",
+          "name": "Andréa Kotarac",
+          "quote": "On ne court pas après la radicalité nous",
+          "date": "2026-12-21",
+          "medium": "Le HuffPost, page du 21 décembre 2026",
+          "url": "https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "edwige-diaz",
+          "name": "Edwige Diaz",
+          "quote": "La violence est telle en France qu'on en vient à réfléchir quant à la modification des dates de l'élection présidentielle",
+          "date": "2026-12-21",
+          "medium": "BFMTV, page du 21 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "jean-noel-barrot",
+          "name": "Jean-Noël Barrot",
+          "quote": "C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Netanyahou et que la France avait dénoncé sans relâche",
+          "date": "2026-12-21",
+          "medium": "L'Humanité, page du 21 décembre 2026",
+          "url": "https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon",
+          "slot": "matin"
+        },
+        {
+          "person_id": "jean-noel-barrot",
+          "name": "Jean-Noël Barrot",
+          "quote": "Aujourd'hui, la porte de Gaza s'est ouverte, en tout cas, elle s'est entrouverte et elle ne doit plus jamais se refermer, ni à l'aide humanitaire, ni aux journalistes, ni aux diplomates",
+          "date": "2026-12-21",
+          "medium": "L'Humanité, page du 21 décembre 2026",
+          "url": "https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon",
+          "slot": "matin"
+        }
+      ],
+      "count": 5,
+      "updated": "2026-12-22T07:15:25+01:00"
+    },
+    {
       "date": "2026-12-21",
       "items": [
         {
@@ -838,76 +890,6 @@
       ],
       "count": 2,
       "updated": "2026-12-09T19:19:56+01:00"
-    },
-    {
-      "date": "2026-12-08",
-      "items": [
-        {
-          "person_id": "sarah-knafo",
-          "name": "Sarah Knafo",
-          "quote": "La caissière qui se lève à l'aube, l'agriculteur qui n'arrive pas à se payer un Smic, n'ont pas à payer pour des gens qui viennent d'arriver",
-          "date": "2026-12-08",
-          "medium": "BFMTV, page du 8 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-vous-avez-fini-bon-dernier-a-la-primaire-sociale-democrate-passe-d-armes-entre-sarah-knafo-eurodeputee-reconquete-et-jerome-guedj-depute-socialiste_VN-202612070977.html",
-          "slot": "matin"
-        },
-        {
-          "person_id": "sarah-knafo",
-          "name": "Sarah Knafo",
-          "quote": "L'Union des droites arrivera à l'emporter",
-          "date": "2026-12-07",
-          "medium": "BFMTV, page du 7 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-votre-vision-de-la-societe-que-vous-qualifiez-d-humaniste-c-est-celle-du-chacun-pour-soi-affirme-jerome-guedj-soutien-de-raphael-glucksmann-a-sarah-knafo-eurodeputee-reconquete_VN-202612070969.html",
-          "slot": "matin"
-        },
-        {
-          "person_id": "olivier-faure",
-          "name": "Olivier Faure",
-          "quote": "Pour l'instant la pensée politique de David Lisnard se limite à une broyeuse, parce que la tronçonneuse a déjà été prise",
-          "date": "2026-12-06",
-          "medium": "LCP, page du 6 décembre 2026",
-          "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
-          "slot": "matin"
-        },
-        {
-          "person_id": "olivier-faure",
-          "name": "Olivier Faure",
-          "quote": "Jamais l'extrême droite n'a été aussi proche du pouvoir",
-          "date": "2026-12-06",
-          "medium": "LCP, page du 6 décembre 2026",
-          "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
-          "slot": "matin"
-        },
-        {
-          "person_id": "jordan-bardella",
-          "name": "Jordan Bardella",
-          "quote": "L'urgence n'est pas de financer la guerre, mais de mettre en place les conditions de la paix",
-          "date": "2026-12-07",
-          "medium": "franceinfo, page du 7 décembre 2026",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
-          "slot": "matin"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "Les drama queens, c'est bon quoi !",
-          "date": "2026-12-07",
-          "medium": "franceinfo, page du 7 décembre 2026",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
-          "slot": "matin"
-        },
-        {
-          "person_id": "jean-noel-barrot",
-          "name": "Jean-Noël Barrot",
-          "quote": "Assurément, c'est une page qui se tourne, celle du gouvernement le plus extrémiste de l'histoire d'Israël",
-          "date": "2026-12-08",
-          "medium": "BFMTV, page du 8 décembre 2026",
-          "url": "https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html",
-          "slot": "soir"
-        }
-      ],
-      "count": 7,
-      "updated": "2026-12-08T18:02:19+01:00"
     }
   ]
 }

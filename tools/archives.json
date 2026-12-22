@@ -2833,5 +2833,20 @@
   "archive_url": "https://web.archive.org/web/20261221131750/https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D",
   "archived": "2026-12-21",
   "status": "saved"
+ },
+ "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html": {
+  "archive_url": "https://web.archive.org/web/20261222060912/https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html",
+  "archived": "2026-12-22",
+  "status": "saved"
+ },
+ "https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error _ssl.c:1063: The handshake operation timed out>"
+ },
+ "https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon": {
+  "archive_url": "https://web.archive.org/web/20261222061429/https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon",
+  "archived": "2026-12-22",
+  "status": "saved"
  }
 }

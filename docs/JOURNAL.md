@@ -4,6 +4,20 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-22 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 5 phrases. Pas de photo : monogramme.
+
+- Edwige Diaz, 21 décembre 2026 : « Je le dis aux électeurs de droite : ne vous faites pas avoir ! » — https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html
+- Andréa Kotarac, 21 décembre 2026 : « On ne court pas après la radicalité nous » — https://www.huffingtonpost.fr/politique/article/programme-radicalite-ou-macron-bis-le-rn-ne-sait-pas-par-quel-bout-attraper-david-lisnard_376632.html
+- Edwige Diaz, 21 décembre 2026 : « La violence est telle en France qu'on en vient à réfléchir quant à la modification des dates de l'élection présidentielle » — https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html
+- Jean-Noël Barrot, 21 décembre 2026 : « C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Netanyahou et que la France avait dénoncé sans relâche » — https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon
+- Jean-Noël Barrot, 21 décembre 2026 : « Aujourd'hui, la porte de Gaza s'est ouverte, en tout cas, elle s'est entrouverte et elle ne doit plus jamais se refermer, ni à l'aide humanitaire, ni aux journalistes, ni aux diplomates » — https://www.humanite.fr/monde/armee-israelienne/pendant-que-jean-noel-barrot-saffiche-a-gaza-les-palestiniens-toujours-laisses-a-labandon
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v114`.
+
 ## 2026-12-21 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.
