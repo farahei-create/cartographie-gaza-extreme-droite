@@ -287,6 +287,42 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "agnes-levallois",
+      "name": "Agnès Levallois",
+      "type": "person",
+      "role": "Présidente de l'Institut de recherche et d'études Méditerranée Moyen-Orient",
+      "description": "Agnès Levallois. La page présente cette personne comme : Présidente de l'Institut de recherche et d'études Méditerranée Moyen-Orient.",
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "sections": [
+        "gaza"
+      ]
+    },
+    {
+      "id": "yoann-gillet",
+      "name": "Yoann Gillet",
+      "type": "person",
+      "role": "député RN et directeur adjoint de la campagne de Marine Le Pen",
+      "description": "Yoann Gillet. La page présente cette personne comme : député RN et directeur adjoint de la campagne de Marine Le Pen.",
+      "category": "Responsables politiques",
+      "subcategory": "Parlementaires & élus",
+      "sections": [
+        "france"
+      ]
+    },
+    {
+      "id": "jetske-van-den-elsen",
+      "name": "Jetske van den Elsen",
+      "type": "person",
+      "role": "présidente du conseil d'administration de la chaîne de télévision publique néerlandaise NPO",
+      "description": "Jetske van den Elsen. La page présente cette personne comme : présidente du conseil d'administration de la chaîne de télévision publique néerlandaise NPO.",
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -2447,6 +2483,82 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-23"
+    },
+    {
+      "person_id": "agnes-levallois",
+      "quote": "Cela correspond à ce qu'avait dit Eisenkot pendant la campagne électorale. Il n'a jamais remis en question la colonisation dans les territoires palestiniens",
+      "date": "2026-12-23",
+      "medium": "rts.ch, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Présidente de l'Institut de recherche et d'études Méditerranée Moyen-Orient, Agnès Levallois explique dans Tout un monde que ce qui apparaît comme une incohérence n'en est pas une.",
+      "url": "https://www.rts.ch/info/monde/2026/article/colonisation-en-cisjordanie-ce-que-change-ou-non-l-arrivee-de-gadi-eisenkot-29457596.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-23"
+    },
+    {
+      "person_id": "agnes-levallois",
+      "quote": "Ce qu'il veut, c'est démanteler les 'avant-postes', ces colonies illégales.",
+      "date": "2026-12-23",
+      "medium": "rts.ch, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Présidente de l'Institut de recherche et d'études Méditerranée Moyen-Orient, Agnès Levallois explique dans Tout un monde que ce qui apparaît comme une incohérence n'en est pas une.",
+      "url": "https://www.rts.ch/info/monde/2026/article/colonisation-en-cisjordanie-ce-que-change-ou-non-l-arrivee-de-gadi-eisenkot-29457596.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-23"
+    },
+    {
+      "person_id": "yoann-gillet",
+      "quote": "Le gouvernement a fait preuve, une fois de plus, de naïveté",
+      "date": "2026-12-23",
+      "medium": "BFMTV, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Les dates de l'élection présidentielle sont modifiées.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html",
+        "platform": "bfmtv.com",
+        "title": "Présidentielle avancée aux 11 et 25 avril: \"Le gouvernement a fait preuve, une fois de plus, de naïveté\", affirme Yoann Gillet, député RN et",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-23"
+    },
+    {
+      "person_id": "bruno-le-maire",
+      "quote": "Il reste des interrogations profondes sur ce qui est proposé par David Lisnard, sur les priorités qui peuvent être les siennes",
+      "date": "2026-12-23",
+      "medium": "Le Figaro, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Bruno Le Maire, qui a renoncé à présenter sa candidature en 2027, avait salué les propositions de David Lisnard «sur l'autorité de l'État et la liberté donnée aux entreprises».",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-23"
+    },
+    {
+      "person_id": "bruno-le-maire",
+      "quote": "Je ne laisserai jamais dire que ceux qui ont travaillé avec Emmanuel Macron sont radioactifs",
+      "date": "2026-12-23",
+      "medium": "Le Figaro, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Lors de son meeting à Lyon, le maire de Cannes, qualifié de «Macron de la Croisette» par certains cadres du Rassemblement national, avait fustigé «les derniers tenants du système».",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-23"
+    },
+    {
+      "person_id": "sarah-knafo",
+      "quote": "Imaginez la même phrase dite par un humoriste de droite à propos d'une députée de gauche : toute la presse en parlerait aujourd'hui",
+      "date": "2026-12-22",
+      "medium": "Le JDD, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.lejdd.fr/politique/cette-blague-ma-beaucoup-fait-rire-matthieu-pigasse-minimise-la-plainte-de-sarah-knafo-pour-injure-sexiste-192030",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-23"
+    },
+    {
+      "person_id": "jetske-van-den-elsen",
+      "quote": "Compte tenu de la sensibilité du sujet, nous avons décidé de suspendre notre participation pour le moment",
+      "date": "2026-12-23",
+      "medium": "L'Humanité, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : L'annonce pour 2027 fait suite à celle des Pays-Bas qui, en octobre, ont annoncé leur retrait de la compétition, un mois seulement après avoir annoncé leur retour.",
+      "url": "https://www.humanite.fr/culture-et-savoir/armee-israelienne/genocide-a-gaza-lespagne-boycotte-leurovision-2027-a-cause-de-la-presence-disrael",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-23"
     }
   ],
   "edges": [],
@@ -2705,6 +2817,11 @@
       "date": "2026-12-23",
       "statements": 3,
       "people": 0
+    },
+    {
+      "date": "2026-12-23",
+      "statements": 7,
+      "people": 3
     }
   ]
 }

@@ -30,10 +30,73 @@
           "medium": "Le Figaro, page du 22 décembre 2026",
           "url": "https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222",
           "slot": "matin"
+        },
+        {
+          "person_id": "agnes-levallois",
+          "name": "Agnès Levallois",
+          "quote": "Cela correspond à ce qu'avait dit Eisenkot pendant la campagne électorale. Il n'a jamais remis en question la colonisation dans les territoires palestiniens",
+          "date": "2026-12-23",
+          "medium": "rts",
+          "url": "https://www.rts.ch/info/monde/2026/article/colonisation-en-cisjordanie-ce-que-change-ou-non-l-arrivee-de-gadi-eisenkot-29457596.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "agnes-levallois",
+          "name": "Agnès Levallois",
+          "quote": "Ce qu'il veut, c'est démanteler les 'avant-postes', ces colonies illégales.",
+          "date": "2026-12-23",
+          "medium": "rts",
+          "url": "https://www.rts.ch/info/monde/2026/article/colonisation-en-cisjordanie-ce-que-change-ou-non-l-arrivee-de-gadi-eisenkot-29457596.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "yoann-gillet",
+          "name": "Yoann Gillet",
+          "quote": "Le gouvernement a fait preuve, une fois de plus, de naïveté",
+          "date": "2026-12-23",
+          "medium": "BFMTV, page du 23 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "bruno-le-maire",
+          "name": "Bruno Le Maire",
+          "quote": "Il reste des interrogations profondes sur ce qui est proposé par David Lisnard, sur les priorités qui peuvent être les siennes",
+          "date": "2026-12-23",
+          "medium": "Le Figaro, page du 23 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223",
+          "slot": "soir"
+        },
+        {
+          "person_id": "bruno-le-maire",
+          "name": "Bruno Le Maire",
+          "quote": "Je ne laisserai jamais dire que ceux qui ont travaillé avec Emmanuel Macron sont radioactifs",
+          "date": "2026-12-23",
+          "medium": "Le Figaro, page du 23 décembre 2026",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223",
+          "slot": "soir"
+        },
+        {
+          "person_id": "sarah-knafo",
+          "name": "Sarah Knafo",
+          "quote": "Imaginez la même phrase dite par un humoriste de droite à propos d'une députée de gauche : toute la presse en parlerait aujourd'hui",
+          "date": "2026-12-22",
+          "medium": "Le JDD, page du 22 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/cette-blague-ma-beaucoup-fait-rire-matthieu-pigasse-minimise-la-plainte-de-sarah-knafo-pour-injure-sexiste-192030",
+          "slot": "soir"
+        },
+        {
+          "person_id": "jetske-van-den-elsen",
+          "name": "Jetske van den Elsen",
+          "quote": "Compte tenu de la sensibilité du sujet, nous avons décidé de suspendre notre participation pour le moment",
+          "date": "2026-12-23",
+          "medium": "L'Humanité, page du 23 décembre 2026",
+          "url": "https://www.humanite.fr/culture-et-savoir/armee-israelienne/genocide-a-gaza-lespagne-boycotte-leurovision-2027-a-cause-de-la-presence-disrael",
+          "slot": "soir"
         }
       ],
-      "count": 3,
-      "updated": "2026-12-23T07:09:41+01:00"
+      "count": 10,
+      "updated": "2026-12-23T18:03:36+01:00"
     },
     {
       "date": "2026-12-22",

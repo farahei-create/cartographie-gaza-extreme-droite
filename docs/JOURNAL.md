@@ -6,6 +6,22 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-23 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 7 phrases et 3 fiches. Pas de photo : monogramme.
+
+- Agnès Levallois, 23 décembre 2026 : « Cela correspond à ce qu'avait dit Eisenkot pendant la campagne électorale. Il n'a jamais remis en question la colonisation dans les territoires palestiniens » — https://www.rts.ch/info/monde/2026/article/colonisation-en-cisjordanie-ce-que-change-ou-non-l-arrivee-de-gadi-eisenkot-29457596.html
+- Agnès Levallois, 23 décembre 2026 : « Ce qu'il veut, c'est démanteler les 'avant-postes', ces colonies illégales. » — https://www.rts.ch/info/monde/2026/article/colonisation-en-cisjordanie-ce-que-change-ou-non-l-arrivee-de-gadi-eisenkot-29457596.html
+- Yoann Gillet, 23 décembre 2026 : « Le gouvernement a fait preuve, une fois de plus, de naïveté » — https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html
+- Bruno Le Maire, 23 décembre 2026 : « Il reste des interrogations profondes sur ce qui est proposé par David Lisnard, sur les priorités qui peuvent être les siennes » — https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223
+- Bruno Le Maire, 23 décembre 2026 : « Je ne laisserai jamais dire que ceux qui ont travaillé avec Emmanuel Macron sont radioactifs » — https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223
+- Sarah Knafo, 22 décembre 2026 : « Imaginez la même phrase dite par un humoriste de droite à propos d'une députée de gauche : toute la presse en parlerait aujourd'hui » — https://www.lejdd.fr/politique/cette-blague-ma-beaucoup-fait-rire-matthieu-pigasse-minimise-la-plainte-de-sarah-knafo-pour-injure-sexiste-192030
+- Jetske van den Elsen, 23 décembre 2026 : « Compte tenu de la sensibilité du sujet, nous avons décidé de suspendre notre participation pour le moment » — https://www.humanite.fr/culture-et-savoir/armee-israelienne/genocide-a-gaza-lespagne-boycotte-leurovision-2027-a-cause-de-la-presence-disrael
+
+Écarté, en file d'attente (39) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v117`.
+
+## 2026-12-23 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
 
 - Julien Odoul, 22 décembre 2026 : « Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs » — https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html
