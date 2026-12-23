@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated": "2026-12-22",
-    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-22 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
+    "generated": "2026-12-23",
+    "methodology": "Seules figurent des personnes pour lesquelles au moins une source primaire ou secondaire reconnue a été consultée (citation exacte, date, média, URL). Les citations sont reproduites telles que publiées ; les crochets [ ] signalent une reformulation de contexte par la source ou une coupure. Aucune qualification juridique n'est attribuée aux personnes : le champ « theme » est un simple classement thématique. Les éléments de nuance (rectifications, désaccords, démentis) sont inclus. Chaque URL a été testée le 2026-12-23 (voir sources-check.md). Les dates des messages X sont en UTC. Ce jeu de données ne constitue pas une accusation : il documente des propos publics et des liens publics sourcés. Section « France – normalisation de l'extrême droite » (ajoutée en v4) : propos publics datés et décisions d'institutions (Conseil d'État, Arcom, Conseil constitutionnel) relatifs à la reprise de thèmes ou de termes associés à l'extrême droite et aux liens entre partis, médias et financeurs ; mêmes règles de sourçage, nuances et réponses incluses. Photos : Wikimedia Commons (CC BY, CC BY-SA, CC0, domaine public) ou portrait officiel réutilisable (Parlement européen, mention « © European Union »), avec auteur, licence et lien ; logos seulement si Commons l'autorise ; sinon monogramme. Fichiers hébergés dans le dépôt. Vidéos : uniquement des publications du diffuseur d'origine ou d'un compte officiel, vérifiées à la date de mise à jour.",
     "counts": {
       "persons": 117,
       "orgs": 56,
       "edges": 214,
-      "statements": 661,
+      "statements": 664,
       "photos": 45,
       "logos": 21,
-      "videos": 64,
+      "videos": 65,
       "france_nodes": 147
     },
     "category_order": [
@@ -8743,6 +8743,14 @@
           "archived": "2026-12-22"
         },
         {
+          "quote": "Je viens d'entrer à Gaza, en territoire palestinien, entrer symboliquement, mais entrer néanmoins",
+          "date": "2026-12-22",
+          "medium": "Le Figaro, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Jean-Noël Barrot a annoncé avoir pénétré dans le territoire palestinien enclavé.",
+          "url": "https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222",
+          "theme": "Gaza – déclarations",
+          "section": "gaza"
+        },
+        {
           "quote": "Avec 7 pays, la France exhorte l'Autorité palestinienne à organiser au plus vite les élections législatives qui devaient se tenir aujourd'hui et qui ont été repoussées sans raison valable.",
           "date": "2026-11-28",
           "medium": "Message sur X (@jnbarrot), ministre de l'Europe et des Affaires étrangères, 28 novembre 2026, 18:18, heure de Paris. Il ajoute qu'« il est urgent de redonner la parole au peuple palestinien ».",
@@ -9226,6 +9234,24 @@
           "url": "https://x.com/JulienOdoul/status/2125000799915004278",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france"
+        },
+        {
+          "quote": "Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs",
+          "date": "2026-12-22",
+          "medium": "BFMTV, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le militant et élu marseillais Amine Kessaci a annoncé, le 22 décembre 2026, quitter Les Écologistes et rallier Raphaël Glucksmann pour la présidentielle de 2027, refusant l'alliance avec La France insoumise.",
+          "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
+          "theme": "Proximité extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
+            "platform": "bfmtv.com",
+            "title": "Amine Kessaci avec Raphaël Glucksmann: \"Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs\", déclare Julien Odoul, dép",
+            "source": "BFMTV",
+            "archive_url": "https://web.archive.org/web/20261223033116/https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
+            "archived": "2026-12-23"
+          },
+          "archive_url": "https://web.archive.org/web/20261223033116/https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
+          "archived": "2026-12-23"
         }
       ],
       "sections": [
@@ -11339,6 +11365,16 @@
           "quote": "Marine Le Pen doit choisir entre l'ambition présidentielle et le fait de pouvoir défendre son innocence qui sont deux droits fondamentaux pour un citoyen",
           "date": "2026-12-22",
           "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Invité ce mardi matin sur le plateau de La Grande interview Europe 1-CNews, le porte-parole du Rassemblement national et président du groupe RN au conseil régional d'Auvergne-Rhône-Alpes Andréa Kotarac, regrette que Marine le Pen fait face à une équation insoluble.",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261222172051/https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-22"
+        },
+        {
+          "quote": "Or, si on la considérait comme un citoyen justiciable lambda, elle serait candidate à la présidentielle et à l'issue du scrutin, qu'elle gagne ou qu'elle perde, on aurait un procès dans les meilleures conditions qui soient",
+          "date": "2026-12-22",
+          "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie.",
           "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
           "theme": "France – normalisation de l'extrême droite",
           "section": "france",

@@ -4,6 +4,18 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-23 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
+
+- Julien Odoul, 22 décembre 2026 : « Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs » — https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html
+- Andréa Kotarac, 22 décembre 2026 : « Or, si on la considérait comme un citoyen justiciable lambda, elle serait candidate à la présidentielle et à l'issue du scrutin, qu'elle gagne ou qu'elle perde, on aurait un procès dans les meilleures conditions qui soient » — https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+- Jean-Noël Barrot, 22 décembre 2026 : « Je viens d'entrer à Gaza, en territoire palestinien, entrer symboliquement, mais entrer néanmoins » — https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222
+
+Écarté, en file d'attente (25) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v116`.
+
 ## 2026-12-22 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases. Pas de photo : monogramme.

@@ -2411,6 +2411,42 @@
       "theme": "France – montée des violences",
       "section": "france",
       "added": "2026-12-22"
+    },
+    {
+      "person_id": "julien-odoul",
+      "quote": "Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs",
+      "date": "2026-12-22",
+      "medium": "BFMTV, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le militant et élu marseillais Amine Kessaci a annoncé, le 22 décembre 2026, quitter Les Écologistes et rallier Raphaël Glucksmann pour la présidentielle de 2027, refusant l'alliance avec La France insoumise.",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
+        "platform": "bfmtv.com",
+        "title": "Amine Kessaci avec Raphaël Glucksmann: \"Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs\", déclare Julien Odoul, dép",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-23"
+    },
+    {
+      "person_id": "andrea-kotarac",
+      "quote": "Or, si on la considérait comme un citoyen justiciable lambda, elle serait candidate à la présidentielle et à l'issue du scrutin, qu'elle gagne ou qu'elle perde, on aurait un procès dans les meilleures conditions qui soient",
+      "date": "2026-12-22",
+      "medium": "Europe 1, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-23"
+    },
+    {
+      "person_id": "jean-noel-barrot",
+      "quote": "Je viens d'entrer à Gaza, en territoire palestinien, entrer symboliquement, mais entrer néanmoins",
+      "date": "2026-12-22",
+      "medium": "Le Figaro, page du 22 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Jean-Noël Barrot a annoncé avoir pénétré dans le territoire palestinien enclavé.",
+      "url": "https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-23"
     }
   ],
   "edges": [],
@@ -2663,6 +2699,11 @@
     {
       "date": "2026-12-22",
       "statements": 4,
+      "people": 0
+    },
+    {
+      "date": "2026-12-23",
+      "statements": 3,
       "people": 0
     }
   ]

@@ -2,6 +2,40 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "person_id": "julien-odoul",
+          "name": "Julien Odoul",
+          "quote": "Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs",
+          "date": "2026-12-22",
+          "medium": "BFMTV, page du 22 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "andrea-kotarac",
+          "name": "Andréa Kotarac",
+          "quote": "Or, si on la considérait comme un citoyen justiciable lambda, elle serait candidate à la présidentielle et à l'issue du scrutin, qu'elle gagne ou qu'elle perde, on aurait un procès dans les meilleures conditions qui soient",
+          "date": "2026-12-22",
+          "medium": "Europe 1, page du 22 décembre 2026",
+          "url": "https://www.europe1.fr/politique/marine-le-pen-nest-pas-au-dessus-des-lois-mais-en-dessous-estime-andrea-kotarac-1262663?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "matin"
+        },
+        {
+          "person_id": "jean-noel-barrot",
+          "name": "Jean-Noël Barrot",
+          "quote": "Je viens d'entrer à Gaza, en territoire palestinien, entrer symboliquement, mais entrer néanmoins",
+          "date": "2026-12-22",
+          "medium": "Le Figaro, page du 22 décembre 2026",
+          "url": "https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222",
+          "slot": "matin"
+        }
+      ],
+      "count": 3,
+      "updated": "2026-12-23T07:09:41+01:00"
+    },
+    {
       "date": "2026-12-22",
       "items": [
         {
@@ -901,31 +935,6 @@
       ],
       "count": 2,
       "updated": "2026-12-10T19:16:47+01:00"
-    },
-    {
-      "date": "2026-12-09",
-      "items": [
-        {
-          "person_id": "jean-noel-barrot",
-          "name": "Jean-Noël Barrot",
-          "quote": "Marine Le Pen tourne le dos à la ligne historique de la France",
-          "date": "2026-12-08",
-          "medium": "BFMTV, page du 8 décembre 2026",
-          "url": "https://www.bfmtv.com/international/moyen-orient/palestine/video-futur-gouvernement-israelien-assurement-c-est-une-page-qui-se-tourne-celle-du-gouvernement-le-plus-extremiste-de-l-histoire-d-israel-estime-jean-noel-barrot_VN-202612080576.html",
-          "slot": "matin"
-        },
-        {
-          "person_id": "bruno-retailleau",
-          "name": "Bruno Retailleau",
-          "quote": "il ne peut pas y avoir d'avancée sans une forme de démocratisation d'institutions renouvelées et légitimes",
-          "date": "2026-12-09",
-          "medium": "BFMTV, page du 9 décembre 2026",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html",
-          "slot": "soir"
-        }
-      ],
-      "count": 2,
-      "updated": "2026-12-09T19:19:56+01:00"
     }
   ]
 }
