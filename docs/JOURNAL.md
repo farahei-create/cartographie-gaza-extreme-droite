@@ -4,6 +4,18 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-24 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Gadi Eisenkot, 23 décembre 2026 : « C'est un véritable honneur d'être ici avec le président Trump, le meilleur ami d'Israël. » — https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html#xtor=RSS-3-[lestitres]
+- Donald Trump, 23 décembre 2026 : « Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer » — https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html#xtor=RSS-3-[lestitres]
+- Donald Trump, 23 décembre 2026 : « Erdogan est un homme très puissant au Moyen-Orient avec une énorme armée […]. Mais il est de mon côté et, donc, il est du côté d'Israël » — https://www.lopinion.fr/international/entre-le-nouvel-israel-deisenkot-et-la-turquie-derdogan-trump-plaide-pour-la-reconciliation
+
+Écarté, en file d'attente (40) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v118`.
+
 ## 2026-12-23 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 7 phrases et 3 fiches. Pas de photo : monogramme.

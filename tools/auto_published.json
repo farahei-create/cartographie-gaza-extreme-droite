@@ -323,6 +323,18 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "type": "person",
+      "role": "président américain",
+      "description": "Donald Trump. La page présente cette personne comme : président américain.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -2559,6 +2571,36 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-23"
+    },
+    {
+      "person_id": "gadi-eisenkot",
+      "quote": "C'est un véritable honneur d'être ici avec le président Trump, le meilleur ami d'Israël.",
+      "date": "2026-12-23",
+      "medium": "franceinfo, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le nouveau Premier ministre israélien Gadi Eisenkot a rencontré Donald Trump pour la première fois, mardi 22 décembre, dans la résidence de ce dernier en Floride.",
+      "url": "https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html#xtor=RSS-3-[lestitres]",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-24"
+    },
+    {
+      "person_id": "donald-trump",
+      "quote": "Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer",
+      "date": "2026-12-23",
+      "medium": "franceinfo, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le président américain, de son côté, a minimisé les chances d'une nouvelle offensive des Etats-Unis et d'Israël contre l'Iran.",
+      "url": "https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html#xtor=RSS-3-[lestitres]",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-24"
+    },
+    {
+      "person_id": "donald-trump",
+      "quote": "Erdogan est un homme très puissant au Moyen-Orient avec une énorme armée […]. Mais il est de mon côté et, donc, il est du côté d'Israël",
+      "date": "2026-12-23",
+      "medium": "l'Opinion, page du 23 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Donald Trump a rencontré, mardi 22 décembre, le nouveau Premier ministre israélien Gadi Eisenkot pour la première fois.",
+      "url": "https://www.lopinion.fr/international/entre-le-nouvel-israel-deisenkot-et-la-turquie-derdogan-trump-plaide-pour-la-reconciliation",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-24"
     }
   ],
   "edges": [],
@@ -2822,6 +2864,11 @@
       "date": "2026-12-23",
       "statements": 7,
       "people": 3
+    },
+    {
+      "date": "2026-12-24",
+      "statements": 3,
+      "people": 1
     }
   ]
 }
