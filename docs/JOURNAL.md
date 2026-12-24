@@ -6,6 +6,19 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-24 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 4 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Jean-François Corty, 24 décembre 2026 : « l'indécence absolue » — https://www.humanite.fr/monde/armee-israelienne/il-nest-pas-rentre-dans-gaza-les-mensonges-de-jean-noel-barrot-demontes-par-des-ong-des-historiens-et-la-propagande-disrael
+- Donald Trump, 22 décembre 2026 : « C'est un grand guerrier avec un style très différent » — https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222
+- Gadi Eisenkot, 22 décembre 2026 : « le plus grand ami d'Israël » — https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222
+- Gadi Eisenkot, 22 décembre 2026 : « Le principal sujet à l'ordre du jour c'est l'Iran » — https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222
+
+Écarté, en file d'attente (31) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v119`.
+
+## 2026-12-24 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 1 fiche. Pas de photo : monogramme.
 
 - Gadi Eisenkot, 23 décembre 2026 : « C'est un véritable honneur d'être ici avec le président Trump, le meilleur ami d'Israël. » — https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html#xtor=RSS-3-[lestitres]
