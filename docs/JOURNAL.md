@@ -6,6 +6,10 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-25 — relevé automatique
 
+Tu ne publies aucune phrase. 24 éléments attendent une relecture sur la page admin.
+
+## 2026-12-25 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
 
 - Marine Le Pen, 24 décembre 2026 : « Nous voulons arrêter de subventionner les associations politisées » — https://www.huffingtonpost.fr/politique/article/attaquee-par-marine-le-pen-la-ligue-des-droits-de-l-homme-voit-affluer-les-adhesions_377790.html
