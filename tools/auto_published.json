@@ -2653,6 +2653,16 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-24"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Nous voulons arrêter de subventionner les associations politisées",
+      "date": "2026-12-24",
+      "medium": "Le HuffPost, page du 24 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.huffingtonpost.fr/politique/article/attaquee-par-marine-le-pen-la-ligue-des-droits-de-l-homme-voit-affluer-les-adhesions_377790.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-25"
     }
   ],
   "edges": [],
@@ -2926,6 +2936,11 @@
       "date": "2026-12-24",
       "statements": 4,
       "people": 1
+    },
+    {
+      "date": "2026-12-25",
+      "statements": 1,
+      "people": 0
     }
   ]
 }
