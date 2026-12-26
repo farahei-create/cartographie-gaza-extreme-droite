@@ -2663,6 +2663,26 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-25"
+    },
+    {
+      "person_id": "gadi-eisenkot",
+      "quote": "Je pense que c'est là la ligne de conduite qu'il convient d'adopter dans un pays démocratique doté d'un contrôle efficace et d'un système de freins et contrepoids qui fonctionne correctement",
+      "date": "2026-12-25",
+      "medium": "franceinfo, page du 25 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le nouveau Premier ministre israélien, Gadi Eisenkot, a annoncé vendredi 25 décembre qu'il voulait rétablir les réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou.",
+      "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-26"
+    },
+    {
+      "person_id": "gadi-eisenkot",
+      "quote": "Je souhaite m'adresser à ceux qui ont l'intention de manifester demain : j'attache une grande importance à ce que vous puissiez exercer votre droit démocratique en toute sécurité et dans le respect de la loi",
+      "date": "2026-12-25",
+      "medium": "Le Figaro, page du 25 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Benyamin Netanyahou, qui conteste la légitimité de son successeur au motif que celui-ci s'est appuyé sur le soutien de la minorité arabe d'Israël pour son investiture, a appelé à plusieurs manifestations de masse, marquées par des violences contre des citoyens arabes et les forces de l'ordre - qu'il a condamnées -, ainsi qu'à une nouvelle mobilisation samedi.",
+      "url": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-veut-retablir-les-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou-20261225",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-26"
     }
   ],
   "edges": [],
@@ -2940,6 +2960,11 @@
     {
       "date": "2026-12-25",
       "statements": 1,
+      "people": 0
+    },
+    {
+      "date": "2026-12-26",
+      "statements": 2,
       "people": 0
     }
   ]

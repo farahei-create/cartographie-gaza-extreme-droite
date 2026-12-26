@@ -4,6 +4,17 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-26 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
+
+- Gadi Eisenkot, 25 décembre 2026 : « Je pense que c'est là la ligne de conduite qu'il convient d'adopter dans un pays démocratique doté d'un contrôle efficace et d'un système de freins et contrepoids qui fonctionne correctement » — https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html
+- Gadi Eisenkot, 25 décembre 2026 : « Je souhaite m'adresser à ceux qui ont l'intention de manifester demain : j'attache une grande importance à ce que vous puissiez exercer votre droit démocratique en toute sécurité et dans le respect de la loi » — https://www.lefigaro.fr/international/israel-gadi-eisenkot-veut-retablir-les-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou-20261225
+
+Écarté, en file d'attente (31) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v121`.
+
 ## 2026-12-25 — relevé automatique
 
 Tu ne publies aucune phrase. 24 éléments attendent une relecture sur la page admin.
