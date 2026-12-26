@@ -347,6 +347,18 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "yair-golan",
+      "name": "Yaïr Golan",
+      "type": "person",
+      "role": "ministre de la Sécurité intérieure",
+      "description": "Yaïr Golan. La page présente cette personne comme : ministre de la Sécurité intérieure.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -2683,6 +2695,26 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-26"
+    },
+    {
+      "person_id": "gadi-eisenkot",
+      "quote": "Celui qui pousse à la violence [...] dans les rues pour faire avancer un agenda politique fait quelque chose de très dangereux. Nous ne laisserons pas cela arriver.",
+      "date": "2026-12-26",
+      "medium": "l'Opinion, page du 26 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.lopinion.fr/international/israel-netanyahu-fait-monter-la-pression-sur-eisenkot-en-appelant-a-une-nouvelle-manifestation",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-26"
+    },
+    {
+      "person_id": "yair-golan",
+      "quote": "Netanyahu incite à la haine contre les agents de la police israélienne et met leur vie en danger. [...] Netanyahu devrait avoir honte. Je le tiens pour responsable des conséquences de son incitation à la haine",
+      "date": "2026-12-26",
+      "medium": "l'Opinion, page du 26 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.lopinion.fr/international/israel-netanyahu-fait-monter-la-pression-sur-eisenkot-en-appelant-a-une-nouvelle-manifestation",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-26"
     }
   ],
   "edges": [],
@@ -2966,6 +2998,11 @@
       "date": "2026-12-26",
       "statements": 2,
       "people": 0
+    },
+    {
+      "date": "2026-12-26",
+      "statements": 2,
+      "people": 1
     }
   ]
 }

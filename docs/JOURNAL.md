@@ -6,6 +6,17 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-26 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Gadi Eisenkot, 26 décembre 2026 : « Celui qui pousse à la violence [...] dans les rues pour faire avancer un agenda politique fait quelque chose de très dangereux. Nous ne laisserons pas cela arriver. » — https://www.lopinion.fr/international/israel-netanyahu-fait-monter-la-pression-sur-eisenkot-en-appelant-a-une-nouvelle-manifestation
+- Yaïr Golan, 26 décembre 2026 : « Netanyahu incite à la haine contre les agents de la police israélienne et met leur vie en danger. [...] Netanyahu devrait avoir honte. Je le tiens pour responsable des conséquences de son incitation à la haine » — https://www.lopinion.fr/international/israel-netanyahu-fait-monter-la-pression-sur-eisenkot-en-appelant-a-une-nouvelle-manifestation
+
+Écarté, en file d'attente (36) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v122`.
+
+## 2026-12-26 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
 
 - Gadi Eisenkot, 25 décembre 2026 : « Je pense que c'est là la ligne de conduite qu'il convient d'adopter dans un pays démocratique doté d'un contrôle efficace et d'un système de freins et contrepoids qui fonctionne correctement » — https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html

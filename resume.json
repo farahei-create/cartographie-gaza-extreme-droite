@@ -21,10 +21,28 @@
           "medium": "Le Figaro, page du 25 décembre 2026",
           "url": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-veut-retablir-les-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou-20261225",
           "slot": "matin"
+        },
+        {
+          "person_id": "gadi-eisenkot",
+          "name": "Gadi Eisenkot",
+          "quote": "Celui qui pousse à la violence [...] dans les rues pour faire avancer un agenda politique fait quelque chose de très dangereux. Nous ne laisserons pas cela arriver.",
+          "date": "2026-12-26",
+          "medium": "l'Opinion, page du 26 décembre 2026",
+          "url": "https://www.lopinion.fr/international/israel-netanyahu-fait-monter-la-pression-sur-eisenkot-en-appelant-a-une-nouvelle-manifestation",
+          "slot": "soir"
+        },
+        {
+          "person_id": "yair-golan",
+          "name": "Yaïr Golan",
+          "quote": "Netanyahu incite à la haine contre les agents de la police israélienne et met leur vie en danger. [...] Netanyahu devrait avoir honte. Je le tiens pour responsable des conséquences de son incitation à la haine",
+          "date": "2026-12-26",
+          "medium": "l'Opinion, page du 26 décembre 2026",
+          "url": "https://www.lopinion.fr/international/israel-netanyahu-fait-monter-la-pression-sur-eisenkot-en-appelant-a-une-nouvelle-manifestation",
+          "slot": "soir"
         }
       ],
-      "count": 2,
-      "updated": "2026-12-26T07:11:15+01:00"
+      "count": 4,
+      "updated": "2026-12-26T16:58:58+01:00"
     },
     {
       "date": "2026-12-25",
