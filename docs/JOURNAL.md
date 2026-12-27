@@ -6,6 +6,18 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-27 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases. Pas de photo : monogramme.
+
+- Raphaël Glucksmann, 27 décembre 2026 : « C'est fureur contre fureur, meute contre meute, Poutine contre Poutine. Ça n'arrivera pas » — https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html
+- Gadi Eisenkot, 27 décembre 2026 : « Jugez-nous sur nos actes et pas sur nos paroles. » — https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-liban-2581461
+- Marine Le Pen, 27 décembre 2026 : « Je sais bien qu'il y a une forme de fascination collective sur ce phénomène. Donc, j'appelle les médias à avoir le calme des vieilles troupes et à attendre un petit peu que la campagne présidentielle avance avant de tirer des conclusions qui me paraissent, au moment où nous parlons, hâtives » — https://www.europe1.fr/politique/favorite-des-sondages-plus-experimentee-comment-marine-le-pen-aborde-la-seconde-partie-de-la-campagne-presidentielle-1264129?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+
+Écarté, en file d'attente (26) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v124`.
+
+## 2026-12-27 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase et 1 fiche. Pas de photo : monogramme.
 
 - António Guterres, 26 décembre 2026 : « À ceux qui ont le pouvoir de mettre fin aux combats : choisissez la paix. À ceux qui entravent l'acheminement de l'aide vitale : ouvrez la voie. À ceux qui disposent des moyens de soulager les souffrances : agissez maintenant » — https://news.un.org/fr/story/2026/12/1160070

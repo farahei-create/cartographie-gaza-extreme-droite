@@ -6,10 +6,10 @@
       "persons": 124,
       "orgs": 56,
       "edges": 214,
-      "statements": 684,
+      "statements": 687,
       "photos": 45,
       "logos": 21,
-      "videos": 66,
+      "videos": 67,
       "france_nodes": 148
     },
     "category_order": [
@@ -980,6 +980,16 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261225060743/https://www.huffingtonpost.fr/politique/article/attaquee-par-marine-le-pen-la-ligue-des-droits-de-l-homme-voit-affluer-les-adhesions_377790.html",
           "archived": "2026-12-25"
+        },
+        {
+          "quote": "Je sais bien qu'il y a une forme de fascination collective sur ce phénomène. Donc, j'appelle les médias à avoir le calme des vieilles troupes et à attendre un petit peu que la campagne présidentielle avance avant de tirer des conclusions qui me paraissent, au moment où nous parlons, hâtives",
+          "date": "2026-12-27",
+          "medium": "Europe 1, page du 27 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Une irruption que Marine Le Pen tente de relativiser.",
+          "url": "https://www.europe1.fr/politique/favorite-des-sondages-plus-experimentee-comment-marine-le-pen-aborde-la-seconde-partie-de-la-campagne-presidentielle-1264129?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "archive_url": "https://web.archive.org/web/20261227164239/https://www.europe1.fr/politique/favorite-des-sondages-plus-experimentee-comment-marine-le-pen-aborde-la-seconde-partie-de-la-campagne-presidentielle-1264129?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "archived": "2026-12-27"
         },
         {
           "quote": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.",
@@ -6119,6 +6129,14 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261207103154/https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
           "archived": "2026-12-07"
+        },
+        {
+          "quote": "C'est fureur contre fureur, meute contre meute, Poutine contre Poutine. Ça n'arrivera pas",
+          "date": "2026-12-27",
+          "medium": "Le HuffPost, page du 27 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+          "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france"
         }
       ],
       "sections": [
@@ -11872,6 +11890,20 @@
           "section": "gaza",
           "archive_url": "https://web.archive.org/web/20261226155829/https://www.lopinion.fr/international/israel-netanyahu-fait-monter-la-pression-sur-eisenkot-en-appelant-a-une-nouvelle-manifestation",
           "archived": "2026-12-26"
+        },
+        {
+          "quote": "Jugez-nous sur nos actes et pas sur nos paroles.",
+          "date": "2026-12-27",
+          "medium": "France Inter, page du 27 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : À l'ouverture du Conseil des ministres à Jérusalem dimanche matin, il a répondu aux critiques, notamment celles de la rue pro-Netanyahou, avec une phrase directe",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-liban-2581461",
+          "theme": "Gaza – déclarations",
+          "section": "gaza",
+          "video": {
+            "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-liban-2581461",
+            "platform": "radiofrance.fr",
+            "title": "Au Liban et à Gaza, Israël ne change pas sa doctrine militaire | France Inter",
+            "source": "France Inter"
+          }
         }
       ],
       "sections": [

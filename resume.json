@@ -12,10 +12,37 @@
           "medium": "UN News, page du 26 décembre 2026",
           "url": "https://news.un.org/fr/story/2026/12/1160070",
           "slot": "matin"
+        },
+        {
+          "person_id": "raphael-glucksmann",
+          "name": "Raphaël Glucksmann",
+          "quote": "C'est fureur contre fureur, meute contre meute, Poutine contre Poutine. Ça n'arrivera pas",
+          "date": "2026-12-27",
+          "medium": "Le HuffPost, page du 27 décembre 2026",
+          "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html",
+          "slot": "soir"
+        },
+        {
+          "person_id": "gadi-eisenkot",
+          "name": "Gadi Eisenkot",
+          "quote": "Jugez-nous sur nos actes et pas sur nos paroles.",
+          "date": "2026-12-27",
+          "medium": "France Inter, page du 27 décembre 2026",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-liban-2581461",
+          "slot": "soir"
+        },
+        {
+          "person_id": "marine-le-pen",
+          "name": "Marine Le Pen",
+          "quote": "Je sais bien qu'il y a une forme de fascination collective sur ce phénomène. Donc, j'appelle les médias à avoir le calme des vieilles troupes et à attendre un petit peu que la campagne présidentielle avance avant de tirer des conclusions qui me paraissent, au moment où nous parlons, hâtives",
+          "date": "2026-12-27",
+          "medium": "Europe 1, page du 27 décembre 2026",
+          "url": "https://www.europe1.fr/politique/favorite-des-sondages-plus-experimentee-comment-marine-le-pen-aborde-la-seconde-partie-de-la-campagne-presidentielle-1264129?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "slot": "soir"
         }
       ],
-      "count": 1,
-      "updated": "2026-12-27T07:08:04+01:00"
+      "count": 4,
+      "updated": "2026-12-27T17:47:43+01:00"
     },
     {
       "date": "2026-12-26",

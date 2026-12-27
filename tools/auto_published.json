@@ -2737,6 +2737,42 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-27"
+    },
+    {
+      "person_id": "raphael-glucksmann",
+      "quote": "C'est fureur contre fureur, meute contre meute, Poutine contre Poutine. Ça n'arrivera pas",
+      "date": "2026-12-27",
+      "medium": "Le HuffPost, page du 27 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-27"
+    },
+    {
+      "person_id": "gadi-eisenkot",
+      "quote": "Jugez-nous sur nos actes et pas sur nos paroles.",
+      "date": "2026-12-27",
+      "medium": "France Inter, page du 27 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : À l'ouverture du Conseil des ministres à Jérusalem dimanche matin, il a répondu aux critiques, notamment celles de la rue pro-Netanyahou, avec une phrase directe",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-liban-2581461",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "video": {
+        "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-liban-2581461",
+        "platform": "radiofrance.fr",
+        "title": "Au Liban et à Gaza, Israël ne change pas sa doctrine militaire | France Inter",
+        "source": "France Inter"
+      },
+      "added": "2026-12-27"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Je sais bien qu'il y a une forme de fascination collective sur ce phénomène. Donc, j'appelle les médias à avoir le calme des vieilles troupes et à attendre un petit peu que la campagne présidentielle avance avant de tirer des conclusions qui me paraissent, au moment où nous parlons, hâtives",
+      "date": "2026-12-27",
+      "medium": "Europe 1, page du 27 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Une irruption que Marine Le Pen tente de relativiser.",
+      "url": "https://www.europe1.fr/politique/favorite-des-sondages-plus-experimentee-comment-marine-le-pen-aborde-la-seconde-partie-de-la-campagne-presidentielle-1264129?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-27"
     }
   ],
   "edges": [],
@@ -3030,6 +3066,11 @@
       "date": "2026-12-27",
       "statements": 1,
       "people": 1
+    },
+    {
+      "date": "2026-12-27",
+      "statements": 3,
+      "people": 0
     }
   ]
 }
