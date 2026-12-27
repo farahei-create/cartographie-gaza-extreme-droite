@@ -359,6 +359,18 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "antonio-guterres",
+      "name": "António Guterres",
+      "type": "person",
+      "role": "Secrétaire général de l'ONU",
+      "description": "António Guterres. La page présente cette personne comme : Secrétaire général de l'ONU.",
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -2715,6 +2727,16 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-26"
+    },
+    {
+      "person_id": "antonio-guterres",
+      "quote": "À ceux qui ont le pouvoir de mettre fin aux combats : choisissez la paix. À ceux qui entravent l'acheminement de l'aide vitale : ouvrez la voie. À ceux qui disposent des moyens de soulager les souffrances : agissez maintenant",
+      "date": "2026-12-26",
+      "medium": "UN News, page du 26 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : S'exprimant cette semaine devant la presse à l'occasion des fêtes de fin d'année, le Secrétaire général de l'ONU, António Guterres, a rappelé que, partout dans le monde, les civils payaient le prix de guerres qu'ils n'avaient pas choisies.",
+      "url": "https://news.un.org/fr/story/2026/12/1160070",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-27"
     }
   ],
   "edges": [],
@@ -3002,6 +3024,11 @@
     {
       "date": "2026-12-26",
       "statements": 2,
+      "people": 1
+    },
+    {
+      "date": "2026-12-27",
+      "statements": 1,
       "people": 1
     }
   ]

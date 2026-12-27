@@ -4,6 +4,16 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-27 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase et 1 fiche. Pas de photo : monogramme.
+
+- António Guterres, 26 décembre 2026 : « À ceux qui ont le pouvoir de mettre fin aux combats : choisissez la paix. À ceux qui entravent l'acheminement de l'aide vitale : ouvrez la voie. À ceux qui disposent des moyens de soulager les souffrances : agissez maintenant » — https://news.un.org/fr/story/2026/12/1160070
+
+Écarté, en file d'attente (31) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v123`.
+
 ## 2026-12-26 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases et 1 fiche. Pas de photo : monogramme.
