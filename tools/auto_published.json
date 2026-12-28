@@ -2783,6 +2783,26 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-28"
+    },
+    {
+      "person_id": "david-lisnard",
+      "quote": "Nous instaurerons donc, un système juste, clair et exigeant, inspiré du modèle canadien",
+      "date": "2026-12-28",
+      "medium": "Le Figaro, page du 28 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Lors de son meeting phare à Lyon samedi 13 décembre, David Lisnard n'a pas fait l'impasse sur la question de l'immigration.",
+      "url": "https://www.lefigaro.fr/social/immigration-comment-fonctionne-le-modele-canadien-dont-david-lisnard-veut-s-inspirer-pour-la-france-20261228",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-28"
+    },
+    {
+      "person_id": "santiago-abascal",
+      "quote": "Nous devons soutenir toute action qui limite la capacité offensive du régime contre d'autres nations et contre son propre peuple",
+      "date": "2026-12-28",
+      "medium": "BFMTV, page du 28 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Santiago Abascal, chef du parti espagnol d'extrême droite Vox, engagé dans des négociations avec la droite pour former un gouvernement à Madrid, a déclaré ce lundi 28 décembre \"soutenir\" les frappes américaines contre la \"dictature communiste\" à La Havane.",
+      "url": "https://www.bfmtv.com/international/europe/espagne/le-chef-du-parti-d-extreme-droite-espagnol-vox-dit-soutenir-les-frappes-americaines-contre-cuba_AD-202612280302.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-12-28"
     }
   ],
   "edges": [],
@@ -3085,6 +3105,11 @@
     {
       "date": "2026-12-28",
       "statements": 1,
+      "people": 0
+    },
+    {
+      "date": "2026-12-28",
+      "statements": 2,
       "people": 0
     }
   ]

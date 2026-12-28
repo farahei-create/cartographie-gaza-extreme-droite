@@ -6,6 +6,17 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-28 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
+
+- David Lisnard, 28 décembre 2026 : « Nous instaurerons donc, un système juste, clair et exigeant, inspiré du modèle canadien » — https://www.lefigaro.fr/social/immigration-comment-fonctionne-le-modele-canadien-dont-david-lisnard-veut-s-inspirer-pour-la-france-20261228
+- Santiago Abascal, 28 décembre 2026 : « Nous devons soutenir toute action qui limite la capacité offensive du régime contre d'autres nations et contre son propre peuple » — https://www.bfmtv.com/international/europe/espagne/le-chef-du-parti-d-extreme-droite-espagnol-vox-dit-soutenir-les-frappes-americaines-contre-cuba_AD-202612280302.html
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v126`.
+
+## 2026-12-28 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
 
 - David Lisnard, 27 décembre 2026 : « Que ceux dont je combats la politique et qui, désormais, regardent vers moi ne perdent pas leur temps à émettre des réserves sur mon projet. Leur bilan est précisément l'une des raisons d'être de celui-ci. » — https://www.lejdd.fr/politique/david-lisnard-pour-mieux-conquerir-lart-de-ne-pas-se-laisser-rallier-192321
