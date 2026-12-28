@@ -2773,6 +2773,16 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-27"
+    },
+    {
+      "person_id": "david-lisnard",
+      "quote": "Que ceux dont je combats la politique et qui, désormais, regardent vers moi ne perdent pas leur temps à émettre des réserves sur mon projet. Leur bilan est précisément l'une des raisons d'être de celui-ci.",
+      "date": "2026-12-27",
+      "medium": "Le JDD, page du 27 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : David Lisnard ne veut surtout pas voir sa candidature édulcorée par le ralliement d'élus issus du bloc central.",
+      "url": "https://www.lejdd.fr/politique/david-lisnard-pour-mieux-conquerir-lart-de-ne-pas-se-laisser-rallier-192321",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-28"
     }
   ],
   "edges": [],
@@ -3070,6 +3080,11 @@
     {
       "date": "2026-12-27",
       "statements": 3,
+      "people": 0
+    },
+    {
+      "date": "2026-12-28",
+      "statements": 1,
       "people": 0
     }
   ]

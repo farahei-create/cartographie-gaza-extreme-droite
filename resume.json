@@ -2,6 +2,22 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "person_id": "david-lisnard",
+          "name": "David Lisnard",
+          "quote": "Que ceux dont je combats la politique et qui, désormais, regardent vers moi ne perdent pas leur temps à émettre des réserves sur mon projet. Leur bilan est précisément l'une des raisons d'être de celui-ci.",
+          "date": "2026-12-27",
+          "medium": "Le JDD, page du 27 décembre 2026",
+          "url": "https://www.lejdd.fr/politique/david-lisnard-pour-mieux-conquerir-lart-de-ne-pas-se-laisser-rallier-192321",
+          "slot": "matin"
+        }
+      ],
+      "count": 1,
+      "updated": "2026-12-28T07:08:53+01:00"
+    },
+    {
       "date": "2026-12-27",
       "items": [
         {
@@ -883,40 +899,6 @@
       ],
       "count": 10,
       "updated": "2026-12-15T19:23:07+01:00"
-    },
-    {
-      "date": "2026-12-14",
-      "items": [
-        {
-          "person_id": "david-lisnard",
-          "name": "David Lisnard",
-          "quote": "Nous mettrons fin au droit du sol automatique. Nous réduirons le regroupement familial par un véritable test d'assimilation. Tout délinquant ou criminel étranger sera systématiquement expulsé. Et j'assume pleinement la question de la déchéance de nationalité",
-          "date": "2026-12-13",
-          "medium": "franceinfo, page du 13 décembre 2026",
-          "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D",
-          "slot": "matin"
-        },
-        {
-          "person_id": "raphael-ayma",
-          "name": "Raphaël Ayma",
-          "quote": "on ne doit pas juste attendre la solution électorale, qui est d'aller poser un bulletin Rassemblement National tous les cinq ans dans l'urne - mais le peuple français travailleur de ce pays qui est touché émotionnellement par des drames comme celui-ci, il doit sortir dans la rue",
-          "date": "2026-12-13",
-          "medium": "Sud Radio, page du 13 décembre 2026",
-          "url": "https://www.sudradio.fr/societe/nimes-une-marche-non-autorisee-pour-valentin-rassemble-des-centaines-de-personnes",
-          "slot": "matin"
-        },
-        {
-          "person_id": "yair-lapid",
-          "name": "Yaïr Lapid",
-          "quote": "La souffrance humaine n'est pas une arme",
-          "date": "2026-12-13",
-          "medium": "TF1 Info, page du 13 décembre 2026",
-          "url": "https://www.tf1info.fr/international/une-tragedie-humaine-a-gaza-avec-son-nouveau-gouvernement-la-diplomatie-israelienne-change-de-ton-2481722.html",
-          "slot": "matin"
-        }
-      ],
-      "count": 3,
-      "updated": "2026-12-14T02:27:33+01:00"
     }
   ]
 }
