@@ -2,6 +2,22 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "person_id": "naim-qassem",
+          "name": "Naïm Qassem",
+          "quote": "l'armée [libanaise] combatte son propre peuple",
+          "date": "2026-12-29",
+          "medium": "World Socialist Web Site, page du 29 décembre 2026",
+          "url": "https://www.wsws.org/fr/articles/2026/12/29/mdgo-d29.html",
+          "slot": "matin"
+        }
+      ],
+      "count": 1,
+      "updated": "2026-12-29T07:08:23+01:00"
+    },
+    {
       "date": "2026-12-28",
       "items": [
         {
@@ -820,103 +836,6 @@
       ],
       "count": 9,
       "updated": "2026-12-16T17:13:15+01:00"
-    },
-    {
-      "date": "2026-12-15",
-      "items": [
-        {
-          "person_id": "rima-hassan",
-          "name": "Rima Hassan",
-          "quote": "Protester contre un génocide n'est pas un délit : c'est un devoir",
-          "date": "2026-12-14",
-          "medium": "CNews, page du 14 décembre 2026",
-          "url": "https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau",
-          "slot": "matin"
-        },
-        {
-          "person_id": "rima-hassan",
-          "name": "Rima Hassan",
-          "quote": "Décrocher le drapeau israélien de l'enceinte du Parlement européen n'était pas un acte de \"dégradation\", mais de protestation contre la normalisation des crimes commis par Israël à l'encontre du peuple palestinien",
-          "date": "2026-12-14",
-          "medium": "CNews, page du 14 décembre 2026",
-          "url": "https://www.cnews.fr/france/2026-12-14/rima-hassan-privee-de-son-indemnite-deurodeputee-pour-avoir-retire-un-drapeau",
-          "slot": "matin"
-        },
-        {
-          "person_id": "xavier-bonhomme",
-          "name": "Xavier Bonhomme",
-          "quote": "les nombreuses injures et menaces de mort",
-          "date": "2026-12-14",
-          "medium": "Sud Radio, page du 14 décembre 2026",
-          "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
-          "slot": "matin"
-        },
-        {
-          "person_id": "gerald-darmanin",
-          "name": "Gérald Darmanin",
-          "quote": "La procureure de la République, qui fait face à des insultes et des menaces inacceptables alors qu'elle agit dans le cadre de la loi, a tout mon soutien",
-          "date": "2026-12-14",
-          "medium": "Sud Radio, page du 14 décembre 2026",
-          "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
-          "slot": "matin"
-        },
-        {
-          "person_id": "vincent-bouget",
-          "name": "Vincent Bouget",
-          "quote": "Nous voulons construire une ville unie, une ville apaisée pour l'ensemble de ses habitants.",
-          "date": "2026-12-14",
-          "medium": "Sud Radio, page du 14 décembre 2026",
-          "url": "https://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes",
-          "slot": "matin"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "Un hommage national ne peut pas se faire en excluant une partie de la nation",
-          "date": "2026-12-15",
-          "medium": "CNews, page du 15 décembre 2026",
-          "url": "https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en",
-          "slot": "soir"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "J'incarne le bon sens",
-          "date": "2026-12-14",
-          "medium": "Public Sénat, page du 14 décembre 2026",
-          "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-et-le-discours-du-bon-sens-ca-active-un-imaginaire-anti-elites-anti-systeme-et-anti-ideologies",
-          "slot": "soir"
-        },
-        {
-          "person_id": "sebastien-chenu",
-          "name": "Sébastien Chenu",
-          "quote": "Nous prendrons de toute façon les choses comme elles viendront, rien n'arrêtera Marine Le Pen dans cette course à l'élection présidentielle, dans son rendez-vous avec les Français",
-          "date": "2026-12-15",
-          "medium": "franceinfo, page du 15 décembre 2026",
-          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/il-n-y-a-ni-espoir-ni-strategie-affirme-sebastien-chenu-avant-l-examen-des-questions-prioritaires-de-constitutionnalite-dans-le-pourvoi-marine-le-pen_8329968.html#xtor=RSS-3-%5Bpolitique%5D",
-          "slot": "soir"
-        },
-        {
-          "person_id": "david-lisnard",
-          "name": "David Lisnard",
-          "quote": "Vous vous rendez compte de ce que vous êtes en train de faire ? Vous voulez faire croire quoi ? Qu'on est néonazi ou pétainiste ?",
-          "date": "2026-12-15",
-          "medium": "Le HuffPost, page du 15 décembre 2026",
-          "url": "https://www.huffingtonpost.fr/politique/article/david-lisnard-soutient-ardemment-son-porte-parole-etienne-blanc-apres-l-exhumation-de-propos-sur-vichy_374720.html",
-          "slot": "soir"
-        },
-        {
-          "person_id": "clemence-guette",
-          "name": "Clémence Guetté",
-          "quote": "Ni de Marine Tondelier, ni de nos adversaires politiques ni des médias",
-          "date": "2026-12-15",
-          "medium": "Le HuffPost, page du 15 décembre 2026",
-          "url": "https://www.huffingtonpost.fr/politique/article/la-france-insoumise-refuse-les-injonctions-de-marine-tondelier-sur-l-antisemitisme_374722.html",
-          "slot": "soir"
-        }
-      ],
-      "count": 10,
-      "updated": "2026-12-15T19:23:07+01:00"
     }
   ]
 }

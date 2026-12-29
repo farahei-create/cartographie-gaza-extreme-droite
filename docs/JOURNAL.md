@@ -4,6 +4,16 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-29 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase et 1 fiche. Pas de photo : monogramme.
+
+- Naïm Qassem, 29 décembre 2026 : « l'armée [libanaise] combatte son propre peuple » — https://www.wsws.org/fr/articles/2026/12/29/mdgo-d29.html
+
+Écarté, en file d'attente (31) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v127`.
+
 ## 2026-12-28 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.

@@ -371,6 +371,18 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "naim-qassem",
+      "name": "Naïm Qassem",
+      "type": "person",
+      "role": "dirigeant du Hezbollah",
+      "description": "Naïm Qassem. La page présente cette personne comme : dirigeant du Hezbollah.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -2803,6 +2815,16 @@
       "theme": "Proximité extrême droite",
       "section": "france",
       "added": "2026-12-28"
+    },
+    {
+      "person_id": "naim-qassem",
+      "quote": "l'armée [libanaise] combatte son propre peuple",
+      "date": "2026-12-29",
+      "medium": "World Socialist Web Site, page du 29 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le dirigeant du Hezbollah, Naïm Qassem, intervenant par liaison vidéo pendant les manifestations, a réclamé l'expulsion de l'ambassadeur des États-Unis, Michel Issa, qu'il accuse de vouloir que « l'armée [libanaise] combatte son propre peuple ».",
+      "url": "https://www.wsws.org/fr/articles/2026/12/29/mdgo-d29.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-29"
     }
   ],
   "edges": [],
@@ -3111,6 +3133,11 @@
       "date": "2026-12-28",
       "statements": 2,
       "people": 0
+    },
+    {
+      "date": "2026-12-29",
+      "statements": 1,
+      "people": 1
     }
   ]
 }
