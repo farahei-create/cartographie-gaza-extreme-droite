@@ -6,6 +6,17 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2026-12-30 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases et 2 fiches. Pas de photo : monogramme.
+
+- Aleksandar Nikolic, 30 décembre 2026 : « On ne peut pas remettre en cause le droit international en bombardant un pays » — https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D
+- Hassan Ghamraoui, 30 décembre 2026 : « attendre les résultats de l'enquête pour savoir si le véhicule transportait des armes » — https://www.lorientlejour.com/article/1559246/israel-bombarde-a-tripoli-un-vehicule-civil-transportant-des-armes-destinees-au-hezbollah.html
+
+Écarté, en file d'attente (36) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v129`.
+
+## 2026-12-30 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 1 fiche. Pas de photo : monogramme.
 
 - Marine Le Pen, 30 décembre 2026 : « Les Français qui paient déjà des impôts pour que l'État assure leur sécurité n'ont pas à payer une seconde fois lorsqu'il échoue » — https://www.cnews.fr/france/2026-12-30/taxe-emeutes-marine-le-pen-propose-dy-mettre-un-terme-en-cas-de-victoire-en-2027

@@ -30,10 +30,28 @@
           "medium": "Le JDD, page du 30 décembre 2026",
           "url": "https://www.lejdd.fr/politique/les-lignes-rouges-je-les-reserve-a-melenchon-et-a-la-gauche-passe-darmes-entre-knafo-et-kasbarian-sur-la-presidentielle-192519",
           "slot": "matin"
+        },
+        {
+          "person_id": "aleksandar-nikolic",
+          "name": "Aleksandar Nikolic",
+          "quote": "On ne peut pas remettre en cause le droit international en bombardant un pays",
+          "date": "2026-12-30",
+          "medium": "franceinfo, page du 30 décembre 2026",
+          "url": "https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D",
+          "slot": "soir"
+        },
+        {
+          "person_id": "hassan-ghamraoui",
+          "name": "Hassan Ghamraoui",
+          "quote": "attendre les résultats de l'enquête pour savoir si le véhicule transportait des armes",
+          "date": "2026-12-30",
+          "medium": "L'Orient-Le Jour, page du 30 décembre 2026",
+          "url": "https://www.lorientlejour.com/article/1559246/israel-bombarde-a-tripoli-un-vehicule-civil-transportant-des-armes-destinees-au-hezbollah.html",
+          "slot": "soir"
         }
       ],
-      "count": 3,
-      "updated": "2026-12-30T14:05:54+01:00"
+      "count": 5,
+      "updated": "2026-12-30T18:26:32+01:00"
     },
     {
       "date": "2026-12-29",

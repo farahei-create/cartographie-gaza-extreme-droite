@@ -395,6 +395,30 @@
       "sections": [
         "france"
       ]
+    },
+    {
+      "id": "aleksandar-nikolic",
+      "name": "Aleksandar Nikolic",
+      "type": "person",
+      "role": "porte-parole du Rassemblement National",
+      "description": "Aleksandar Nikolic. La page présente cette personne comme : porte-parole du Rassemblement National.",
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "sections": [
+        "gaza"
+      ]
+    },
+    {
+      "id": "hassan-ghamraoui",
+      "name": "Hassan Ghamraoui",
+      "type": "person",
+      "role": "président de la municipalité de Beddaoui",
+      "description": "Hassan Ghamraoui. La page présente cette personne comme : président de la municipalité de Beddaoui.",
+      "category": "Responsables politiques",
+      "subcategory": "Partis & dirigeants de parti",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -2873,6 +2897,26 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2026-12-30"
+    },
+    {
+      "person_id": "aleksandar-nikolic",
+      "quote": "On ne peut pas remettre en cause le droit international en bombardant un pays",
+      "date": "2026-12-30",
+      "medium": "franceinfo, page du 30 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Les réactions politiques françaises aux frappes américaines à Cuba",
+      "url": "https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2026-12-30"
+    },
+    {
+      "person_id": "hassan-ghamraoui",
+      "quote": "attendre les résultats de l'enquête pour savoir si le véhicule transportait des armes",
+      "date": "2026-12-30",
+      "medium": "L'Orient-Le Jour, page du 30 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.lorientlejour.com/article/1559246/israel-bombarde-a-tripoli-un-vehicule-civil-transportant-des-armes-destinees-au-hezbollah.html",
+      "theme": "Nuance / contexte",
+      "section": "gaza",
+      "added": "2026-12-30"
     }
   ],
   "edges": [],
@@ -3191,6 +3235,11 @@
       "date": "2026-12-30",
       "statements": 3,
       "people": 1
+    },
+    {
+      "date": "2026-12-30",
+      "statements": 2,
+      "people": 2
     }
   ]
 }

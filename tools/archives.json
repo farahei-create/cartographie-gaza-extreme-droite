@@ -2988,5 +2988,15 @@
   "archive_url": "https://web.archive.org/web/20261230130308/https://www.lejdd.fr/politique/les-lignes-rouges-je-les-reserve-a-melenchon-et-a-la-gauche-passe-darmes-entre-knafo-et-kasbarian-sur-la-presidentielle-192519",
   "archived": "2026-12-30",
   "status": "saved"
+ },
+ "https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D": {
+  "archive_url": "https://web.archive.org/web/20261230172426/https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D",
+  "archived": "2026-12-30",
+  "status": "saved"
+ },
+ "https://www.lorientlejour.com/article/1559246/israel-bombarde-a-tripoli-un-vehicule-civil-transportant-des-armes-destinees-au-hezbollah.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
  }
 }
