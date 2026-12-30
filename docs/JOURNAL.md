@@ -4,6 +4,18 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-30 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 1 fiche. Pas de photo : monogramme.
+
+- Marine Le Pen, 30 décembre 2026 : « Les Français qui paient déjà des impôts pour que l'État assure leur sécurité n'ont pas à payer une seconde fois lorsqu'il échoue » — https://www.cnews.fr/france/2026-12-30/taxe-emeutes-marine-le-pen-propose-dy-mettre-un-terme-en-cas-de-victoire-en-2027
+- Guillaume Kasbarian, 30 décembre 2026 : « Elle siège dans un groupe européen avec des députés de l'AfD qui sont tout sauf des libéraux » — https://www.lejdd.fr/politique/les-lignes-rouges-je-les-reserve-a-melenchon-et-a-la-gauche-passe-darmes-entre-knafo-et-kasbarian-sur-la-presidentielle-192519
+- Sarah Knafo, 30 décembre 2026 : « Quant aux lignes rouges, je les réserve pour ma part à Jean-Luc Mélenchon et à la gauche. » — https://www.lejdd.fr/politique/les-lignes-rouges-je-les-reserve-a-melenchon-et-a-la-gauche-passe-darmes-entre-knafo-et-kasbarian-sur-la-presidentielle-192519
+
+Écarté, en file d'attente (24) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v128`.
+
 ## 2026-12-29 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase et 1 fiche. Pas de photo : monogramme.

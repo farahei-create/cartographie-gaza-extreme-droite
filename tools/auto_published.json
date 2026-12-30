@@ -383,6 +383,18 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "guillaume-kasbarian",
+      "name": "Guillaume Kasbarian",
+      "type": "person",
+      "role": "ancien ministre macroniste",
+      "description": "Guillaume Kasbarian. La page présente cette personne comme : ancien ministre macroniste.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "france"
+      ]
     }
   ],
   "statements": [
@@ -2825,6 +2837,42 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2026-12-29"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Les Français qui paient déjà des impôts pour que l'État assure leur sécurité n'ont pas à payer une seconde fois lorsqu'il échoue",
+      "date": "2026-12-30",
+      "medium": "CNews, page du 30 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La candidate RN à la présidentielle Marine Le Pen a fait savoir ce lundi soir qu'elle mettrait un terme à la taxe «émeutes», qui doit entrer en vigueur en 2027.",
+      "url": "https://www.cnews.fr/france/2026-12-30/taxe-emeutes-marine-le-pen-propose-dy-mettre-un-terme-en-cas-de-victoire-en-2027",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.cnews.fr/france/2026-12-30/taxe-emeutes-marine-le-pen-propose-dy-mettre-un-terme-en-cas-de-victoire-en-2027",
+        "platform": "cnews.fr",
+        "title": "Taxe «émeutes» : Marine Le Pen propose d'y mettre un terme en cas de victoire en 2027",
+        "source": "CNews"
+      },
+      "added": "2026-12-30"
+    },
+    {
+      "person_id": "guillaume-kasbarian",
+      "quote": "Elle siège dans un groupe européen avec des députés de l'AfD qui sont tout sauf des libéraux",
+      "date": "2026-12-30",
+      "medium": "Le JDD, page du 30 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Il a été interrogé sur un éventuel ralliement de Sarah Knafo à son nouveau poulain.",
+      "url": "https://www.lejdd.fr/politique/les-lignes-rouges-je-les-reserve-a-melenchon-et-a-la-gauche-passe-darmes-entre-knafo-et-kasbarian-sur-la-presidentielle-192519",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "added": "2026-12-30"
+    },
+    {
+      "person_id": "sarah-knafo",
+      "quote": "Quant aux lignes rouges, je les réserve pour ma part à Jean-Luc Mélenchon et à la gauche.",
+      "date": "2026-12-30",
+      "medium": "Le JDD, page du 30 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Sarah Knafo, qui a opposé une réponse cinglante sur X.",
+      "url": "https://www.lejdd.fr/politique/les-lignes-rouges-je-les-reserve-a-melenchon-et-a-la-gauche-passe-darmes-entre-knafo-et-kasbarian-sur-la-presidentielle-192519",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-30"
     }
   ],
   "edges": [],
@@ -3137,6 +3185,11 @@
     {
       "date": "2026-12-29",
       "statements": 1,
+      "people": 1
+    },
+    {
+      "date": "2026-12-30",
+      "statements": 3,
       "people": 1
     }
   ]
