@@ -3008,5 +3008,10 @@
   "archive_url": null,
   "status": "failed",
   "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:HTTP Error 520: UNKNOWN"
  }
 }

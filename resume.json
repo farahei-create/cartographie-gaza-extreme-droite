@@ -21,10 +21,19 @@
           "medium": "BFMTV, page du 30 décembre 2026",
           "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html",
           "slot": "matin"
+        },
+        {
+          "person_id": "jordan-bardella",
+          "name": "Jordan Bardella",
+          "quote": "Le choix que vous aurez à faire sera l'un des plus importants de toute notre histoire",
+          "date": "2026-12-31",
+          "medium": "BFMTV, page du 31 décembre 2026",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
+          "slot": "soir"
         }
       ],
-      "count": 2,
-      "updated": "2026-12-31T07:10:51+01:00"
+      "count": 3,
+      "updated": "2026-12-31T14:19:30+01:00"
     },
     {
       "date": "2026-12-30",

@@ -6,10 +6,10 @@
       "persons": 128,
       "orgs": 56,
       "edges": 214,
-      "statements": 698,
+      "statements": 699,
       "photos": 45,
       "logos": 21,
-      "videos": 69,
+      "videos": 70,
       "france_nodes": 149
     },
     "category_order": [
@@ -1583,6 +1583,20 @@
           "section": "france",
           "archive_url": "https://web.archive.org/web/20261221131542/https://actu.fr/pays-de-la-loire/les-epesses_85082/une-ode-a-la-france-jordan-bardella-et-sa-compagne-maria-carolina-en-visite-au-puy-du-fou-ce-week-end_65205577.html",
           "archived": "2026-12-21"
+        },
+        {
+          "quote": "Le choix que vous aurez à faire sera l'un des plus importants de toute notre histoire",
+          "date": "2026-12-31",
+          "medium": "BFMTV, page du 31 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : Le président du Rassemblement national, Jordan Bardella a, à son tour, publié une vidéo pour partager ses vœux aux Français.",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
+          "theme": "France – normalisation de l'extrême droite",
+          "section": "france",
+          "video": {
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
+            "platform": "bfmtv.com",
+            "title": "DIRECT. \"Rassembler les Français et ne jamais renoncer\": Édouard Philippe présente ses vœux pour la nouvelle année 2027",
+            "source": "BFMTV"
+          }
         },
         {
           "quote": "Je félicite nos alliés de @vox_es et leur dirigeant @Santi_ABASCAL pour leur brillant résultat.",
