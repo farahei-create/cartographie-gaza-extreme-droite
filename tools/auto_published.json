@@ -2917,6 +2917,32 @@
       "theme": "Nuance / contexte",
       "section": "gaza",
       "added": "2026-12-30"
+    },
+    {
+      "person_id": "marine-le-pen",
+      "quote": "Un scandale absolu",
+      "date": "2026-12-30",
+      "medium": "Le JDD, page du 30 décembre 2026. La phrase est reproduite telle que cette page la publie. La page précise : La candidate du Rassemblement national promet de la supprimer si elle accède à l'Élysée.",
+      "url": "https://www.lejdd.fr/economie/un-scandale-absolu-marine-le-pen-promet-de-supprimer-la-taxe-emeutes-192537",
+      "theme": "France – normalisation de l'extrême droite",
+      "section": "france",
+      "added": "2026-12-31"
+    },
+    {
+      "person_id": "guillaume-kasbarian",
+      "quote": "L'AfD est un parti pro-Poutine, un parti qui est contre les intérêts de la France et qui a mis l'Alsace et la Lorraine en Allemagne",
+      "date": "2026-12-30",
+      "medium": "BFMTV, page du 30 décembre 2026. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html",
+      "theme": "Proximité extrême droite",
+      "section": "france",
+      "video": {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html",
+        "platform": "bfmtv.com",
+        "title": "\"Je ne fixe pas de frontière\": Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo",
+        "source": "BFMTV"
+      },
+      "added": "2026-12-31"
     }
   ],
   "edges": [],
@@ -3240,6 +3266,11 @@
       "date": "2026-12-30",
       "statements": 2,
       "people": 2
+    },
+    {
+      "date": "2026-12-31",
+      "statements": 2,
+      "people": 0
     }
   ]
 }

@@ -2998,5 +2998,15 @@
   "archive_url": null,
   "status": "failed",
   "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.lejdd.fr/economie/un-scandale-absolu-marine-le-pen-promet-de-supprimer-la-taxe-emeutes-192537": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
  }
 }

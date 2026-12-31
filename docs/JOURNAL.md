@@ -4,6 +4,17 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2026-12-31 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases. Pas de photo : monogramme.
+
+- Marine Le Pen, 30 décembre 2026 : « Un scandale absolu » — https://www.lejdd.fr/economie/un-scandale-absolu-marine-le-pen-promet-de-supprimer-la-taxe-emeutes-192537
+- Guillaume Kasbarian, 30 décembre 2026 : « L'AfD est un parti pro-Poutine, un parti qui est contre les intérêts de la France et qui a mis l'Alsace et la Lorraine en Allemagne » — https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html
+
+Écarté, en file d'attente (28) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v130`.
+
 ## 2026-12-30 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 2 phrases et 2 fiches. Pas de photo : monogramme.
