@@ -419,6 +419,42 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "bilal-erdogan",
+      "name": "Bilal Erdogan",
+      "type": "person",
+      "role": "fils du chef de l'État",
+      "description": "Bilal Erdogan. La page présente cette personne comme : fils du chef de l'État.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
+    },
+    {
+      "id": "hakan-fidan",
+      "name": "Hakan Fidan",
+      "type": "person",
+      "role": "chef de la diplomatie",
+      "description": "Hakan Fidan. La page présente cette personne comme : chef de la diplomatie.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
+    },
+    {
+      "id": "akin-gurlek",
+      "name": "Akin Gurlek",
+      "type": "person",
+      "role": "ministre de la Justice",
+      "description": "Akin Gurlek. La page présente cette personne comme : ministre de la Justice.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -2969,6 +3005,36 @@
       "theme": "France – normalisation de l'extrême droite",
       "section": "france",
       "added": "2027-01-01"
+    },
+    {
+      "person_id": "bilal-erdogan",
+      "quote": "Vous ne parviendrez pas à détruire la Palestine, vous ne parviendrez pas à éteindre la flamme de l'indépendance palestinienne et vous ne parviendrez pas à empêcher la création d'un État palestinien.",
+      "date": "2027-01-01",
+      "medium": "i24NEWS, page du 1 janvier 2027. La phrase est reproduite telle que cette page la publie. La page précise : Bilal Erdogan, fils du chef de l'État, y a prononcé le discours le plus offensif.",
+      "url": "https://www.i24news.tv/fr/actu/international/moyen-orient/artc-turquie-manifestation-de-masse-a-istanbul-en-soutien-a-gaza",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2027-01-01"
+    },
+    {
+      "person_id": "hakan-fidan",
+      "quote": "le sens de la justice et l'esprit de solidarité",
+      "date": "2027-01-01",
+      "medium": "i24NEWS, page du 1 janvier 2027. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.i24news.tv/fr/actu/international/moyen-orient/artc-turquie-manifestation-de-masse-a-istanbul-en-soutien-a-gaza",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2027-01-01"
+    },
+    {
+      "person_id": "akin-gurlek",
+      "quote": "Nous sommes venus ici le premier matin de 2027 pour nous solidariser avec les opprimés et porter la voix de Gaza",
+      "date": "2027-01-01",
+      "medium": "i24NEWS, page du 1 janvier 2027. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.i24news.tv/fr/actu/international/moyen-orient/artc-turquie-manifestation-de-masse-a-istanbul-en-soutien-a-gaza",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2027-01-01"
     }
   ],
   "edges": [],
@@ -3307,6 +3373,11 @@
       "date": "2027-01-01",
       "statements": 1,
       "people": 0
+    },
+    {
+      "date": "2027-01-01",
+      "statements": 3,
+      "people": 3
     }
   ]
 }

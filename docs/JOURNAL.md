@@ -6,6 +6,18 @@ Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. L
 
 ## 2027-01-01 — relevé automatique
 
+Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 3 fiches. Pas de photo : monogramme.
+
+- Bilal Erdogan, 1 janvier 2027 : « Vous ne parviendrez pas à détruire la Palestine, vous ne parviendrez pas à éteindre la flamme de l'indépendance palestinienne et vous ne parviendrez pas à empêcher la création d'un État palestinien. » — https://www.i24news.tv/fr/actu/international/moyen-orient/artc-turquie-manifestation-de-masse-a-istanbul-en-soutien-a-gaza
+- Hakan Fidan, 1 janvier 2027 : « le sens de la justice et l'esprit de solidarité » — https://www.i24news.tv/fr/actu/international/moyen-orient/artc-turquie-manifestation-de-masse-a-istanbul-en-soutien-a-gaza
+- Akin Gurlek, 1 janvier 2027 : « Nous sommes venus ici le premier matin de 2027 pour nous solidariser avec les opprimés et porter la voix de Gaza » — https://www.i24news.tv/fr/actu/international/moyen-orient/artc-turquie-manifestation-de-masse-a-istanbul-en-soutien-a-gaza
+
+Écarté, en file d'attente (27) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v133`.
+
+## 2027-01-01 — relevé automatique
+
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
 
 - Marine Le Pen, 31 décembre 2026 : « Le moment des choix arrive, et doit nous permettre de sortir du déni coupable et de l'inertie exaspérante dans lesquels le pays est plongé » — https://www.europe1.fr/politique/le-moment-des-choix-arrive-marine-le-pen-forme-des-voeux-desperance-a-100-jours-de-la-presidentielle-1266850?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
