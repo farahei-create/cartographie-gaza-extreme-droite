@@ -4,6 +4,16 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2027-01-01 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.
+
+- Marine Le Pen, 31 décembre 2026 : « Le moment des choix arrive, et doit nous permettre de sortir du déni coupable et de l'inertie exaspérante dans lesquels le pays est plongé » — https://www.europe1.fr/politique/le-moment-des-choix-arrive-marine-le-pen-forme-des-voeux-desperance-a-100-jours-de-la-presidentielle-1266850?at_medium=RSS%20feeds&at_campaign=Flux%20Generique
+
+Écarté, en file d'attente (37) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v132`.
+
 ## 2026-12-31 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 1 phrase. Pas de photo : monogramme.

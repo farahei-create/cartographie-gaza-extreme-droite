@@ -3013,5 +3013,10 @@
   "archive_url": null,
   "status": "failed",
   "error": "save:HTTP Error 520: UNKNOWN"
+ },
+ "https://www.europe1.fr/politique/le-moment-des-choix-arrive-marine-le-pen-forme-des-voeux-desperance-a-100-jours-de-la-presidentielle-1266850?at_medium=RSS%20feeds&at_campaign=Flux%20Generique": {
+  "archive_url": "https://web.archive.org/web/20270101060734/https://www.europe1.fr/politique/le-moment-des-choix-arrive-marine-le-pen-forme-des-voeux-desperance-a-100-jours-de-la-presidentielle-1266850?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+  "archived": "2027-01-01",
+  "status": "saved"
  }
 }
