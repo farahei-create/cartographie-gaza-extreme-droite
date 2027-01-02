@@ -2,6 +2,67 @@
   "_notice": "Résumé du jour : phrases publiées par le relevé automatique, jour par jour (Europe/Paris). Aucun commentaire : nom, citation exacte, source.",
   "days": [
     {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "person_id": "ismail-al-thawabta",
+          "name": "Ismaïl al-Thawabta",
+          "quote": "A 19H00 (17H00 GMT) aujourd'hui, le nombre de personnes tuées était de 18, dont quatre enfants et femmes",
+          "date": "2027-01-01",
+          "medium": "Le HuffPost, page du 1 janvier 2027",
+          "url": "https://www.huffingtonpost.fr/international/article/des-le-premier-jour-de-2027-les-frappes-israeliennes-font-18-morts-a-gaza-dont-deux-enfants_382043.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "gadi-eisenkot",
+          "name": "Gadi Eisenkot",
+          "quote": "Après des mois de négociations, nos partenaires américains sont arrivés à la conclusion que la voie diplomatique avec le régime iranien avait, à ce stade, été épuisée",
+          "date": "2027-01-02",
+          "medium": "Le Devoir, page du 2 janvier 2027",
+          "url": "https://www.ledevoir.com/monde/1035815/etats-unis-israel-frappent-iran",
+          "slot": "matin"
+        },
+        {
+          "person_id": "conseil-supreme-de-securite-nationale",
+          "name": "Conseil suprême de sécurité nationale",
+          "quote": "Les combattants courageux et prêts au sacrifice du pays […] mettront à genoux l'Amérique belliciste, le régime sioniste tueur d'enfants (Israël, NDLR) ainsi que leurs soutiens, et leur infligeront une leçon historique et inoubliable",
+          "date": "2027-01-02",
+          "medium": "Le Devoir, page du 2 janvier 2027",
+          "url": "https://www.ledevoir.com/monde/1035815/etats-unis-israel-frappent-iran",
+          "slot": "matin"
+        },
+        {
+          "person_id": "donald-trump",
+          "name": "Donald Trump",
+          "quote": "Ce soir, les États-Unis ont frappé la République islamique d'Iran lors d'une attaque menée par des missiles, des avions et des drones, d'une ampleur rarement vue dans l'ère militaire moderne",
+          "date": "2027-01-02",
+          "medium": "Noovo Info, page du 2 janvier 2027",
+          "url": "https://www.noovo.info/nouvelles/international/conflit-moyen-orient/article/les-etats-unis-et-israel-frappent-liran/",
+          "slot": "matin"
+        },
+        {
+          "person_id": "donald-trump",
+          "name": "Donald Trump",
+          "quote": "Nous saurons peut-être dans 24 ou 48 heures",
+          "date": "2027-01-02",
+          "medium": "L'Orient-Le Jour, page du 2 janvier 2027",
+          "url": "https://www.lorientlejour.com/article/1559366/les-etats-unis-et-israel-frappent-liran-ce-que-lon-sait.html",
+          "slot": "matin"
+        },
+        {
+          "person_id": "gadi-eisenkot",
+          "name": "Gadi Eisenkot",
+          "quote": "Le moment est venu de créer une nouvelle réalité, dans laquelle ne plane plus au-dessus de nos têtes une menace non conventionnelle aux mains d'un régime extrémiste et sans retenue",
+          "date": "2027-01-02",
+          "medium": "L'Orient-Le Jour, page du 2 janvier 2027",
+          "url": "https://www.lorientlejour.com/article/1559366/les-etats-unis-et-israel-frappent-liran-ce-que-lon-sait.html",
+          "slot": "matin"
+        }
+      ],
+      "count": 6,
+      "updated": "2027-01-02T07:18:18+01:00"
+    },
+    {
       "date": "2027-01-01",
       "items": [
         {
@@ -685,40 +746,6 @@
       ],
       "count": 8,
       "updated": "2026-12-20T16:37:33+01:00"
-    },
-    {
-      "date": "2026-12-19",
-      "items": [
-        {
-          "person_id": "gadi-eisenkot",
-          "name": "Gadi Eisenkot",
-          "quote": "L'objectif de guerre que nous avons défini dès la première semaine du conflit, à savoir démanteler les capacités militaires et le pouvoir de gouvernement du Jihad islamique et du Hamas, n'a pas encore été atteint",
-          "date": "2026-12-18",
-          "medium": "franceinfo, page du 18 décembre 2026",
-          "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html",
-          "slot": "matin"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "Mes avocats vont solliciter de la Cour de cassation d'avoir [...] un avis précis sur quelles peuvent être les conséquences de la cassation de l'arrêt",
-          "date": "2026-12-18",
-          "medium": "Europe 1, page du 18 décembre 2026",
-          "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "slot": "soir"
-        },
-        {
-          "person_id": "marine-le-pen",
-          "name": "Marine Le Pen",
-          "quote": "Je pense que ce pourvoi a de grandes chances d'entraîner la cassation de l'arrêt de la cour d'appel",
-          "date": "2026-12-18",
-          "medium": "Europe 1, page du 18 décembre 2026",
-          "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "slot": "soir"
-        }
-      ],
-      "count": 3,
-      "updated": "2026-12-19T16:15:31+01:00"
     }
   ]
 }

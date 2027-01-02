@@ -455,6 +455,30 @@
       "sections": [
         "gaza"
       ]
+    },
+    {
+      "id": "ismail-al-thawabta",
+      "name": "Ismaïl al-Thawabta",
+      "type": "person",
+      "role": "chef du bureau des médias du gouvernement contrôlé par le mouvement islamiste palestinien Hamas",
+      "description": "Ismaïl al-Thawabta. La page présente cette personne comme : chef du bureau des médias du gouvernement contrôlé par le mouvement islamiste palestinien Hamas.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
+    },
+    {
+      "id": "conseil-supreme-de-securite-nationale",
+      "name": "Conseil suprême de sécurité nationale",
+      "type": "person",
+      "role": "plus haute instance sécuritaire de l'Iran",
+      "description": "Conseil suprême de sécurité nationale. La page présente cette personne comme : plus haute instance sécuritaire de l'Iran.",
+      "category": "Responsables politiques",
+      "subcategory": "Gouvernement & exécutif",
+      "sections": [
+        "gaza"
+      ]
     }
   ],
   "statements": [
@@ -3035,6 +3059,72 @@
       "theme": "Gaza – déclarations",
       "section": "gaza",
       "added": "2027-01-01"
+    },
+    {
+      "person_id": "ismail-al-thawabta",
+      "quote": "A 19H00 (17H00 GMT) aujourd'hui, le nombre de personnes tuées était de 18, dont quatre enfants et femmes",
+      "date": "2027-01-01",
+      "medium": "Le HuffPost, page du 1 janvier 2027. La phrase est reproduite telle que cette page la publie. La page précise : Au moins 18 personnes, dont deux enfants, ont été tuées ce vendredi 1er janvier dans la bande de Gaza en raison de frappes et de tirs israéliens, ont annoncé les autorités et les secouristes de ce territoire palestinien ravagé par la guerre.",
+      "url": "https://www.huffingtonpost.fr/international/article/des-le-premier-jour-de-2027-les-frappes-israeliennes-font-18-morts-a-gaza-dont-deux-enfants_382043.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "video": {
+        "url": "https://www.huffingtonpost.fr/international/article/des-le-premier-jour-de-2027-les-frappes-israeliennes-font-18-morts-a-gaza-dont-deux-enfants_382043.html",
+        "platform": "huffingtonpost.fr",
+        "title": "Dès le premier jour de 2027, les frappes israéliennes font 18 morts à Gaza, dont deux enfants",
+        "source": "Le HuffPost"
+      },
+      "added": "2027-01-02"
+    },
+    {
+      "person_id": "gadi-eisenkot",
+      "quote": "Après des mois de négociations, nos partenaires américains sont arrivés à la conclusion que la voie diplomatique avec le régime iranien avait, à ce stade, été épuisée",
+      "date": "2027-01-02",
+      "medium": "Le Devoir, page du 2 janvier 2027. La phrase est reproduite telle que cette page la publie. La page précise : L'armée israélienne a également confirmé une « opération conjointe » avec les États-Unis, baptisée « Alliance véritable », la première depuis la prise de fonctions du nouveau premier ministre Gadi Eisenkot le 10 décembre.",
+      "url": "https://www.ledevoir.com/monde/1035815/etats-unis-israel-frappent-iran",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2027-01-02"
+    },
+    {
+      "person_id": "conseil-supreme-de-securite-nationale",
+      "quote": "Les combattants courageux et prêts au sacrifice du pays […] mettront à genoux l'Amérique belliciste, le régime sioniste tueur d'enfants (Israël, NDLR) ainsi que leurs soutiens, et leur infligeront une leçon historique et inoubliable",
+      "date": "2027-01-02",
+      "medium": "Le Devoir, page du 2 janvier 2027. La phrase est reproduite telle que cette page la publie. La page précise : L'Iran a annoncé avoir lancé une riposte à l'aide de missiles et de drones contre des cibles en Israël, au Koweït, au Qatar, en Arabie saoudite et aux Émirats arabes unis.",
+      "url": "https://www.ledevoir.com/monde/1035815/etats-unis-israel-frappent-iran",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2027-01-02"
+    },
+    {
+      "person_id": "donald-trump",
+      "quote": "Ce soir, les États-Unis ont frappé la République islamique d'Iran lors d'une attaque menée par des missiles, des avions et des drones, d'une ampleur rarement vue dans l'ère militaire moderne",
+      "date": "2027-01-02",
+      "medium": "Noovo Info, page du 2 janvier 2027. La phrase est reproduite telle que cette page la publie. La page précise : Donald Trump a déclaré vendredi que les États-Unis et Israël avaient lancé de nouvelles frappes conjointes contre l'Iran",
+      "url": "https://www.noovo.info/nouvelles/international/conflit-moyen-orient/article/les-etats-unis-et-israel-frappent-liran/",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2027-01-02"
+    },
+    {
+      "person_id": "donald-trump",
+      "quote": "Nous saurons peut-être dans 24 ou 48 heures",
+      "date": "2027-01-02",
+      "medium": "L'Orient-Le Jour, page du 2 janvier 2027. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.lorientlejour.com/article/1559366/les-etats-unis-et-israel-frappent-liran-ce-que-lon-sait.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2027-01-02"
+    },
+    {
+      "person_id": "gadi-eisenkot",
+      "quote": "Le moment est venu de créer une nouvelle réalité, dans laquelle ne plane plus au-dessus de nos têtes une menace non conventionnelle aux mains d'un régime extrémiste et sans retenue",
+      "date": "2027-01-02",
+      "medium": "L'Orient-Le Jour, page du 2 janvier 2027. La phrase est reproduite telle que cette page la publie.",
+      "url": "https://www.lorientlejour.com/article/1559366/les-etats-unis-et-israel-frappent-liran-ce-que-lon-sait.html",
+      "theme": "Gaza – déclarations",
+      "section": "gaza",
+      "added": "2027-01-02"
     }
   ],
   "edges": [],
@@ -3378,6 +3468,11 @@
       "date": "2027-01-01",
       "statements": 3,
       "people": 3
+    },
+    {
+      "date": "2027-01-02",
+      "statements": 6,
+      "people": 2
     }
   ]
 }

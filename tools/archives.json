@@ -3023,5 +3023,25 @@
   "archive_url": "https://web.archive.org/web/20270101135113/https://www.i24news.tv/fr/actu/international/moyen-orient/artc-turquie-manifestation-de-masse-a-istanbul-en-soutien-a-gaza",
   "archived": "2027-01-01",
   "status": "saved"
+ },
+ "https://www.huffingtonpost.fr/international/article/des-le-premier-jour-de-2027-les-frappes-israeliennes-font-18-morts-a-gaza-dont-deux-enfants_382043.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error timed out>"
+ },
+ "https://www.ledevoir.com/monde/1035815/etats-unis-israel-frappent-iran": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error timed out>"
+ },
+ "https://www.lorientlejour.com/article/1559366/les-etats-unis-et-israel-frappent-liran-ce-que-lon-sait.html": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
+ },
+ "https://www.noovo.info/nouvelles/international/conflit-moyen-orient/article/les-etats-unis-et-israel-frappent-liran/": {
+  "archive_url": null,
+  "status": "failed",
+  "error": "save:<urlopen error [Errno 111] Connection refused>"
  }
 }

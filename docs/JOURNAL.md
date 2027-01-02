@@ -4,6 +4,21 @@ Les agents complètent ce fichier à chaque publication, en haut de la liste. Un
 
 Les entrées d'avant le 10 novembre 2026 sont reconstituées depuis `git log`. Le détail des phrases est dans `data.json`.
 
+## 2027-01-02 — relevé automatique
+
+Tu pars des flux publics des dernières 48 heures. Tu publies 6 phrases et 2 fiches. Pas de photo : monogramme.
+
+- Ismaïl al-Thawabta, 1 janvier 2027 : « A 19H00 (17H00 GMT) aujourd'hui, le nombre de personnes tuées était de 18, dont quatre enfants et femmes » — https://www.huffingtonpost.fr/international/article/des-le-premier-jour-de-2027-les-frappes-israeliennes-font-18-morts-a-gaza-dont-deux-enfants_382043.html
+- Gadi Eisenkot, 2 janvier 2027 : « Après des mois de négociations, nos partenaires américains sont arrivés à la conclusion que la voie diplomatique avec le régime iranien avait, à ce stade, été épuisée » — https://www.ledevoir.com/monde/1035815/etats-unis-israel-frappent-iran
+- Conseil suprême de sécurité nationale, 2 janvier 2027 : « Les combattants courageux et prêts au sacrifice du pays […] mettront à genoux l'Amérique belliciste, le régime sioniste tueur d'enfants (Israël, NDLR) ainsi que leurs soutiens, et leur infligeront une leçon historique et inoubliable » — https://www.ledevoir.com/monde/1035815/etats-unis-israel-frappent-iran
+- Donald Trump, 2 janvier 2027 : « Ce soir, les États-Unis ont frappé la République islamique d'Iran lors d'une attaque menée par des missiles, des avions et des drones, d'une ampleur rarement vue dans l'ère militaire moderne » — https://www.noovo.info/nouvelles/international/conflit-moyen-orient/article/les-etats-unis-et-israel-frappent-liran/
+- Donald Trump, 2 janvier 2027 : « Nous saurons peut-être dans 24 ou 48 heures » — https://www.lorientlejour.com/article/1559366/les-etats-unis-et-israel-frappent-liran-ce-que-lon-sait.html
+- Gadi Eisenkot, 2 janvier 2027 : « Le moment est venu de créer une nouvelle réalité, dans laquelle ne plane plus au-dessus de nos têtes une menace non conventionnelle aux mains d'un régime extrémiste et sans retenue » — https://www.lorientlejour.com/article/1559366/les-etats-unis-et-israel-frappent-liran-ce-que-lon-sait.html
+
+Écarté, en file d'attente (25) : ce qui n'était pas dans la page mot pour mot, hors date, hors sujet, déjà en ligne, douteux, ou personne non établie. La page admin les montre.
+
+Cache `onrecord-v134`.
+
 ## 2027-01-01 — relevé automatique
 
 Tu pars des flux publics des dernières 48 heures. Tu publies 3 phrases et 3 fiches. Pas de photo : monogramme.
